@@ -1,51 +1,7 @@
 {
-  "last_updated": "2026-11-28T12:09:22.828555+00:00",
-  "posted_count": 36,
+  "last_updated": "2026-11-28T19:54:30.052451+00:00",
+  "posted_count": 34,
   "articles": {
-    "scraped-318005af93": {
-      "title": "Lions owner/chair emeritus Martha Firestone Ford dead at 101",
-      "slug": "lions-ownerchair-emeritus-martha-firestone-ford-dead-at-101",
-      "url": "https://ushotnews.online/article/lions-ownerchair-emeritus-martha-firestone-ford-dead-at-101",
-      "article_url": "https://ushotnews.online/article/lions-ownerchair-emeritus-martha-firestone-ford-dead-at-101",
-      "format": "photo",
-      "fb_post_id": "1325939953941168_122138203251471257",
-      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122138203251471257",
-      "fb_comment_id": "122138203251471257_1515181510505223",
-      "posted_at": "2026-11-25T15:58:41.637332+00:00"
-    },
-    "lions-ownerchair-emeritus-martha-firestone-ford-dead-at-101": {
-      "title": "Lions owner/chair emeritus Martha Firestone Ford dead at 101",
-      "slug": "lions-ownerchair-emeritus-martha-firestone-ford-dead-at-101",
-      "url": "https://ushotnews.online/article/lions-ownerchair-emeritus-martha-firestone-ford-dead-at-101",
-      "article_url": "https://ushotnews.online/article/lions-ownerchair-emeritus-martha-firestone-ford-dead-at-101",
-      "format": "photo",
-      "fb_post_id": "1325939953941168_122138203251471257",
-      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122138203251471257",
-      "fb_comment_id": "122138203251471257_1515181510505223",
-      "posted_at": "2026-11-25T15:58:41.637332+00:00"
-    },
-    "scraped-dc38bd7080": {
-      "title": "Republican wants FBI and CIA answers before questioning Nvidia chief",
-      "slug": "republican-wants-fbi-and-cia-answers-before-questioning-nvidia-chief",
-      "url": "https://ushotnews.online/article/republican-wants-fbi-and-cia-answers-before-questioning-nvidia-chief",
-      "article_url": "https://ushotnews.online/article/republican-wants-fbi-and-cia-answers-before-questioning-nvidia-chief",
-      "format": "photo",
-      "fb_post_id": "1325939953941168_122138226669471257",
-      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122138226669471257",
-      "fb_comment_id": "122138226669471257_1486643156896615",
-      "posted_at": "2026-11-25T18:06:23.916927+00:00"
-    },
-    "republican-wants-fbi-and-cia-answers-before-questioning-nvidia-chief": {
-      "title": "Republican wants FBI and CIA answers before questioning Nvidia chief",
-      "slug": "republican-wants-fbi-and-cia-answers-before-questioning-nvidia-chief",
-      "url": "https://ushotnews.online/article/republican-wants-fbi-and-cia-answers-before-questioning-nvidia-chief",
-      "article_url": "https://ushotnews.online/article/republican-wants-fbi-and-cia-answers-before-questioning-nvidia-chief",
-      "format": "photo",
-      "fb_post_id": "1325939953941168_122138226669471257",
-      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122138226669471257",
-      "fb_comment_id": "122138226669471257_1486643156896615",
-      "posted_at": "2026-11-25T18:06:23.916927+00:00"
-    },
     "scraped-5792cab241": {
       "title": "Tech billionaire plans 1,000-year floating city at sea",
       "slug": "tech-billionaire-plans-1000-year-floating-city-at-sea",
@@ -397,7 +353,29 @@
       "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122139071001471257",
       "fb_comment_id": "122139071001471257_2127837474527654",
       "posted_at": "2026-11-28T12:09:22.828486+00:00"
+    },
+    "scraped-57925acf7a": {
+      "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
+      "slug": "sonys-1000xm4c-headphones-are-a-black-friday-bargain-at-198",
+      "url": "https://ushotnews.online/article/sonys-1000xm4c-headphones-are-a-black-friday-bargain-at-198",
+      "article_url": "https://ushotnews.online/article/sonys-1000xm4c-headphones-are-a-black-friday-bargain-at-198",
+      "format": "photo",
+      "fb_post_id": "1325939953941168_122139161313471257",
+      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122139161313471257",
+      "fb_comment_id": "122139161313471257_1468187761342312",
+      "posted_at": "2026-11-28T19:54:30.052381+00:00"
+    },
+    "sonys-1000xm4c-headphones-are-a-black-friday-bargain-at-198": {
+      "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
+      "slug": "sonys-1000xm4c-headphones-are-a-black-friday-bargain-at-198",
+      "url": "https://ushotnews.online/article/sonys-1000xm4c-headphones-are-a-black-friday-bargain-at-198",
+      "article_url": "https://ushotnews.online/article/sonys-1000xm4c-headphones-are-a-black-friday-bargain-at-198",
+      "format": "photo",
+      "fb_post_id": "1325939953941168_122139161313471257",
+      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122139161313471257",
+      "fb_comment_id": "122139161313471257_1468187761342312",
+      "posted_at": "2026-11-28T19:54:30.052381+00:00"
     }
   },
-  "last_cleaned_at": "2026-11-28T12:09:16.841516+00:00"
+  "last_cleaned_at": "2026-11-28T19:54:20.619306+00:00"
 }
