@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T19:54:30.052451+00:00",
-  "posted_count": 34,
+  "last_updated": "2026-11-28T20:27:54.735740+00:00",
+  "posted_count": 36,
   "articles": {
     "scraped-5792cab241": {
       "title": "Tech billionaire plans 1,000-year floating city at sea",
@@ -375,7 +375,29 @@
       "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122139161313471257",
       "fb_comment_id": "122139161313471257_1468187761342312",
       "posted_at": "2026-11-28T19:54:30.052381+00:00"
+    },
+    "scraped-9d77a17171": {
+      "title": "Perspective: A hero's name lives on",
+      "slug": "perspective-a-heros-name-lives-on",
+      "url": "https://ushotnews.online/article/perspective-a-heros-name-lives-on",
+      "article_url": "https://ushotnews.online/article/perspective-a-heros-name-lives-on",
+      "format": "photo",
+      "fb_post_id": "1325939953941168_122139166875471257",
+      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122139166875471257",
+      "fb_comment_id": "122139166875471257_1637051134835161",
+      "posted_at": "2026-11-28T20:27:54.735643+00:00"
+    },
+    "perspective-a-heros-name-lives-on": {
+      "title": "Perspective: A hero's name lives on",
+      "slug": "perspective-a-heros-name-lives-on",
+      "url": "https://ushotnews.online/article/perspective-a-heros-name-lives-on",
+      "article_url": "https://ushotnews.online/article/perspective-a-heros-name-lives-on",
+      "format": "photo",
+      "fb_post_id": "1325939953941168_122139166875471257",
+      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122139166875471257",
+      "fb_comment_id": "122139166875471257_1637051134835161",
+      "posted_at": "2026-11-28T20:27:54.735643+00:00"
     }
   },
-  "last_cleaned_at": "2026-11-28T19:54:20.619306+00:00"
+  "last_cleaned_at": "2026-11-28T20:27:43.481650+00:00"
 }
