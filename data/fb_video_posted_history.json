@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T16:46:12.173130+00:00",
-  "posted_count": 8,
+  "last_updated": "2026-11-28T23:31:49.727723+00:00",
+  "posted_count": 9,
   "articles": {
     "dvids-video:1031155": {
       "title": "Send Me: The making of a Soldier | Week 9, BCT rite of passage",
@@ -89,7 +89,18 @@
       "fb_video_url": "https://www.facebook.com/61594137721069/videos/1190119037034840",
       "fb_comment_id": "1190119037034840_2159985961549943",
       "posted_at": "2026-11-28T16:46:12.173064+00:00"
+    },
+    "dvids-video:1031197": {
+      "title": "USS George H.W. Bush Thanksgiving Run 2026",
+      "video_url": "https://d34w7g4gy10iej.cloudfront.net/video/2611/DOD_112176498/DOD_112176498.mp4",
+      "attached_website_url": "https://ushotnews.online/article/heres-what-other-verge-readers-bought-during-black-friday",
+      "trending_score": 50.0,
+      "format": "video",
+      "fb_video_id": "4236693576629871",
+      "fb_video_url": "https://www.facebook.com/61594137721069/videos/4236693576629871",
+      "fb_comment_id": "4236693576629871_1786116362469636",
+      "posted_at": "2026-11-28T23:31:49.727663+00:00"
     }
   },
-  "last_cleaned_at": "2026-11-28T16:44:40.978498+00:00"
+  "last_cleaned_at": "2026-11-28T23:30:21.409557+00:00"
 }
