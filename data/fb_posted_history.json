@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T01:11:26.614172+00:00",
-  "posted_count": 36,
+  "last_updated": "2026-11-29T01:30:44.294951+00:00",
+  "posted_count": 38,
   "articles": {
     "scraped-1a3ec9fb0a": {
       "title": "Where the market may be mispricing risk most: AI boom, volatility, high-yield bonds",
@@ -397,7 +397,29 @@
       "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122139208281471257",
       "fb_comment_id": "122139208281471257_2175232456696960",
       "posted_at": "2026-11-29T01:11:26.614117+00:00"
+    },
+    "scraped-09c811870c": {
+      "title": "Colorado drops dominant performance as questions swirl about Deion Sanders' future with the program",
+      "slug": "colorado-drops-dominant-performance-as-questions-swirl-about-deion-sanders-future-with-the",
+      "url": "https://ushotnews.online/article/colorado-drops-dominant-performance-as-questions-swirl-about-deion-sanders-future-with-the",
+      "article_url": "https://ushotnews.online/article/colorado-drops-dominant-performance-as-questions-swirl-about-deion-sanders-future-with-the",
+      "format": "photo",
+      "fb_post_id": "1325939953941168_122139211389471257",
+      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122139211389471257",
+      "fb_comment_id": "122139211389471257_998734546163921",
+      "posted_at": "2026-11-29T01:30:44.294887+00:00"
+    },
+    "colorado-drops-dominant-performance-as-questions-swirl-about-deion-sanders-future-with-the": {
+      "title": "Colorado drops dominant performance as questions swirl about Deion Sanders' future with the program",
+      "slug": "colorado-drops-dominant-performance-as-questions-swirl-about-deion-sanders-future-with-the",
+      "url": "https://ushotnews.online/article/colorado-drops-dominant-performance-as-questions-swirl-about-deion-sanders-future-with-the",
+      "article_url": "https://ushotnews.online/article/colorado-drops-dominant-performance-as-questions-swirl-about-deion-sanders-future-with-the",
+      "format": "photo",
+      "fb_post_id": "1325939953941168_122139211389471257",
+      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122139211389471257",
+      "fb_comment_id": "122139211389471257_998734546163921",
+      "posted_at": "2026-11-29T01:30:44.294887+00:00"
     }
   },
-  "last_cleaned_at": "2026-11-29T01:11:14.532475+00:00"
+  "last_cleaned_at": "2026-11-29T01:30:33.362818+00:00"
 }
