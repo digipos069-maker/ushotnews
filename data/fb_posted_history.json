@@ -1,29 +1,7 @@
 {
-  "last_updated": "2026-11-28T20:27:54.735740+00:00",
+  "last_updated": "2026-11-29T01:11:26.614172+00:00",
   "posted_count": 36,
   "articles": {
-    "scraped-5792cab241": {
-      "title": "Tech billionaire plans 1,000-year floating city at sea",
-      "slug": "tech-billionaire-plans-1000-year-floating-city-at-sea",
-      "url": "https://ushotnews.online/article/tech-billionaire-plans-1000-year-floating-city-at-sea",
-      "article_url": "https://ushotnews.online/article/tech-billionaire-plans-1000-year-floating-city-at-sea",
-      "format": "photo",
-      "fb_post_id": "1325939953941168_122138289429471257",
-      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122138289429471257",
-      "fb_comment_id": "122138289429471257_1455424589545021",
-      "posted_at": "2026-11-26T00:12:47.657478+00:00"
-    },
-    "tech-billionaire-plans-1000-year-floating-city-at-sea": {
-      "title": "Tech billionaire plans 1,000-year floating city at sea",
-      "slug": "tech-billionaire-plans-1000-year-floating-city-at-sea",
-      "url": "https://ushotnews.online/article/tech-billionaire-plans-1000-year-floating-city-at-sea",
-      "article_url": "https://ushotnews.online/article/tech-billionaire-plans-1000-year-floating-city-at-sea",
-      "format": "photo",
-      "fb_post_id": "1325939953941168_122138289429471257",
-      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122138289429471257",
-      "fb_comment_id": "122138289429471257_1455424589545021",
-      "posted_at": "2026-11-26T00:12:47.657478+00:00"
-    },
     "scraped-1a3ec9fb0a": {
       "title": "Where the market may be mispricing risk most: AI boom, volatility, high-yield bonds",
       "slug": "where-the-market-may-be-mispricing-risk-most-ai-boom-volatility-high-yield-bonds",
@@ -397,7 +375,29 @@
       "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122139166875471257",
       "fb_comment_id": "122139166875471257_1637051134835161",
       "posted_at": "2026-11-28T20:27:54.735643+00:00"
+    },
+    "scraped-966ad03aae": {
+      "title": "US Army courts data center developers to keep military bases powered during potential grid outages",
+      "slug": "us-army-courts-data-center-developers-to-keep-military-bases-powered-during-potential-grid",
+      "url": "https://ushotnews.online/article/us-army-courts-data-center-developers-to-keep-military-bases-powered-during-potential-grid",
+      "article_url": "https://ushotnews.online/article/us-army-courts-data-center-developers-to-keep-military-bases-powered-during-potential-grid",
+      "format": "photo",
+      "fb_post_id": "1325939953941168_122139208281471257",
+      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122139208281471257",
+      "fb_comment_id": "122139208281471257_2175232456696960",
+      "posted_at": "2026-11-29T01:11:26.614117+00:00"
+    },
+    "us-army-courts-data-center-developers-to-keep-military-bases-powered-during-potential-grid": {
+      "title": "US Army courts data center developers to keep military bases powered during potential grid outages",
+      "slug": "us-army-courts-data-center-developers-to-keep-military-bases-powered-during-potential-grid",
+      "url": "https://ushotnews.online/article/us-army-courts-data-center-developers-to-keep-military-bases-powered-during-potential-grid",
+      "article_url": "https://ushotnews.online/article/us-army-courts-data-center-developers-to-keep-military-bases-powered-during-potential-grid",
+      "format": "photo",
+      "fb_post_id": "1325939953941168_122139208281471257",
+      "fb_post_url": "https://www.facebook.com/122098704405471257/posts/122139208281471257",
+      "fb_comment_id": "122139208281471257_2175232456696960",
+      "posted_at": "2026-11-29T01:11:26.614117+00:00"
     }
   },
-  "last_cleaned_at": "2026-11-28T20:27:43.481650+00:00"
+  "last_cleaned_at": "2026-11-29T01:11:14.532475+00:00"
 }
