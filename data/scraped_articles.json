@@ -1,5 +1,449 @@
 [
   {
+    "id": "scraped-08a9b1dd06",
+    "slug": "nvidias-huang-said-i-do-not-recall-138-times-when-questioned-by-the-house",
+    "guid": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+    "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
+    "content": [
+      "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Nvidia's Huang said 'I do not recall' 138 times when questio... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T03:49:54+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-eff698ee31",
+    "slug": "trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secr",
+    "guid": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+    "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary.",
+    "content": [
+      "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Trump picks UN Ambassador Mike Waltz, who added a journalist... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T05:33:26+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-04bea894d3",
+    "slug": "trump-announces-plans-to-rename-california-mountain-peak-national-forest-in-honor-of-john-",
+    "guid": "https://www.foxnews.com/politics/trump-announces-plans-rename-california-mountain-peak-national-forest-honor-john-wayne",
+    "title": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "President Trump announced plans Friday to rename a California mountain peak and the San Bernardino National Forest in honor of Old Hollywood legend John Wayne.",
+    "content": [
+      "President Trump announced plans Friday to rename a California mountain peak and the San Bernardino National Forest in honor of Old Hollywood legend John Wayne.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/john-trump-split.png?ve=1&tl=1",
+    "imageCaption": "Trump announces plans to rename California mountain peak, na... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T01:24:23+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7150167bae",
+    "slug": "russian-allies-demand-repatriation-of-citizens-recruited-to-military-under-false-pretenses",
+    "guid": "https://www.foxnews.com/world/russian-allies-demand-repatriation-citizens-recruited-military-false-pretenses-report",
+    "title": "Russian allies demand repatriation of citizens recruited to military under false pretenses: report",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Kazakhstan and Kyrgyzstan pressed Moscow to return citizens recruited into the Russian military under the guise of civilian jobs, reports say.",
+    "content": [
+      "Kazakhstan and Kyrgyzstan pressed Moscow to return citizens recruited into the Russian military under the guise of civilian jobs, reports say.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/kyrgyzstan-foreign-ministry-bishkek.jpg?ve=1&tl=1",
+    "imageCaption": "Russian allies demand repatriation of citizens recruited to ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T01:26:09+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d3811114f1",
+    "slug": "bomb-threat-forces-evacuation-of-new-york-city-jewish-school-just-hours-before-hanukkah",
+    "guid": "https://www.foxnews.com/media/bomb-threat-forces-evacuation-new-york-city-jewish-school-hours-before-hanukkah",
+    "title": "Bomb threat forces evacuation of New York City Jewish school just hours before Hanukkah",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "A Jewish school on New York City&apos;s Upper East Side was evacuated after an anonymous bomb threat hours before Hanukkah, as NYPD officers searched.",
+    "content": [
+      "A Jewish school on New York City&apos;s Upper East Side was evacuated after an anonymous bomb threat hours before Hanukkah, as NYPD officers searched.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/NYPD-PARK-EAST-2025-1.jpg?ve=1&tl=1",
+    "imageCaption": "Bomb threat forces evacuation of New York City Jewish school... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T02:04:05+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e4ba4bec3e",
+    "slug": "trump-invokes-reagans-peace-through-strength-doctrine-calls-for-15t-defense-budget",
+    "guid": "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
+    "title": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "President Donald Trump invoked Reagan&apos;s peace through strength doctrine while pressing Congress to pass a $1.5 trillion defense budget at the forum.",
+    "content": [
+      "President Donald Trump invoked Reagan&apos;s peace through strength doctrine while pressing Congress to pass a $1.5 trillion defense budget at the forum.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/d510376a-trump-reagan-national-defense-forum.jpg?ve=1&tl=1",
+    "imageCaption": "Trump invokes Reagan's 'peace through strength' doctrine, ca... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T02:08:47+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-907cb4b2c6",
+    "slug": "cowboys-owner-jerry-jones-believes-we-havent-seen-the-last-of-troy-aikman-as-tv-broadcaste",
+    "guid": "https://www.foxnews.com/outkick-sports/cowboys-owner-jerry-jones-believes-we-havent-seen-last-troy-aikman-tv-broadcaster",
+    "title": "Cowboys owner Jerry Jones believes 'we haven't seen the last of Troy' Aikman as TV broadcaster",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Jerry Jones says Troy Aikman has plenty left in the booth after his ESPN exit, calling the Monday Night Football voice an outstanding commentator.",
+    "content": [
+      "Jerry Jones says Troy Aikman has plenty left in the booth after his ESPN exit, calling the Monday Night Football voice an outstanding commentator.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/jerry-jones-cowboys-eagles-game-fox-news_.jpg?ve=1&tl=1",
+    "imageCaption": "Cowboys owner Jerry Jones believes 'we haven't seen the last... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T02:17:05+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e7404c7150",
+    "slug": "brock-purdy-does-not-travel-with-49ers-as-wife-is-expecting-their-second-child-reports",
+    "guid": "https://www.foxnews.com/outkick-sports/brock-purdy-not-travel-49ers-wife-expecting-second-child-reports",
+    "title": "Brock Purdy does not travel with 49ers as wife is expecting their second child: reports",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Brock Purdy was cleared from injury for the San Francisco 49ers&apos; game against the New York Giants, but his wife&apos;s expected second child kept him from traveling Friday.",
+    "content": [
+      "Brock Purdy was cleared from injury for the San Francisco 49ers&apos; game against the New York Giants, but his wife&apos;s expected second child kept him from traveling Friday.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brock-purdy-walks-field-49ers.jpg?ve=1&tl=1",
+    "imageCaption": "Brock Purdy does not travel with 49ers as wife is expecting ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T02:37:44+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-2ee84b750d",
+    "slug": "trump-taps-un-ambassador-mike-waltz-for-white-house-press-secretary-role",
+    "guid": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+    "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "President Donald Trump announced U.S. Ambassador to the United Nations Mike Waltz will serve as the next White House press secretary at the beginning of 2027.",
+    "content": [
+      "President Donald Trump announced U.S. Ambassador to the United Nations Mike Waltz will serve as the next White House press secretary at the beginning of 2027.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/05/931/523/mike-waltz.png?ve=1&tl=1",
+    "imageCaption": "Trump taps UN Ambassador Mike Waltz for White House press se... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T04:36:38+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-5645cb6e05",
+    "slug": "utah-keeps-undefeated-season-alive-with-jaw-dropping-comeback-win-in-big-12-championship-g",
+    "guid": "https://www.foxnews.com/outkick-sports/utah-keeps-undefeated-season-alive-jaw-dropping-comeback-win-big-12-championship-game",
+    "title": "Utah keeps undefeated season alive with jaw-dropping comeback win in Big 12 championship game",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Devon Dampier and Utah trailed Texas Tech 33-14 before a late rally in Arlington kept the Utes&apos; undefeated season alive in the final Big 12 title game.",
+    "content": [
+      "Devon Dampier and Utah trailed Texas Tech 33-14 before a late rally in Arlington kept the Utes&apos; undefeated season alive in the final Big 12 title game.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/dampier.png?ve=1&tl=1",
+    "imageCaption": "Utah keeps undefeated season alive with jaw-dropping comebac... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T05:30:03+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c9ebce7c11",
+    "slug": "china-has-the-worlds-highest-carbon-emissions-its-also-the-worlds-biggest-exporter-of-gree",
+    "guid": "108561690",
+    "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+    "content": [
+      "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "World",
+    "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "China has the world’s highest carbon emissions. It’s also th... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T06:00:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "World",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d686f1790b",
+    "slug": "trump-names-michael-waltz-as-white-house-press-secretary",
+    "guid": "108565188",
+    "title": "Trump names Michael Waltz as White House press secretary",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+    "content": [
+      "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Trump names Michael Waltz as White House press secretary... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T06:23:33+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-39eeef3b27",
     "slug": "new-campaign-finance-reports-show-how-dems-eyeing-2028-set-themselves-up-in-2026",
     "guid": "000001a2-4240-db59-a3a6-5a73f0570000",
