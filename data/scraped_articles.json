@@ -1,5 +1,597 @@
 [
   {
+    "id": "scraped-0483545f65",
+    "slug": "senator-aoc-chuck-schumers-retirement-avoids-a-brewing-2028-challenge",
+    "guid": "000001a2-4bf0-dd77-a5eb-cbf4c41d0000",
+    "title": "‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge",
+    "kicker": "POLITICO POLITICS EXCLUSIVE",
+    "summary": "Rep. Alexandria Ocasio-Cortez has the right of first refusal for the now-open New York Senate seat, more than a dozen Democrats told POLITICO.",
+    "content": [
+      "Rep. Alexandria Ocasio-Cortez has the right of first refusal for the now-open New York Senate seat, more than a dozen Democrats told POLITICO.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Politico Politics newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://static.politico.com/0f/ca/f18d49c8459080afe151317d8dd4/https-delivery-gettyimages.com/downloads/1389960523",
+    "imageCaption": "‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2... Reported by Politico Politics.",
+    "author": {
+      "name": "Politico Politics Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T15:38:12+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "PoliticoPolitics",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ee99a0760e",
+    "slug": "youtube-is-demonetizing-ai-music",
+    "guid": "https://www.theverge.com/?p=1051064",
+    "title": "YouTube is demonetizing AI music",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [&#8230;]",
+    "content": [
+      "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "YouTube is demonetizing AI music... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T16:21:15+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-71677f702d",
+    "slug": "the-uncredited-father-of-the-cd-has-died",
+    "guid": "https://www.theverge.com/?p=1051076",
+    "title": "The uncredited father of the CD has died",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have [&#8230;]",
+    "content": [
+      "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The uncredited father of the CD has died... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T18:25:27+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e01a741854",
+    "slug": "apple-could-build-an-app-store-for-ai-agents",
+    "guid": "https://www.theverge.com/?p=1051081",
+    "title": "Apple could build an App Store for AI agents",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+    "content": [
+      "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Apple could build an App Store for AI agents... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T19:11:59+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f3e45902fc",
+    "slug": "a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+    "guid": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+    "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+    "content": [
+      "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "A skyscraper in Saudi Arabia's capital is hit in attack clai... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T17:13:38+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-0b3e36e415",
+    "slug": "gadi-eisenkot-set-to-become-israels-next-prime-minister-heres-what-to-know",
+    "guid": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+    "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+    "content": [
+      "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Gadi Eisenkot set to become Israel's next prime minister: He... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T20:46:57+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-8dafa1eaf1",
+    "slug": "tnas-harley-hudson-describes-the-difference-between-wrestling-in-the-us-vs-overseas",
+    "guid": "https://www.foxnews.com/outkick-sports/tna-harley-hudson-describes-difference-wrestling-us-vs-overseas",
+    "title": "TNA's Harley Hudson describes the difference between wrestling in the US vs overseas",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Harley Hudson opens up about adjusting from England&apos;s laid-back wrestling shows to America&apos;s bigger, more organized scale as a TNA Knockouts star.",
+    "content": [
+      "Harley Hudson opens up about adjusting from England&apos;s laid-back wrestling shows to America&apos;s bigger, more organized scale as a TNA Knockouts star.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/TNA-Harley-Hudson-12626-1.jpg?ve=1&tl=1",
+    "imageCaption": "TNA's Harley Hudson describes the difference between wrestli... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T21:04:31+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-947b7f5829",
+    "slug": "saturday-night-live-mocks-fiery-senate-nvidia-hearing-over-alleged-chinese-spy-affair",
+    "guid": "https://www.foxnews.com/media/saturday-night-live-mocks-fiery-senate-nvidia-hearing-over-alleged-chinese-spy-affair",
+    "title": "'Saturday Night Live' mocks fiery Senate Nvidia hearing over alleged Chinese spy affair",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Saturday Night Live mocked the Nvidia hearing as Bowen Yang&apos;s Jensen Huang faced skit questions over chip diversions to China and an alleged Chinese spy.",
+    "content": [
+      "Saturday Night Live mocked the Nvidia hearing as Bowen Yang&apos;s Jensen Huang faced skit questions over chip diversions to China and an alleged Chinese spy.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/BOWEN-YANG-JENSEN-HUANG.jpg?ve=1&tl=1",
+    "imageCaption": "'Saturday Night Live' mocks fiery Senate Nvidia hearing over... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T21:12:26+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-0b3e4b731a",
+    "slug": "ole-miss-and-usc-ironically-heading-to-las-vegas-bowl-after-cancelling-home-and-home-serie",
+    "guid": "https://www.foxnews.com/outkick-sports/ole-miss-usc-ironically-heading-las-vegas-bowl-after-cancelling-home-and-home-series",
+    "title": "Ole Miss and USC ironically heading to Las Vegas Bowl after cancelling home-and-home series",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Ole Miss and USC meet in the Las Vegas Bowl on New Year&apos;s Eve after the two schools canceled a planned home-and-home series during the 2024 offseason.",
+    "content": [
+      "Ole Miss and USC meet in the Las Vegas Bowl on New Year&apos;s Eve after the two schools canceled a planned home-and-home series during the 2024 offseason.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/trinidad-chambliss-florida-gators-timeout.jpg?ve=1&tl=1",
+    "imageCaption": "Ole Miss and USC ironically heading to Las Vegas Bowl after ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T21:17:02+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-39f1054bc1",
+    "slug": "iran-warns-civilian-planes-could-be-mistaken-for-military-aircraft-as-new-missile-debuts",
+    "guid": "https://www.foxnews.com/world/iran-warns-civilian-planes-could-mistaken-military-aircraft-new-missile-debuts",
+    "title": "Iran warns civilian planes could be mistaken for military aircraft as new missile debuts",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Iran warns civilian aircraft could be misidentified near the Strait of Hormuz as electronic warfare and GPS interference prompt a NOTAM to Jan. 10, 2027.",
+    "content": [
+      "Iran warns civilian aircraft could be misidentified near the Strait of Hormuz as electronic warfare and GPS interference prompt a NOTAM to Jan. 10, 2027.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/931/523/iranian-fighter-jets.jpg?ve=1&tl=1",
+    "imageCaption": "Iran warns civilian planes could be mistaken for military ai... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T21:36:41+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-486aa35dd6",
+    "slug": "paul-george-confronts-courtside-fan-during-celtics-nba-cup-win-over-pistons-watch-your-mou",
+    "guid": "https://www.foxnews.com/outkick-sports/paul-george-confronts-courtside-fan-celtics-nba-cup-win-pistons-watch-your-mouth",
+    "title": "Paul George confronts courtside fan during Celtics' NBA Cup win over Pistons: 'Watch your mouth!'",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Paul George pointed at a courtside fan and yelled Watch your mouth! after a hard foul in Detroit, as security briefly escorted the heckler out.",
+    "content": [
+      "Paul George pointed at a courtside fan and yelled Watch your mouth! after a hard foul in Detroit, as security briefly escorted the heckler out.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/paul-george-boston-celtics-detroit-pistons.jpg?ve=1&tl=1",
+    "imageCaption": "Paul George confronts courtside fan during Celtics' NBA Cup ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T21:45:11+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-4a89c9db1e",
+    "slug": "the-hitchhikers-guide-to-how-schumers-retirement-is-really-about-ocasio-cortez",
+    "guid": "https://www.foxnews.com/politics/hitchhikers-guide-how-schumers-retirement-really-about-ocasio-cortez",
+    "title": "The Hitchhiker’s Guide to how Schumer’s retirement is really about Ocasio-Cortez",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Chuck Schumer&apos;s retirement sets up a 2028 dilemma for Alexandria Ocasio-Cortez: run for his New York Senate seat or launch a White House bid.",
+    "content": [
+      "Chuck Schumer&apos;s retirement sets up a 2028 dilemma for Alexandria Ocasio-Cortez: run for his New York Senate seat or launch a White House bid.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/schumer-van-hollen-press-conference.jpg?ve=1&tl=1",
+    "imageCaption": "The Hitchhiker’s Guide to how Schumer’s retirement is really... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T21:50:49+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-56b5083c99",
+    "slug": "cleveland-browns-linebacker-carson-schwesinger-taken-by-ambulance-to-hospital-with-multipl",
+    "guid": "https://www.foxnews.com/outkick-sports/cleveland-browns-linebacker-carson-schwesinger-taken-ambulance-hospital-multiple-leg-fractures",
+    "title": "Cleveland Browns linebacker Carson Schwesinger taken by ambulance to hospital with multiple leg fractures",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Cleveland Browns linebacker Carson Schwesinger was carted off with a broken leg against the Cincinnati Bengals, then taken by ambulance to get more care.",
+    "content": [
+      "Cleveland Browns linebacker Carson Schwesinger was carted off with a broken leg against the Cincinnati Bengals, then taken by ambulance to get more care.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/931/523/carson-schwesinger-browns.jpg?ve=1&tl=1",
+    "imageCaption": "Cleveland Browns linebacker Carson Schwesinger taken by ambu... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T22:14:06+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9342829d64",
+    "slug": "how-new-student-loan-limits-could-upend-a-growing-healthcare-profession",
+    "guid": "108549246",
+    "title": "How new student loan limits could upend a growing healthcare profession",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "A provision in the One Big Beautiful Bill Act limits graduate student borrowing, a policy some say will deter students from pursuing careers in healthcare.",
+    "content": [
+      "A provision in the One Big Beautiful Bill Act limits graduate student borrowing, a policy some say will deter students from pursuing careers in healthcare.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "How new student loan limits could upend a growing healthcare... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-05T14:30:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-56688f7fc2",
+    "slug": "no-evidence-huang-nvidia-committed-a-crime-but-investigation-continues-attorney-general-to",
+    "guid": "108565246",
+    "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+    "content": [
+      "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "No evidence Huang, Nvidia committed a crime but investigatio... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T20:23:06+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-09418f2e6f",
+    "slug": "senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028-ending-long-run-on-his",
+    "guid": "108565243",
+    "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
+    "content": [
+      "Schumer's retirement will set off a rare open primary to replace him in New York.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Senate Democratic leader Chuck Schumer won't seek reelection... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T17:21:36+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-2db385a5cd",
     "slug": "there-are-too-many-yearly-app-recaps",
     "guid": "https://www.theverge.com/?p=1050556",
