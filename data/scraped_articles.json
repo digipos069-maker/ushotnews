@@ -1,5 +1,301 @@
 [
   {
+    "id": "scraped-0b183472ab",
+    "slug": "trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+    "guid": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+    "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
+    "content": [
+      "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Trump renames 2 California landmarks in honor of John Wayne ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T00:28:49+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-364114f457",
+    "slug": "national-guard-brings-christmas-cheer-to-dc-children-as-trumps-capital-safety-crackdown-to",
+    "guid": "https://www.foxnews.com/politics/national-guard-brings-christmas-cheer-dc-children-trumps-capital-safety-crackdown-tops-20000-arrests",
+    "title": "National Guard brings Christmas cheer to DC children as Trump's capital safety crackdown tops 20,000 arrests",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "National Guard troops marched five miles through Washington, D.C., carrying Christmas presents for young patients at Children&apos;s National Hospital.",
+    "content": [
+      "National Guard troops marched five miles through Washington, D.C., carrying Christmas presents for young patients at Children&apos;s National Hospital.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/national-guard-dc-.png?ve=1&tl=1",
+    "imageCaption": "National Guard brings Christmas cheer to DC children as Trum... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T01:28:16+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-b768458038",
+    "slug": "texas-is-now-rightfully-fearing-a-cfp-drop-that-could-mean-a-lost-bye-after-georgia-wins-s",
+    "guid": "https://www.foxnews.com/outkick-sports/georgia-owned-atlanta-one-last-time-leaving-arch-manning-texas-sweat-cfp-rankings-drop-top-4",
+    "title": "Texas is now rightfully fearing a CFP drop that could mean a lost bye after Georgia wins SEC",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Georgia dominated the final SEC Championship game, hounding Arch Manning all day in Atlanta as the CFP committee faces a tough call on the Longhorns.",
+    "content": [
+      "Georgia dominated the final SEC Championship game, hounding Arch Manning all day in Atlanta as the CFP committee faces a tough call on the Longhorns.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/arch-manning-touchdown-sec-championship-fox-news__002.jpg?ve=1&tl=1",
+    "imageCaption": "Texas is now rightfully fearing a CFP drop that could mean a... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T01:52:07+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7c23798fb5",
+    "slug": "trumps-transportation-chief-sean-duffy-orders-faa-to-protect-john-wayne-airport-name-in-ca",
+    "guid": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
+    "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Sean Duffy says the FAA will keep John Wayne Airport&apos;s name on federal charts and add new waypoints JOHNW, WAYNN and TDUKE over Orange County.",
+    "content": [
+      "Sean Duffy says the FAA will keep John Wayne Airport&apos;s name on federal charts and add new waypoints JOHNW, WAYNN and TDUKE over Orange County.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/931/523/sean-duffy-listening-trucker-presser.jpg?ve=1&tl=1",
+    "imageCaption": "Trump’s transportation chief Sean Duffy orders FAA to protec... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T01:52:45+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-93fb268ed2",
+    "slug": "lost-star-daniel-dae-kim-rips-mamdani-after-brutal-subway-beating-turned-deadly",
+    "guid": "https://www.foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly",
+    "title": "‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Daniel Dae Kim calls out Mayor Zohran Mamdani over the death of Brooklyn chef Jacky Liang, asking if the mayor will be the change he promised.",
+    "content": [
+      "Daniel Dae Kim calls out Mayor Zohran Mamdani over the death of Brooklyn chef Jacky Liang, asking if the mayor will be the change he promised.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/daniel-dae-kim-split-1.jpg?ve=1&tl=1",
+    "imageCaption": "‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T02:36:11+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-5c402dcc45",
+    "slug": "stephen-baldwin-says-sean-penn-called-his-sobriety-a-sign-of-weakness-and-got-him-fired",
+    "guid": "https://www.foxnews.com/entertainment/stephen-baldwin-sean-penn-called-sobriety-sign-weakness-got-fired",
+    "title": "Stephen Baldwin says Sean Penn called his sobriety a sign of weakness and got him fired",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Stephen Baldwin says Sean Penn got him fired from Casualties of War and mocked his sobriety, telling him he was only sober because he was weak.",
+    "content": [
+      "Stephen Baldwin says Sean Penn got him fired from Casualties of War and mocked his sobriety, telling him he was only sober because he was weak.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/stephen-baldwin.jpg?ve=1&tl=1",
+    "imageCaption": "Stephen Baldwin says Sean Penn called his sobriety a sign of... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T02:43:35+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-b08ee847e2",
+    "slug": "kansas-coach-bill-self-undergoes-heart-procedure-will-miss-the-teams-next-game",
+    "guid": "https://www.foxnews.com/outkick-sports/kansas-coach-bill-self-undergoes-heart-procedure-miss-teams-next-game",
+    "title": "Kansas coach Bill Self undergoes heart procedure, will miss the team's next game",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Bill Self underwent a heart procedure after feeling unwell following Kansas basketball practice, with Jacque Vaughn stepping in to coach against Missouri.",
+    "content": [
+      "Bill Self underwent a heart procedure after feeling unwell following Kansas basketball practice, with Jacque Vaughn stepping in to coach against Missouri.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/bill-self-kansas-jayhawks-allen-fieldhouse.jpg?ve=1&tl=1",
+    "imageCaption": "Kansas coach Bill Self undergoes heart procedure, will miss ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T03:34:15+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-665119f3e1",
+    "slug": "indiana-tops-ucla-to-win-second-straight-big-ten-title-punches-ticket-to-college-football-",
+    "guid": "https://www.foxnews.com/outkick-sports/indiana-tops-ucla-win-second-straight-big-ten-title-punches-ticket-college-football-playoff",
+    "title": "Indiana tops UCLA to win second-straight Big Ten title, punches ticket to College Football Playoff",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Indiana Hoosiers football won a second straight Big Ten title, beating UCLA 31-21 at Lucas Oil Stadium to lock in a College Football Playoff berth.",
+    "content": [
+      "Indiana Hoosiers football won a second straight Big Ten title, beating UCLA 31-21 at Lucas Oil Stadium to lock in a College Football Playoff berth.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/hoosiers-celebrate-2.png?ve=1&tl=1",
+    "imageCaption": "Indiana tops UCLA to win second-straight Big Ten title, punc... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-06T04:57:40+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-a0e494d12a",
     "slug": "openai-and-anthropic-found-weaknesses-in-internet-cryptography",
     "guid": "https://www.theverge.com/?p=1050928",
