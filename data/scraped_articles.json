@@ -1,5 +1,1263 @@
 [
   {
+    "id": "scraped-ac82fd27f5",
+    "slug": "progressives-are-waiting-on-aoc",
+    "guid": "000001a2-4ed4-dd77-a5eb-cff4abf90000",
+    "title": "Progressives are waiting on AOC",
+    "kicker": "POLITICO POLITICS EXCLUSIVE",
+    "summary": "Progressives are waiting on AOC",
+    "content": [
+      "WASHINGTON — In a developing report from the Politics desk, officials and industry leaders addressed the latest developments.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Politico Politics newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Progressives are waiting on AOC... Reported by Politico Politics.",
+    "author": {
+      "name": "Politico Politics Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T10:45:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "PoliticoPolitics",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f7f6c16162",
+    "slug": "beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+    "guid": "https://www.theverge.com/?p=1051110",
+    "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The trailer follows a teaser the other day, and has been playing in front of the re-release of the live-action Spider-Man: Brand New [&#8230;]",
+    "content": [
+      "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The trailer follows a teaser the other day, and has been playing in front of the re-release of the live-action Spider-Man: Brand New [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Beyond the Spider-Verse’s first trailer asks what makes Mile... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T09:00:02+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-fcbf0e5ce6",
+    "slug": "the-biggest-game-of-the-year-is-made-up-of-the-tiniest-details",
+    "guid": "https://www.theverge.com/?p=1037525",
+    "title": "The biggest game of the year is made up of the tiniest details",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "There is a lot you can do in Grand Theft Auto VI, and the game tracks much of it. So far during my time in Vice City I've died 30 times (twice from exploding), sold more than $10,000 worth of illegal drugs, and survived a fall of 193 feet. That's all typical GTA stuff. But [&#8230;]",
+    "content": [
+      "There is a lot you can do in Grand Theft Auto VI, and the game tracks much of it. So far during my time in Vice City I've died 30 times (twice from exploding), sold more than $10,000 worth of illegal drugs, and survived a fall of 193 feet. That's all typical GTA stuff. But [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The biggest game of the year is made up of the tiniest detai... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T12:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-fb3ec5b28d",
+    "slug": "tesla-and-spacex-give-up-on-their-mega-merger",
+    "guid": "https://www.theverge.com/?p=1051133",
+    "title": "Tesla and SpaceX give up on their mega merger",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Tesla and SpaceX have ended talks on a possible merger, leaving Elon Musk's companies separate for now. Musk, who serves as CEO of both companies, had previously called the merger \"a good idea,\" but admitted that the required shareholder approval for any deal was \"a high hurdle to try to achieve.\" Special committees had been [&#8230;]",
+    "content": [
+      "Tesla and SpaceX have ended talks on a possible merger, leaving Elon Musk's companies separate for now. Musk, who serves as CEO of both companies, had previously called the merger \"a good idea,\" but admitted that the required shareholder approval for any deal was \"a high hurdle to try to achieve.\" Special committees had been [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Tesla and SpaceX give up on their mega merger... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T12:14:03+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ec0d73b85c",
+    "slug": "welcome-to-the-age-of-ai-paranoia",
+    "guid": "https://www.theverge.com/?p=1049105",
+    "title": "Welcome to the age of AI paranoia",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [&#8230;]",
+    "content": [
+      "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Welcome to the age of AI paranoia... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T12:30:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-aeae1c516b",
+    "slug": "2026-was-the-make-or-break-year-for-foldable-phones",
+    "guid": "https://www.theverge.com/?p=1043295",
+    "title": "2026 was the make-or-break year for foldable phones",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "This was the year that foldable phones changed for good. They changed shape, the market matured, perhaps they even went mainstream, mostly thanks to Apple's arrival. Whether all of us are flipping and folding our phones this way and that 10 years from now, or slab phones are all that anyone uses, we'll point to [&#8230;]",
+    "content": [
+      "This was the year that foldable phones changed for good. They changed shape, the market matured, perhaps they even went mainstream, mostly thanks to Apple's arrival. Whether all of us are flipping and folding our phones this way and that 10 years from now, or slab phones are all that anyone uses, we'll point to [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "2026 was the make-or-break year for foldable phones... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T13:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7d70c2182e",
+    "slug": "wing-and-doordash-are-expanding-drone-delivery-to-seven-new-cities-in-2027",
+    "guid": "https://www.theverge.com/?p=1051170",
+    "title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "DoorDash is expanding its partnership with Wing, the drone delivery offshoot from Alphabet, scaling to 50 communities across 10 major cities in 2027, the companies said Monday. Starting next year, Wing drones bearing DoorDash orders will fly over Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix, and Philadelphia, joining existing operations in Dallas-Fort Worth, Atlanta, and [&#8230;]",
+    "content": [
+      "DoorDash is expanding its partnership with Wing, the drone delivery offshoot from Alphabet, scaling to 50 communities across 10 major cities in 2027, the companies said Monday. Starting next year, Wing drones bearing DoorDash orders will fly over Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix, and Philadelphia, joining existing operations in Dallas-Fort Worth, Atlanta, and [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Wing and DoorDash are expanding drone delivery to seven new ... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T13:36:48+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-24717edded",
+    "slug": "the-new-york-times-is-buying-letterboxd-for-330-million",
+    "guid": "https://www.theverge.com/?p=1051175",
+    "title": "The New York Times is buying Letterboxd for $330 million",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "The New York Times is acquiring Letterboxd, the social platform where you can track and talk about the films you've watched, for $330 million. Under the deal, Letterboxd will remain free to access, while offering the same subscription options. The NYT says Letterboxd will continue operating as a standalone platform with the same leadership team [&#8230;]",
+    "content": [
+      "The New York Times is acquiring Letterboxd, the social platform where you can track and talk about the films you've watched, for $330 million. Under the deal, Letterboxd will remain free to access, while offering the same subscription options. The NYT says Letterboxd will continue operating as a standalone platform with the same leadership team [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The New York Times is buying Letterboxd for $330 million... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T13:38:39+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-cdad389134",
+    "slug": "death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins",
+    "guid": "https://www.npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins",
+    "title": "Death penalty trial for gunman in Buffalo supermarket mass shooting begins",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The death penalty trial of Payton Gendron, who killed 10 Black people in a Buffalo supermarket, begins Monday. He is already serving life in prison after pleading guilty to state charges.",
+    "content": [
+      "The death penalty trial of Payton Gendron, who killed 10 Black people in a Buffalo supermarket, begins Monday. He is already serving life in prison after pleading guilty to state charges.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Death penalty trial for gunman in Buffalo supermarket mass s... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T09:44:28+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9fe8a2832e",
+    "slug": "holidays-have-you-feeling-bloated-read-this-before-reaching-for-supplements",
+    "guid": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
+    "title": "Holidays have you feeling bloated? Read this before reaching for supplements",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and digestion.",
+    "content": [
+      "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and digestion.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Holidays have you feeling bloated? Read this before reaching... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f05af1be6e",
+    "slug": "inside-the-playbook-of-aggressive-skincare-stores-according-to-former-employees",
+    "guid": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
+    "title": "Inside the playbook of aggressive skincare stores, according to former employees",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "From exploiting customers' insecurities to targeting older shoppers, the tactics are designed to maximize sales. Workers can earn thousands of dollars a week.",
+    "content": [
+      "From exploiting customers' insecurities to targeting older shoppers, the tactics are designed to maximize sales. Workers can earn thousands of dollars a week.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Inside the playbook of aggressive skincare stores, according... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ee0c74b8d2",
+    "slug": "a-california-lawmaker-wants-to-stop-ai-from-being-used-to-write-the-states-laws",
+    "guid": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+    "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
+    "content": [
+      "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "A California lawmaker wants to stop AI from being used to wr... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f21a00fe8a",
+    "slug": "he-loved-his-public-radio-job-then-alabama-passed-the-gulf-of-america-law",
+    "guid": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
+    "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
+    "content": [
+      "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "He loved his public radio job. Then Alabama passed the 'Gulf... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T10:01:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1b67a32de6",
+    "slug": "gadi-eisenkot-set-to-become-israels-new-pm-and-chuck-schumer-wont-seek-reelection",
+    "guid": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+    "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+    "content": [
+      "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schu... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T12:09:08+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-96b47f7de7",
+    "slug": "malaysia-deports-1450-myanmar-nationals-including-children-despite-safety-fears",
+    "guid": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+    "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
+    "content": [
+      "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "World",
+    "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Malaysia deports 1,450 Myanmar nationals, including children... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T13:51:42+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "World",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-70334affbd",
+    "slug": "tv-star-patricia-heaton-asked-god-for-help-with-drinking-went-on-to-create-non-alcoholic-w",
+    "guid": "https://www.foxnews.com/food-drink/tv-star-patricia-heaton-thrives-beautiful-line-non-alcoholic-wines-just-35-calories-glass",
+    "title": "TV star Patricia Heaton asked God for help with drinking, went on to create non-alcoholic wine",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "TV star Patricia Heaton opens up to Fox News Digital about a new line of non-alcoholic wines called Solubrae that she started with her husband, David Hunt, as a celebratory drink option.",
+    "content": [
+      "TV star Patricia Heaton opens up to Fox News Digital about a new line of non-alcoholic wines called Solubrae that she started with her husband, David Hunt, as a celebratory drink option.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/patricia-heaton.jpg?ve=1&tl=1",
+    "imageCaption": "TV star Patricia Heaton asked God for help with drinking, we... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T13:00:38+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-3595d9521d",
+    "slug": "what-do-you-think-hoa-hikes-monthly-fees-to-2500",
+    "guid": "https://www.foxnews.com/us/what-do-you-think-hoa-hikes-monthly-fees-2500",
+    "title": "WHAT DO YOU THINK? HOA hikes monthly fees to $2,500",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "A homeowners association (HOA) stunned a community in North Carolina by raising its monthly fees to $2,500. Give us your thoughts here.",
+    "content": [
+      "A homeowners association (HOA) stunned a community in North Carolina by raising its monthly fees to $2,500. Give us your thoughts here.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Magnolia-Cove-HOA-fight_001.jpg?ve=1&tl=1",
+    "imageCaption": "WHAT DO YOU THINK? HOA hikes monthly fees to $2,500... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T13:16:43+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-b8c8612af2",
+    "slug": "bills-coach-drops-cryptic-reason-for-stud-wide-receivers-absence-in-loss-to-patriots",
+    "guid": "https://www.foxnews.com/outkick-sports/bills-coach-drops-cryptic-reason-stud-wide-receiver-absence-loss-patriots",
+    "title": "Bills coach drops cryptic reason for stud wide receiver's absence in loss to Patriots",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Keon Coleman was a healthy scratch in the Buffalo Bills&apos; 26-24 loss to the New England Patriots, with Joe Brady saying it was for disciplinary reasons.",
+    "content": [
+      "Keon Coleman was a healthy scratch in the Buffalo Bills&apos; 26-24 loss to the New England Patriots, with Joe Brady saying it was for disciplinary reasons.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/keon-coleman-celebrates-catch-bills.jpg?ve=1&tl=1",
+    "imageCaption": "Bills coach drops cryptic reason for stud wide receiver's ab... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T13:36:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-14499ce68d",
+    "slug": "transgender-youtuber-sides-with-parents-against-minor-transition-procedures-ahead-of-supre",
+    "guid": "https://www.foxnews.com/politics/transgender-youtuber-sides-parents-against-minor-transition-procedures-ahead-supreme-court-case",
+    "title": "Transgender YouTuber sides with parents against minor transition procedures ahead of Supreme Court case",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Blaire White warns puberty blockers pose lifelong health risks to transgender minors as the Supreme Court hears a parental rights challenge to Washington.",
+    "content": [
+      "Blaire White warns puberty blockers pose lifelong health risks to transgender minors as the Supreme Court hears a parental rights challenge to Washington.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/childrens-hospital-los-angeles-blaire-white-fox-news-001.jpg?ve=1&tl=1",
+    "imageCaption": "Transgender YouTuber sides with parents against minor transi... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T13:59:37+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-067a5f4927",
+    "slug": "ar-15-debate-a-reminder-founders-could-own-a-cannon-during-the-revolutionary-war",
+    "guid": "https://www.foxnews.com/opinion/ar-15-debate-reminder-founders-could-own-cannon-revolutionary-war",
+    "title": "AR-15 debate a reminder Founders could own a cannon during the Revolutionary War",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Capt. John Glover&apos;s loaded cannon drove an angry mob from his Marblehead lawn in 1773, and the gun later armed the first cruiser in Washington&apos;s Navy.",
+    "content": [
+      "Capt. John Glover&apos;s loaded cannon drove an angry mob from his Marblehead lawn in 1773, and the gun later armed the first cruiser in Washington&apos;s Navy.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/retreat-new-island-revolution.jpg?ve=1&tl=1",
+    "imageCaption": "AR-15 debate a reminder Founders could own a cannon during t... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T14:00:30+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d889b33263",
+    "slug": "cbs-nfl-analysts-latest-sunday-costume-proves-hes-still-trying-way-too-hard-kyle-longs-bla",
+    "guid": "https://www.foxnews.com/outkick-sports/cbs-nfl-analyst-latest-sunday-costume-proves-hes-still-trying-way-too-hard-kyle-long-blanky-blood-bath",
+    "title": "CBS NFL analyst’s latest Sunday costume proves he’s still trying way too hard, Kyle Long's blanky & blood bath",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Screencaps, America&apos;s Best Daily Column, digs into Nate Burleson&apos;s look-at-me fashion as fans mock his raccoon scarf and Google trends trail Gronk.",
+    "content": [
+      "Screencaps, America&apos;s Best Daily Column, digs into Nate Burleson&apos;s look-at-me fashion as fans mock his raccoon scarf and Google trends trail Gronk.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/nate-burleson-nfl-today-analyst-halftime.jpg?ve=1&tl=1",
+    "imageCaption": "CBS NFL analyst’s latest Sunday costume proves he’s still tr... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T14:12:30+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-cb39a4b9ce",
+    "slug": "hochul-defends-new-york-tax-hike-to-raise-billions-for-free-childcare-citing-trump-law-as-",
+    "guid": "https://www.foxnews.com/politics/hochul-defends-new-york-tax-hike-raise-billions-free-childcare-citing-trump-law-justification",
+    "title": "Hochul defends New York tax hike to raise billions for free childcare, citing Trump law as justification",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "New York Gov. Kathy Hochul says Trump&apos;s tax cuts gave corporations windfalls, justifying her tax hike on businesses and the wealthy to fund childcare.",
+    "content": [
+      "New York Gov. Kathy Hochul says Trump&apos;s tax cuts gave corporations windfalls, justifying her tax hike on businesses and the wealthy to fund childcare.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/kathy-hochul-ai-chatbot-toys-pause.jpg?ve=1&tl=1",
+    "imageCaption": "Hochul defends New York tax hike to raise billions for free ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T14:18:02+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-081d791803",
+    "slug": "tony-stewart-takes-a-blowtorch-to-pansy-nascar-dale-jr-gives-fans-another-reason-to-hate-t",
+    "guid": "https://www.foxnews.com/outkick-sports/tony-stewart-takes-blowtorch-pansy-nascar-dale-jr-gives-fans-another-reason-hate-teresa-earnhardt",
+    "title": "Tony Stewart takes a blowtorch to 'pansy' NASCAR & Dale Jr. gives fans another reason to hate Teresa Earnhardt",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Tony Stewart torched Ford, Chevy and Toyota over electric cars at Dodge&apos;s NASCAR return, but the numbers on horsepower tell a very different story.",
+    "content": [
+      "Tony Stewart torched Ford, Chevy and Toyota over electric cars at Dodge&apos;s NASCAR return, but the numbers on horsepower tell a very different story.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/tony-stewart-talladega-qualifying-nascar.jpg?ve=1&tl=1",
+    "imageCaption": "Tony Stewart takes a blowtorch to 'pansy' NASCAR & Dale Jr. ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T14:37:44+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-b782c44b6f",
+    "slug": "doj-investigates-alice-huang-over-potential-foreign-agent-violations-cbs-says",
+    "guid": "108565304",
+    "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
+    "content": [
+      "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "World",
+    "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "DOJ investigates Alice Huang over potential foreign-agent vi... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T03:54:38+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "World",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a2a4c91d14",
+    "slug": "binance-co-ceo-dismisses-imminent-quantum-risk-says-bitcoin-is-near-the-bottom",
+    "guid": "108565430",
+    "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
+    "content": [
+      "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Binance co-CEO dismisses imminent quantum risk, says bitcoin... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T10:25:36+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7903d087bb",
+    "slug": "tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low",
+    "guid": "108565455",
+    "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "U.S. stocks start near round-the-clock trading amid pockets of volatility.",
+    "content": [
+      "U.S. stocks start near round-the-clock trading amid pockets of volatility.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Tech trade volatility: Nvidia falls, bitcoin bounces after n... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T11:38:17+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f14d5b1697",
+    "slug": "bezos-blue-origin-valued-at-roughly-140-billion-after-closing-first-outside-funding-round",
+    "guid": "108565265",
+    "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+    "content": [
+      "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Bezos' Blue Origin valued at roughly $140 billion after clos... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T14:22:47+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-37d5922ea9",
+    "slug": "tiktoks-300-million-settlement-reportedly-used-for-trumps-dc-makeover-nyt-says",
+    "guid": "108565363",
+    "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+    "content": [
+      "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "TikTok's $300 million settlement reportedly used for Trump's... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T14:09:44+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-3177ce8347",
+    "slug": "china-tested-space-weapon-that-can-intercept-missiles-from-orbit-in-first-ever-top-us-offi",
+    "guid": "108565446",
+    "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
+    "content": [
+      "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Science",
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "China tested space weapon that can intercept missiles from o... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T11:08:31+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Science",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c369096b95",
+    "slug": "eli-lillys-next-generation-obesity-drug-is-first-to-beat-zepbound-on-weight-loss-in-a-dire",
+    "guid": "108564769",
+    "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
+    "content": [
+      "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Eli Lilly's next-generation obesity drug is first to beat Ze... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T11:30:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-37ee86ea24",
+    "slug": "new-york-times-to-acquire-film-review-platform-letterboxd",
+    "guid": "108565568",
+    "title": "New York Times to acquire film review platform Letterboxd",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "The New York Times Company announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
+    "content": [
+      "The New York Times Company announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "New York Times to acquire film review platform Letterboxd... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T14:28:35+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-89786fa37b",
+    "slug": "mercedes-staff-agree-to-work-more-without-extra-pay-to-keep-german-factories-open",
+    "guid": "108565461",
+    "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker’s German factories open.",
+    "content": [
+      "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker’s German factories open.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Mercedes staff agree to work more without extra pay to keep ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T13:49:33+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ef0d562ceb",
+    "slug": "stock-trading-is-moving-toward-247-here-are-the-risks-for-retail-investors",
+    "guid": "108564976",
+    "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
+    "content": [
+      "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Stock trading is moving toward 24/7. Here are the risks for ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T14:27:55+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-928daab128",
+    "slug": "spacex-and-tesla-terminate-merger-talks-after-valuation-clash",
+    "guid": "108565486",
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+    "content": [
+      "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "SpaceX and Tesla terminate merger talks after valuation clas... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-07T14:29:35+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-44eec58ed8",
     "slug": "trump-reportedly-used-tiktok-settlement-to-fund-dc-arch-and-ballroom-projects",
     "guid": "https://www.theverge.com/?p=1051105",
