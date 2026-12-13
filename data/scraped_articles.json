@@ -1,5 +1,634 @@
 [
   {
+    "id": "scraped-81b739e02e",
+    "slug": "one-of-the-biggest-meteor-showers-of-the-year-peaks-sunday-heres-how-to-see-it",
+    "guid": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+    "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+    "content": [
+      "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Science",
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "One of the biggest meteor showers of the year peaks Sunday. ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-12T20:20:28+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Science",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9ed8f5d46b",
+    "slug": "why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+    "guid": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+    "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid.",
+    "content": [
+      "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Why AOC's Senate bid didn't come as a surprise to those who ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-12T22:33:45+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-09ebe2174f",
+    "slug": "how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+    "guid": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+    "title": "How poetry can help you when you have a beauty emergency",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
+    "content": [
+      "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "How poetry can help you when you have a beauty emergency... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-12T22:35:43+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-859b229d73",
+    "slug": "milwaukee-mosque-leaders-praise-sacrifice-of-man-killed-by-gunman",
+    "guid": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+    "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
+    "content": [
+      "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Milwaukee mosque leaders praise sacrifice of man killed by g... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-13T03:02:46+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7cf8a32651",
+    "slug": "firefighters-injured-after-fire-trucks-collide-in-new-york-city-crash-caught-on-camera",
+    "guid": "https://www.foxnews.com/us/firefighters-injured-fire-trucks-collide-new-york-city-crash-caught-camera",
+    "title": "Firefighters injured after fire trucks collide in New York City crash caught on camera",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "FDNY says 11 firefighters were hurt when two fire trucks collided in a Brooklyn intersection early Friday that was caught on surveillance video.",
+    "content": [
+      "FDNY says 11 firefighters were hurt when two fire trucks collided in a Brooklyn intersection early Friday that was caught on surveillance video.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/FDNY-firehouse.jpg?ve=1&tl=1",
+    "imageCaption": "Firefighters injured after fire trucks collide in New York C... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-13T02:58:18+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a352d723c4",
+    "slug": "falcons-elevate-daniel-jones-to-active-roster-due-to-injury-to-michael-penix-jr",
+    "guid": "https://www.foxnews.com/outkick-sports/falcons-elevate-daniel-jones-active-roster-injury-michael-penix-jr",
+    "title": "Falcons elevate Daniel Jones to active roster due to injury to Michael Penix Jr",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Daniel Jones is now backing up Andy Dalton with the Atlanta Falcons after Michael Penix Jr. landed on injured reserve, and the 29-year-old could see action soon.",
+    "content": [
+      "Daniel Jones is now backing up Andy Dalton with the Atlanta Falcons after Michael Penix Jr. landed on injured reserve, and the 29-year-old could see action soon.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/daniel-jones-colts-texans-reliant-stadium_001.jpg?ve=1&tl=1",
+    "imageCaption": "Falcons elevate Daniel Jones to active roster due to injury ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-13T03:03:52+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-97d5317349",
+    "slug": "vance-declares-era-of-globalism-is-over-challenges-ceos-to-put-american-workers-first",
+    "guid": "https://www.foxnews.com/politics/vance-declares-era-globalism-over-challenges-ceos-put-american-workers-first",
+    "title": "Vance declares 'era of globalism is over,' challenges CEOs to put American workers first",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "JD Vance declared the era of globalism is over at the G20 summit, urging executives to bring manufacturing home and put American workers first.",
+    "content": [
+      "JD Vance declared the era of globalism is over at the G20 summit, urging executives to bring manufacturing home and put American workers first.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jd-vance-g20-business-leaders-summit.jpg?ve=1&tl=1",
+    "imageCaption": "Vance declares 'era of globalism is over,' challenges CEOs t... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-13T03:12:04+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9105c7ea06",
+    "slug": "major-domino-falls-in-highly-touted-qb-class-as-oklahoma-states-drew-mestemaker-officially",
+    "guid": "https://www.foxnews.com/outkick-sports/major-domino-falls-highly-touted-qb-class-oklahoma-state-drew-mestemaker-officially-enters-nfl-draft",
+    "title": "Major domino falls in highly touted QB class as Oklahoma State's Drew Mestemaker officially enters NFL Draft",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Drew Mestemaker is skipping Oklahoma State&apos;s Pop-Tarts Bowl against Clemson to enter the 2027 NFL draft, as scouts call him a consensus top-three pick.",
+    "content": [
+      "Drew Mestemaker is skipping Oklahoma State&apos;s Pop-Tarts Bowl against Clemson to enter the 2027 NFL draft, as scouts call him a consensus top-three pick.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/drew-mestemaker-tempe-arizona.jpg?ve=1&tl=1",
+    "imageCaption": "Major domino falls in highly touted QB class as Oklahoma Sta... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-13T03:25:34+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9c140831d3",
+    "slug": "2a-champion-defeats-dem-who-used-slavery-jab-against-maga-republicans-in-final-midterm-sho",
+    "guid": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown",
+    "title": "2A champion defeats Dem who used slavery jab against MAGA Republicans in final midterm showdown",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "State Sen. Blake Miguez defeated Democrat Chauna Banks in Louisiana&apos;s 6th Congressional District runoff, boosting Republicans ahead of the House minority in January.",
+    "content": [
+      "State Sen. Blake Miguez defeated Democrat Chauna Banks in Louisiana&apos;s 6th Congressional District runoff, boosting Republicans ahead of the House minority in January.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/blake-miguez.jpg?ve=1&tl=1",
+    "imageCaption": "2A champion defeats Dem who used slavery jab against MAGA Re... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-13T03:36:44+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7361e4174d",
+    "slug": "gop-scores-trump-country-victory-in-remaining-midterm-race-to-pad-new-house-minority-postu",
+    "guid": "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture",
+    "title": "GOP scores Trump country victory in remaining midterm race to pad new House minority posture",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "State Rep. Gabe Firment&apos;s projected win over state Rep. Pat Moore in Louisiana&apos;s 5th Congressional District hands Republicans a late boost ahead of the 2028 election.",
+    "content": [
+      "State Rep. Gabe Firment&apos;s projected win over state Rep. Pat Moore in Louisiana&apos;s 5th Congressional District hands Republicans a late boost ahead of the 2028 election.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/Trump-Voters.jpg?ve=1&tl=1",
+    "imageCaption": "GOP scores Trump country victory in remaining midterm race t... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-13T03:47:35+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-523a167b46",
+    "slug": "south-carolinas-tallest-player-alicia-tournebize-dunks-in-rare-womens-college-basketball-f",
+    "guid": "https://www.foxnews.com/outkick-sports/south-carolina-tallest-player-alicia-tournebize-dunks-rare-womens-college-basketball-feat",
+    "title": "South Carolina's tallest player Alicia Tournebize dunks in rare women's college basketball feat",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Alicia Tournebize, a 6-foot-7 sophomore from France, threw down a two-handed dunk in South Carolina&apos;s 116-49 win over Wofford at Colonial Life Arena.",
+    "content": [
+      "Alicia Tournebize, a 6-foot-7 sophomore from France, threw down a two-handed dunk in South Carolina&apos;s 116-49 win over Wofford at Colonial Life Arena.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Alicia-Tournebize-South-Carolina-dunk.jpg?ve=1&tl=1",
+    "imageCaption": "South Carolina's tallest player Alicia Tournebize dunks in r... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-13T04:30:38+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-68593c2c32",
+    "slug": "diego-lopes-defeats-charles-oliveira-with-brutal-first-round-knockout-in-ufc-335-main-even",
+    "guid": "https://www.foxnews.com/outkick-sports/diego-lopes-defeats-charles-oliveira-brutal-first-round-knockout-ufc-335-main-event",
+    "title": "Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Diego Lopes knocked out Charles Oliveira in just 58 seconds at UFC 335 in Las Vegas to claim the BMF belt, ending the year with a stunning finish.",
+    "content": [
+      "Diego Lopes knocked out Charles Oliveira in just 58 seconds at UFC 335 in Las Vegas to claim the BMF belt, ending the year with a stunning finish.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/lopes-oliveira-2.png?ve=1&tl=1",
+    "imageCaption": "Diego Lopes defeats Charles Oliveira with brutal first-round... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-13T05:35:03+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d5ad264318",
+    "slug": "trump-signs-funding-bill-to-avoid-government-shutdown",
+    "guid": "108569776",
+    "title": "Trump signs funding bill to avoid government shutdown",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+    "content": [
+      "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Trump signs funding bill to avoid government shutdown... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-12T22:01:53+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-2eab122f61",
+    "slug": "not-crawl-under-your-desk-situation-but-janus-henderson-investors-delivers-bull-market-war",
+    "guid": "108568728",
+    "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+    "content": [
+      "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "'Not crawl under your desk' situation, but Janus Henderson I... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-12T18:00:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-4f58c10566",
+    "slug": "auto-industry-slump-gives-booming-defense-sector-a-hiring-boost",
+    "guid": "108567082",
+    "title": "Auto industry slump gives booming defense sector a hiring boost",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
+    "content": [
+      "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Auto industry slump gives booming defense sector a hiring bo... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-13T06:00:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-58f4f94884",
+    "slug": "bp-weathered-takeover-talk-now-investors-want-to-know-what-itll-do-with-its-iran-war-windf",
+    "guid": "108568974",
+    "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+    "content": [
+      "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "BP weathered takeover talk. Now investors want to know what ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-13T06:00:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-48e8cb19de",
+    "slug": "trump-expected-to-sign-vietnam-trade-deal-and-meet-chinas-xi-at-g20-summit",
+    "guid": "108569772",
+    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+    "content": [
+      "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Trump expected to sign Vietnam trade deal and meet China's X... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-12T20:28:14+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-b070a46ba6",
     "slug": "time-to-get-back-into-fortnite",
     "guid": "https://www.theverge.com/?p=1054968",
