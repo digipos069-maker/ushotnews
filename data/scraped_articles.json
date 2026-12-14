@@ -1,5 +1,1041 @@
 [
   {
+    "id": "scraped-975e2b7f12",
+    "slug": "trump-takes-the-g20-stage",
+    "guid": "000001a2-7256-d913-afb3-73ffc8b50000",
+    "title": "Trump takes the G20 stage",
+    "kicker": "POLITICO POLITICS EXCLUSIVE",
+    "summary": "Trump takes the G20 stage",
+    "content": [
+      "WASHINGTON — In a developing report from the Politics desk, officials and industry leaders addressed the latest developments.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Politico Politics newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Trump takes the G20 stage... Reported by Politico Politics.",
+    "author": {
+      "name": "Politico Politics Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T10:45:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "PoliticoPolitics",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-470e3605be",
+    "slug": "khanna-pritzker-newsom-the-left-looks-for-a-2028-standard-bearer",
+    "guid": "000001a2-6799-d745-aba7-779bc5200000",
+    "title": "Khanna, Pritzker, Newsom? The left looks for a 2028 standard-bearer.",
+    "kicker": "POLITICO POLITICS EXCLUSIVE",
+    "summary": "Several Democrats are making plays for Rep. Alexandria Ocasio-Cortez’s base now that she’s blown open the left lane of the 2028 presidential primary.",
+    "content": [
+      "Several Democrats are making plays for Rep. Alexandria Ocasio-Cortez’s base now that she’s blown open the left lane of the 2028 presidential primary.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Politico Politics newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://static.politico.com/9e/5f/df6a4c694e5b8aa64a29a5dead48/u-s-congress-67246.jpg",
+    "imageCaption": "Khanna, Pritzker, Newsom? The left looks for a 2028 standard... Reported by Politico Politics.",
+    "author": {
+      "name": "Politico Politics Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T10:45:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "PoliticoPolitics",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1fe2ab2690",
+    "slug": "xbox-lifts-bans-triggered-by-profane-gta-vi-achievement",
+    "guid": "https://www.theverge.com/?p=1055594",
+    "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in chapter two of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. [&#8230;]",
+    "content": [
+      "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in chapter two of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Xbox lifts bans triggered by profane GTA VI achievement... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T10:36:50+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a5e2751c10",
+    "slug": "the-best-games-of-2026",
+    "guid": "https://www.theverge.com/?p=1048609",
+    "title": "The best games of 2026",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent [&#8230;]",
+    "content": [
+      "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The best games of 2026... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T12:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-72c06d2d5e",
+    "slug": "earthquake-in-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures",
+    "guid": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+    "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "A strong earthquake struck northwestern China early Monday, killing at least 62 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+    "content": [
+      "A strong earthquake struck northwestern China early Monday, killing at least 62 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "World",
+    "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Earthquake in China kills at least 62 as rescuers search in ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T06:46:24+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "World",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-be2d9a34a2",
+    "slug": "trumps-florida-g20-summit-begins-monday-with-some-notable-absences",
+    "guid": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+    "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The Saudi Crown Prince is missing this year's summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa's President Cyril Ramaphosa.",
+    "content": [
+      "The Saudi Crown Prince is missing this year's summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa's President Cyril Ramaphosa.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Trump's Florida G20 summit begins Monday with some notable a... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T09:03:21+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-72cac0a928",
+    "slug": "meat-grown-from-animal-cells-is-showing-up-on-menus-what-is-it",
+    "guid": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
+    "title": "Meat grown from animal cells is showing up on menus. What is it?",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition.",
+    "content": [
+      "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Meat grown from animal cells is showing up on menus. What is... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-0732d5148e",
+    "slug": "trump-hosts-g20-summit-in-florida-and-white-house-holds-a-hearing-for-lisa-cook",
+    "guid": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+    "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
+    "content": [
+      "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Trump hosts G20 summit in Florida. And, White House holds a ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T12:02:02+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-97f77bdaf2",
+    "slug": "breaking-with-netanyahu-israels-new-government-launches-oct-7-inquiry",
+    "guid": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+    "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+    "content": [
+      "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Breaking with Netanyahu, Israel's new government launches Oc... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T12:42:40+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7af8450892",
+    "slug": "ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-her-as-possibility",
+    "guid": "https://www.foxnews.com/politics/ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-possibility",
+    "title": "Ivanka Trump ‘not considering’ UN ambassador role, despite POTUS floating her as possibility",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Ivanka Trump says she is not considering the U.N. ambassador role after President Donald Trump floated her name, citing family life in Miami.",
+    "content": [
+      "Ivanka Trump says she is not considering the U.N. ambassador role after President Donald Trump floated her name, citing family life in Miami.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/donald-ivanka-trump-cfb-championship-fox-news-001.jpeg?ve=1&tl=1",
+    "imageCaption": "Ivanka Trump ‘not considering’ UN ambassador role, despite P... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T12:15:31+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a75bfeee82",
+    "slug": "trump-weighs-in-as-world-leader-vows-to-confront-putin-at-g20-summit-and-more-top-headline",
+    "guid": "https://www.foxnews.com/us/trump-weighs-world-leader-vows-confront-putin-g20-summit-more-top-headlines",
+    "title": "Trump weighs in as world leader vows to confront Putin at G20 summit and more top headlines",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+    "content": [
+      "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/trump-saudi-meeting-florida-houthi.png?ve=1&tl=1",
+    "imageCaption": "Trump weighs in as world leader vows to confront Putin at G2... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T12:16:29+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-cf1819b255",
+    "slug": "bills-josh-allen-fakes-the-lambeau-leap-taunts-packers-fans-after-scoring-clutch-touchdown",
+    "guid": "https://www.foxnews.com/outkick-sports/bills-josh-allen-fakes-lambeau-leap-taunts-packers-fans-scoring-clutch-touchdown",
+    "title": "Bills' Josh Allen fakes the Lambeau Leap, taunts Packers fans after scoring clutch touchdown",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Josh Allen faked a Lambeau Leap before handing the ball to a Bills fan as Buffalo rallied from 17 down to stun the Green Bay Packers, 40-37.",
+    "content": [
+      "Josh Allen faked a Lambeau Leap before handing the ball to a Bills fan as Buffalo rallied from 17 down to stun the Green Bay Packers, 40-37.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/josh-allen-reacts-lambeau-field.jpg?ve=1&tl=1",
+    "imageCaption": "Bills' Josh Allen fakes the Lambeau Leap, taunts Packers fan... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T12:36:55+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-724fb79ab6",
+    "slug": "taye-diggs-says-church-rules-and-regulations-pushed-him-away-before-he-reconnected-with-fa",
+    "guid": "https://www.foxnews.com/entertainment/taye-diggs-church-rules-regulations-pushed-away-reconnected-faith",
+    "title": "Taye Diggs says church ‘rules and regulations’ pushed him away before he reconnected with faith",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Taye Diggs says he strayed from his faith in his youth before reclaiming it as an adult, now playing Balthasar in Fox&apos;s The Chosen: The Three Kings.",
+    "content": [
+      "Taye Diggs says he strayed from his faith in his youth before reclaiming it as an adult, now playing Balthasar in Fox&apos;s The Chosen: The Three Kings.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/taye-diggs-squares.jpg?ve=1&tl=1",
+    "imageCaption": "Taye Diggs says church ‘rules and regulations’ pushed him aw... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T13:00:43+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-fbd7f43250",
+    "slug": "hikers-spot-ancient-bones-in-state-park-uncovering-3500-year-old-bison-jump-site",
+    "guid": "https://www.foxnews.com/travel/hikers-spot-ancient-bones-state-park-uncovering-3500-year-old-bison-jump-site",
+    "title": "Hikers spot ancient bones in state park, uncovering 3,500-year-old 'bison jump' site",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Bison bones found by two hikers at Caprock Canyons State Park mark the Southern Plains&apos; first scientifically verified Texas bison jump in over 60 years.",
+    "content": [
+      "Bison bones found by two hikers at Caprock Canyons State Park mark the Southern Plains&apos; first scientifically verified Texas bison jump in over 60 years.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/TEXAS-BISON-JUMPING-ARCHAEOLOGY-HISTORY-DISCOVERY-1.jpg?ve=1&tl=1",
+    "imageCaption": "Hikers spot ancient bones in state park, uncovering 3,500-ye... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T13:00:44+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a9374be52e",
+    "slug": "bears-caleb-williams-expresses-some-disappointment-in-highlight-reel-touchdown-vs-dolphins",
+    "guid": "https://www.foxnews.com/outkick-sports/bears-caleb-williams-expresses-disappointment-highlight-reel-touchdown-vs-dolphins",
+    "title": "Bears' Caleb Williams expresses some disappointment in highlight-reel touchdown vs Dolphins",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Caleb Williams admitted he tried to throw the ball away before his improbable touchdown to Luther Burden III lifted the Chicago Bears past Miami.",
+    "content": [
+      "Caleb Williams admitted he tried to throw the ball away before his improbable touchdown to Luther Burden III lifted the Chicago Bears past Miami.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/caleb-williams-bears-news-conference.jpg?ve=1&tl=1",
+    "imageCaption": "Bears' Caleb Williams expresses some disappointment in highl... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T13:10:44+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d0b232744d",
+    "slug": "live-chat-g20-summit-in-florida-as-trump-hosts-world-leaders",
+    "guid": "https://www.foxnews.com/politics/live-chat-g20-summit-florida-trump-hosts-world-leaders",
+    "title": "LIVE CHAT: G20 summit in Florida as Trump hosts world leaders",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "President Donald Trump hosts world leaders including Chinese President Xi Jinping at the G20 summit in Florida this week. Give us your thoughts about the G20&apos;s impact on trade, tariffs and global tensions.",
+    "content": [
+      "President Donald Trump hosts world leaders including Chinese President Xi Jinping at the G20 summit in Florida this week. Give us your thoughts about the G20&apos;s impact on trade, tariffs and global tensions.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/donald-trump-wh-april-2026.jpg?ve=1&tl=1",
+    "imageCaption": "LIVE CHAT: G20 summit in Florida as Trump hosts world leader... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T13:28:07+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c5a202acad",
+    "slug": "country-music-star-avery-anna-opens-up-about-the-role-of-christian-faith-in-her-life-and-m",
+    "guid": "https://www.foxnews.com/outkick-culture/country-music-star-avery-anna-opens-up-role-christian-faith-life-music",
+    "title": "Country music star Avery Anna opens up about the role of Christian faith in her life and music",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Avery Anna, one of country music&apos;s fastest rising stars at just 22, opens up about how her Christian faith is the foundation of her booming career.",
+    "content": [
+      "Avery Anna, one of country music&apos;s fastest rising stars at just 22, opens up about how her Christian faith is the foundation of her booming career.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Avery_Anna_Religion.jpg?ve=1&tl=1",
+    "imageCaption": "Country music star Avery Anna opens up about the role of Chr... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T13:42:03+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-0e52d885bd",
+    "slug": "microsoft-president-warns-lack-of-public-trust-could-hold-back-ai-innovation",
+    "guid": "108569850",
+    "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
+    "content": [
+      "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Microsoft president warns lack of public trust could hold ba... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T07:36:31+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e366578079",
+    "slug": "nvidia-should-do-the-chip-sector-a-favor-and-cut-its-guidance-analyst-says-as-peers-slash-",
+    "guid": "108569913",
+    "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+    "content": [
+      "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Nvidia should do the chip sector a favor and cut its guidanc... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T06:49:05+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-17a3e01d20",
+    "slug": "oracle-and-anthropic-divide-the-tech-trade",
+    "guid": "108570019",
+    "title": "Oracle and Anthropic divide the tech trade",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "The AI trade is in focus as the G20 meets to discuss tech safety",
+    "content": [
+      "The AI trade is in focus as the G20 meets to discuss tech safety",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Oracle and Anthropic divide the tech trade... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T11:49:05+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a7a317990e",
+    "slug": "indias-retail-inflation-jumps-to-617-in-november-undershooting-forecasts",
+    "guid": "108569997",
+    "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+    "kicker": "CNBC ECONOMY EXCLUSIVE",
+    "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+    "content": [
+      "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Economy newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "India’s retail inflation jumps to 6.17% in November, undersh... Reported by CNBC Economy.",
+    "author": {
+      "name": "CNBC Economy Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T11:07:32+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCEconomy",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-8c5fed1414",
+    "slug": "nominate-a-company-for-cnbcs-15th-annual-disruptor-50-list",
+    "guid": "108569509",
+    "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
+    "content": [
+      "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Nominate a company for CNBC's 15th annual Disruptor 50 list... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T13:43:44+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ed785e2c1b",
+    "slug": "rio-tinto-bets-4-billion-on-copper-growth-despite-ai-jitters",
+    "guid": "108570015",
+    "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Rio Tinto plans to invest an extra $4 billion in copper projects as CEO Simon Trott sees opportunity in data center demand despite the AI sell-off.",
+    "content": [
+      "Rio Tinto plans to invest an extra $4 billion in copper projects as CEO Simon Trott sees opportunity in data center demand despite the AI sell-off.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Rio Tinto bets $4 billion on copper growth despite AI jitter... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T11:57:02+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-b4f3480fd8",
+    "slug": "ai-is-not-making-hedge-funds-better-investors-but-allowing-them-to-cut-back-office-staff-g",
+    "guid": "108569459",
+    "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
+    "content": [
+      "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "AI is not making hedge funds better investors, but allowing ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T13:14:07+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-803745e732",
+    "slug": "indias-largest-airline-cancels-hundreds-of-flights-amid-global-microsoft-outage",
+    "guid": "108569872",
+    "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+    "content": [
+      "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "India's largest airline cancels hundreds of flights amid glo... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T08:57:27+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-51841bfe9a",
+    "slug": "meta-outage-disrupts-instagram-facebook-and-whatsapp",
+    "guid": "108569939",
+    "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
+    "content": [
+      "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Meta outage disrupts Instagram, Facebook and WhatsApp... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T13:08:19+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1c89ec9568",
+    "slug": "finish-it-all-up-trump-says-us-could-go-on-the-offensive-against-iran",
+    "guid": "108569851",
+    "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+    "content": [
+      "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "'Finish it all up': Trump says U.S. could go on the 'offensi... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T04:25:20+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-0434bc070e",
+    "slug": "last-minute-revelation-in-lisa-cook-hearing-theres-no-doj-case-against-her",
+    "guid": "108569921",
+    "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
+    "content": [
+      "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-14T13:10:49+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-9ad57cedf4",
     "slug": "inside-democrats-race-to-go-viral-in-2028",
     "guid": "000001a2-6791-d688-adfa-77b176410000",
