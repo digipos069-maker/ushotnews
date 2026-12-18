@@ -1,5 +1,893 @@
 [
   {
+    "id": "scraped-f76cc75381",
+    "slug": "trumps-final-nail-in-the-coffin",
+    "guid": "000001a2-8791-db83-a9f7-cff7b27c0000",
+    "title": "Trump’s ‘final nail in the coffin?’",
+    "kicker": "POLITICO POLITICS EXCLUSIVE",
+    "summary": "Trump’s ‘final nail in the coffin?’",
+    "content": [
+      "WASHINGTON — In a developing report from the Politics desk, officials and industry leaders addressed the latest developments.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Politico Politics newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Trump’s ‘final nail in the coffin?’... Reported by Politico Politics.",
+    "author": {
+      "name": "Politico Politics Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T10:45:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "PoliticoPolitics",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e45cc0d25a",
+    "slug": "tp-link-changed-its-name-to-arqorem-in-the-us",
+    "guid": "https://www.theverge.com/?p=1059006",
+    "title": "TP-Link changed its name to Arqorem in the US",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development and establish [&#8230;]",
+    "content": [
+      "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development and establish [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "World",
+    "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "TP-Link changed its name to Arqorem in the US... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T11:55:56+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "World",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7ff3dd218a",
+    "slug": "jacky-liangs-family-and-community-gather-to-mourn-his-death-in-brooklyn",
+    "guid": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
+    "title": "Jacky Liang's family and community gather to mourn his death in Brooklyn",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness.",
+    "content": [
+      "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Jacky Liang's family and community gather to mourn his death... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-754ac77501",
+    "slug": "ahead-of-luigi-mangiones-sentencing-brian-thompsons-family-voices-sorrow-and-loss",
+    "guid": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+    "title": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The killing of UnitedHealthcare CEO Brian Thompson has been described by prosecutors as a political execution. Letters from Thompson's family and Mangione's relatives detail personal devastation.",
+    "content": [
+      "The killing of UnitedHealthcare CEO Brian Thompson has been described by prosecutors as a political execution. Letters from Thompson's family and Mangione's relatives detail personal devastation.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Ahead of Luigi Mangione's sentencing, Brian Thompson's famil... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9f4499444f",
+    "slug": "large-states-say-they-wont-enforce-the-federal-hemp-thc-ban-how-will-that-work",
+    "guid": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
+    "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
+    "content": [
+      "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Large states say they won't enforce the federal hemp THC ban... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d939cf7df1",
+    "slug": "as-data-centers-boom-in-brazil-some-brazilians-worry-about-climate-impacts",
+    "guid": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+    "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
+    "content": [
+      "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Science",
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "As data centers boom in Brazil, some Brazilians worry about ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Science",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-6ee3b3ae6e",
+    "slug": "washington-ditched-a-plan-to-teach-kids-to-read-new-research-suggests-it-was-working",
+    "guid": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
+    "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view.",
+    "content": [
+      "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Washington ditched a plan to teach kids to read. New researc... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7b2e013357",
+    "slug": "measles-ai-and-robots-unspent-hiv-money-our-top-global-health-stories-of-2026",
+    "guid": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+    "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
+    "content": [
+      "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Measles, AI and robots, unspent HIV money: Our top global he... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-5ea6f76203",
+    "slug": "lobster-salads-famous-justins-and-a-bucket-its-2026s-last-news-quiz",
+    "guid": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
+    "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Plus: How well do you know the Ten Commandments?",
+    "content": [
+      "Plus: How well do you know the Ten Commandments?",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Lobster salads, famous Justins and a bucket — it's 2026's la... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-3ea3731fff",
+    "slug": "secretary-general-antónio-guterres-bids-farewell-to-the-un-deeply-troubled",
+    "guid": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+    "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month.",
+    "content": [
+      "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Secretary-General António Guterres bids farewell to the U.N.... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T11:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9cf562644d",
+    "slug": "amazons-drone-delivery-service-offers-relief-to-last-minute-shoppers-in-select-areas",
+    "guid": "https://www.foxnews.com/tech/amazons-drone-delivery-service-offers-relief-last-minute-shoppers-select-areas",
+    "title": "Amazon's drone delivery service offers relief to last-minute shoppers in select areas",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Amazon is expanding its drone delivery service across the country, allowing more shoppers to have last-minute gifts and everyday essentials delivered within minutes.",
+    "content": [
+      "Amazon is expanding its drone delivery service across the country, allowing more shoppers to have last-minute gifts and everyday essentials delivered within minutes.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/amazondronereadyfortakeoff.png?ve=1&tl=1",
+    "imageCaption": "Amazon's drone delivery service offers relief to last-minute... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T10:33:40+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7084829789",
+    "slug": "michael-ruiz-luigi-mangiones-bid-for-mercy-invites-scrutiny-over-his-life-before-killing",
+    "guid": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-bid-mercy-invites-scrutiny-life-before-killing",
+    "title": "MICHAEL RUIZ: Luigi Mangione's bid for mercy invites scrutiny over his life before killing",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Luigi Mangione faces federal sentencing in New York over stalking charges in the Brian Thompson killing, with prosecutors seeking life in prison.",
+    "content": [
+      "Luigi Mangione faces federal sentencing in New York over stalking charges in the Brian Thompson killing, with prosecutors seeking life in prison.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/luigi-mangione-court-unitedhealthcare-ceo-murder-fox-news_011.jpg?ve=1&tl=1",
+    "imageCaption": "MICHAEL RUIZ: Luigi Mangione's bid for mercy invites scrutin... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T11:00:03+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-270118cf2f",
+    "slug": "iconic-imported-brew-beats-out-longtime-american-classics-for-no-1-spot",
+    "guid": "https://www.foxnews.com/food-drink/iconic-imported-brew-beats-out-longtime-american-classics-no-1-spot",
+    "title": "Iconic imported brew beats out longtime American classics for No. 1 spot",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "The Mexican lager beats Guinness and Budweiser in YouGov&apos;s poll, yet NielsenIQ data shows Modelo and Michelob Ultra lead real spending at the register.",
+    "content": [
+      "The Mexican lager beats Guinness and Budweiser in YouGov&apos;s poll, yet NielsenIQ data shows Modelo and Michelob Ultra lead real spending at the register.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/931/523/man-woman-drink-beers.jpg?ve=1&tl=1",
+    "imageCaption": "Iconic imported brew beats out longtime American classics fo... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T11:00:22+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-2e120b78e4",
+    "slug": "fox-news-digitals-news-quiz-december-18-2026",
+    "guid": "https://www.foxnews.com/lifestyle/fox-news-digital-news-quiz-december-18-2026",
+    "title": "Fox News Digital's News Quiz: December 18, 2026",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "A Border Patrol agent faces murder charges in Minneapolis, and a California councilman remains seated during the pledge. Take this week&apos;s News Quiz.",
+    "content": [
+      "A Border Patrol agent faces murder charges in Minneapolis, and a California councilman remains seated during the pledge. Take this week&apos;s News Quiz.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/fox-news-digital-quiz-1.jpg?ve=1&tl=1",
+    "imageCaption": "Fox News Digital's News Quiz: December 18, 2026... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T11:00:49+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7efb9e5bb0",
+    "slug": "michael-irvin-weighs-in-on-texas-techs-qb-controversy-before-cfp-game-against-miami-rules-",
+    "guid": "https://www.foxnews.com/outkick-sports/michael-irvin-weighs-texas-tech-qb-controversy-cfp-game-miami-rules-are-rules",
+    "title": "Michael Irvin weighs in on Texas Tech's QB controversy before CFP game against Miami: 'Rules are the rules'",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Michael Irvin said Texas Tech quarterback Thomas Castellanos shouldn&apos;t play against the Miami Hurricanes after being ruled ineligible again, saying the rules are the rules.",
+    "content": [
+      "Michael Irvin said Texas Tech quarterback Thomas Castellanos shouldn&apos;t play against the Miami Hurricanes after being ruled ineligible again, saying the rules are the rules.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/thomas-castellanos-texas-tech-football.jpg?ve=1&tl=1",
+    "imageCaption": "Michael Irvin weighs in on Texas Tech's QB controversy befor... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T11:24:59+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-13010e3323",
+    "slug": "california-democrat-ag-rob-bonta-sues-school-district-for-policy-barring-males-from-girls-",
+    "guid": "https://www.foxnews.com/outkick-sports/california-democrat-ag-rob-bonta-sues-school-district-policy-barring-males-girls-sports",
+    "title": "California Democrat AG Rob Bonta sues school district for policy barring males from girls' sports",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "California Attorney General Rob Bonta sued Chino Valley Unified School District in San Bernardino County Superior Court to block its girls sports policy.",
+    "content": [
+      "California Attorney General Rob Bonta sued Chino Valley Unified School District in San Bernardino County Superior Court to block its girls sports policy.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/bob-bonta.jpg?ve=1&tl=1",
+    "imageCaption": "California Democrat AG Rob Bonta sues school district for po... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T11:35:13+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f478cd53af",
+    "slug": "rising-nxt-star-kendal-grey-reflects-on-her-rapid-rise-in-the-company-never-thought-wwe-wa",
+    "guid": "https://www.foxnews.com/outkick-sports/rising-nxt-star-kendal-grey-reflects-rapid-rise-company-never-thought-wwe-achievable",
+    "title": "Rising NXT star Kendal Grey reflects on her rapid rise in the company, never thought WWE was ever achievable",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Kendal Grey opened up to OutKick Dropkick about rising through Evolve, her John Cena fandom and why the 2025 Iron Survivor match changed everything.",
+    "content": [
+      "Kendal Grey opened up to OutKick Dropkick about rising through Evolve, her John Cena fandom and why the 2025 Iron Survivor match changed everything.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kendal-grey-nxt-womens-championship-tlc-1.jpg?ve=1&tl=1",
+    "imageCaption": "Rising NXT star Kendal Grey reflects on her rapid rise in th... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T11:35:18+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-818d429bdc",
+    "slug": "aja-wilson-gets-it-right-when-asked-if-it-irks-her-to-hear-caitlin-clark-called-the-face-o",
+    "guid": "https://www.foxnews.com/outkick-sports/aja-wilson-gets-right-asked-irks-hear-caitlin-clark-called-face-wnba",
+    "title": "A'ja Wilson gets it right when asked if it irks her to hear Caitlin Clark called the face of the WNBA",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Kareem Abdul-Jabbar thought calling Caitlin Clark the face of the WNBA insulted a lot of great players, so somebody asked the best one how she felt about it.",
+    "content": [
+      "Kareem Abdul-Jabbar thought calling Caitlin Clark the face of the WNBA insulted a lot of great players, so somebody asked the best one how she felt about it.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/caitlin-clark-aja-wilson-wnba-all-star-game-fox-news_-1.jpg?ve=1&tl=1",
+    "imageCaption": "A'ja Wilson gets it right when asked if it irks her to hear ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T11:49:51+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-86af9ee7b5",
+    "slug": "cd-sales-are-surging-heres-why-gen-z-are-driving-a-physical-music-revival",
+    "guid": "108569188",
+    "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+    "content": [
+      "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "CD sales are surging — here's why Gen Z are driving a physic... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T11:51:24+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-bc31a37470",
+    "slug": "micron-earnings-test-tech-fueled-stock-market-rally",
+    "guid": "108574257",
+    "title": "Micron earnings test tech-fueled stock market rally",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "Thursday's bumper tech-led rally in U.S. stock indexes is at risk from a sharp drop in Micron shares in extended trading.",
+    "content": [
+      "Thursday's bumper tech-led rally in U.S. stock indexes is at risk from a sharp drop in Micron shares in extended trading.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Micron earnings test tech-fueled stock market rally... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T11:14:04+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-92250efe63",
+    "slug": "nike-misses-earnings-and-revenue-estimates-as-sales-drop-in-all-key-markets",
+    "guid": "108572043",
+    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+    "content": [
+      "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Nike misses earnings and revenue estimates as sales drop in ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-17T22:15:31+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-74456d15f9",
+    "slug": "congress-passes-bill-to-fix-retirement-rules-enhance-taxpayer-protections-heres-what-to-kn",
+    "guid": "108573426",
+    "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+    "content": [
+      "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Congress passes bill to fix retirement rules, enhance taxpay... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-17T20:54:19+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-cbee02136b",
+    "slug": "elizabeth-holmes-asks-to-be-freed-from-prison-in-new-challenge-to-theranos-conviction",
+    "guid": "108574132",
+    "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+    "content": [
+      "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Elizabeth Holmes asks to be freed from prison in new challen... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T10:34:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9facb47d8d",
+    "slug": "brent-oil-holds-near-90-as-iranian-tanker-attacks-spread-beyond-strait-of-hormuz",
+    "guid": "108574138",
+    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+    "content": [
+      "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Brent oil holds near $90 as Iranian tanker attacks spread be... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T11:36:18+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-28b6617935",
     "slug": "greg-casar-is-prepared-to-push-his-party-to-the-left",
     "guid": "000001a2-85d7-d657-abae-e5df6ba30000",
