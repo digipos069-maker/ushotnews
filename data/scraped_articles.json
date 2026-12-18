@@ -1,5 +1,486 @@
 [
   {
+    "id": "scraped-28b6617935",
+    "slug": "greg-casar-is-prepared-to-push-his-party-to-the-left",
+    "guid": "000001a2-85d7-d657-abae-e5df6ba30000",
+    "title": "Greg Casar is prepared to push his party to the left",
+    "kicker": "POLITICO POLITICS EXCLUSIVE",
+    "summary": "Greg Casar is prepared to push his party to the left",
+    "content": [
+      "WASHINGTON — In a developing report from the Politics desk, officials and industry leaders addressed the latest developments.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Politico Politics newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Greg Casar is prepared to push his party to the left... Reported by Politico Politics.",
+    "author": {
+      "name": "Politico Politics Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T05:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "PoliticoPolitics",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f560c4685c",
+    "slug": "nyc-passes-delivery-protection-act-that-would-limit-amazons-third-party-deliveries",
+    "guid": "https://www.theverge.com/?p=1058863",
+    "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
+    "content": [
+      "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "NYC passes Delivery Protection Act that would limit Amazon’s... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-17T23:52:44+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e1d7ed80a6",
+    "slug": "metas-massive-ai-data-center-is-putting-congress-new-permitting-law-to-the-test",
+    "guid": "https://www.theverge.com/?p=1058774",
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+    "content": [
+      "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Meta’s massive AI data center is putting Congress’ new permi... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T02:01:55+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-b5989062db",
+    "slug": "schiff-cruz-spar-over-resolution-to-honor-wnbas-valkyries-championship-win-partisan-mud-fi",
+    "guid": "https://www.foxnews.com/outkick-sports/schiff-cruz-spar-resolution-honor-wnba-valkyries-championship-win-partisan-mud-fight",
+    "title": "Schiff, Cruz spar over resolution to honor WNBA's Valkyries championship win: 'Partisan mud fight'",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Ted Cruz blocked Adam Schiff&apos;s resolution honoring the Golden State Valkyries&apos; WNBA championship, objecting to political messaging in the Senate.",
+    "content": [
+      "Ted Cruz blocked Adam Schiff&apos;s resolution honoring the Golden State Valkyries&apos; WNBA championship, objecting to political messaging in the Senate.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/gabby-williams-kiah-stokes-kaila-charles-wnba-finals-1.jpg?ve=1&tl=1",
+    "imageCaption": "Schiff, Cruz spar over resolution to honor WNBA's Valkyries ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T01:49:53+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-cf93cfbc06",
+    "slug": "narnia-director-greta-gerwig-touts-meryl-streeps-astonishing-voice-performance-as-male-lio",
+    "guid": "https://www.foxnews.com/media/narnia-director-greta-gerwig-touts-meryl-streeps-astonishing-voice-performance-male-lion-aslan",
+    "title": "'Narnia' director Greta Gerwig touts Meryl Streep's 'astonishing' voice performance as male lion Aslan",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Netflix’s “Narnia trailer sparks backlash as commentators call Meryl Streep’s gender-swapped Aslan an “absolute desecration, while director Greta Gerwig hails her astonishing performance.",
+    "content": [
+      "Netflix’s “Narnia trailer sparks backlash as commentators call Meryl Streep’s gender-swapped Aslan an “absolute desecration, while director Greta Gerwig hails her astonishing performance.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/MERYL-STREEP-NARNIA-FOX-NEWS.png?ve=1&tl=1",
+    "imageCaption": "'Narnia' director Greta Gerwig touts Meryl Streep's 'astonis... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T02:05:35+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-cd514b8740",
+    "slug": "erika-kirk-puts-gop-on-notice-at-amfest-with-stark-warning-for-2028-hopefuls",
+    "guid": "https://www.foxnews.com/politics/erika-kirk-puts-gop-notice-amfest-stark-warning-2028-hopefuls",
+    "title": "Erika Kirk puts GOP on notice at AmFest with stark warning for 2028 hopefuls",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Turning Point USA CEO Erika Kirk warned Republicans the 2016 and 2024 playbook will not work in 2028, telling them not to take young voters for granted.",
+    "content": [
+      "Turning Point USA CEO Erika Kirk warned Republicans the 2016 and 2024 playbook will not work in 2028, telling them not to take young voters for granted.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/am-fest-26.png?ve=1&tl=1",
+    "imageCaption": "Erika Kirk puts GOP on notice at AmFest with stark warning f... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T02:21:21+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d81274c1c6",
+    "slug": "ex-nfl-player-resigns-from-high-school-football-coaching-job-after-arrest-in-prostitution-",
+    "guid": "https://www.foxnews.com/outkick-sports/ex-nfl-player-resigns-high-school-football-coaching-job-arrested-prostitution-ring-report",
+    "title": "Ex-NFL player resigns from high school football coaching job after arrest in prostitution sting: report",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Former Chicago Bears fullback J.D. Runnels resigned as Mount St. Mary Catholic&apos;s head coach after his arrest in an Oklahoma City prostitution sting.",
+    "content": [
+      "Former Chicago Bears fullback J.D. Runnels resigned as Mount St. Mary Catholic&apos;s head coach after his arrest in an Oklahoma City prostitution sting.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jd-runnels-mount-st-mary-coach-1.jpg?ve=1&tl=1",
+    "imageCaption": "Ex-NFL player resigns from high school football coaching job... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T02:23:27+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-687ed7d331",
+    "slug": "washington-ramps-up-high-level-planning-for-possible-military-operation-in-cuba-report",
+    "guid": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
+    "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "High-level planning for a potential U.S. military operation in Cuba is underway, per reports, as SOUTHCOM and special operations leaders join the effort.",
+    "content": [
+      "High-level planning for a potential U.S. military operation in Cuba is underway, per reports, as SOUTHCOM and special operations leaders join the effort.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/army-uniform.jpg?ve=1&tl=1",
+    "imageCaption": "Washington ramps up high-level planning for possible militar... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T02:34:54+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e91fe3e78a",
+    "slug": "exclusive-report-details-assaults-death-threats-against-conservative-students-on-us-colleg",
+    "guid": "https://www.foxnews.com/politics/exclusive-report-details-assaults-death-threats-conservative-students-us-college-campuses",
+    "title": "EXCLUSIVE: Report details assaults, death threats against conservative students on US college campuses",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Young America&apos;s Foundation&apos;s Dirty Dozen report accuses universities of failing students, citing threats invoking Charlie Kirk&apos;s assassination.",
+    "content": [
+      "Young America&apos;s Foundation&apos;s Dirty Dozen report accuses universities of failing students, citing threats invoking Charlie Kirk&apos;s assassination.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/YAF-Dirty-Dozen-report.jpg?ve=1&tl=1",
+    "imageCaption": "EXCLUSIVE: Report details assaults, death threats against co... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T02:44:20+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ad286dccb7",
+    "slug": "courtroom-miracle-thomas-castellanos-wins-tro-to-start-for-texas-tech-against-miami-in-cfp",
+    "guid": "https://www.foxnews.com/outkick-sports/courtroom-miracle-thomas-castellanos-wins-tro-start-texas-tech-miami-cfp",
+    "title": "Courtroom miracle: Thomas Castellanos wins TRO to start for Texas Tech against Miami in CFP",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Thomas Castellanos sued the NCAA in Lubbock County court, seeking over $1 million in damages and a TRO to reclaim his eligibility for the playoff matchup.",
+    "content": [
+      "Thomas Castellanos sued the NCAA in Lubbock County court, seeking over $1 million in damages and a TRO to reclaim his eligibility for the playoff matchup.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/thomas-castellanos-high-fives-fans-lubbock_002.jpg?ve=1&tl=1",
+    "imageCaption": "Courtroom miracle: Thomas Castellanos wins TRO to start for ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T03:36:53+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-8ee26d22c5",
+    "slug": "49ers-roll-past-chargers-strengthen-grip-on-nfcs-top-playoff-seed",
+    "guid": "https://www.foxnews.com/outkick-sports/49ers-roll-past-chargers-strengthen-grip-nfc-top-playoff-seed",
+    "title": "49ers roll past Chargers, strengthen grip on NFC's top playoff seed",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Brock Purdy threw three touchdowns to reach a career-high 32 this season as the NFC-leading San Francisco 49ers dominated the Los Angeles Chargers, 31-21.",
+    "content": [
+      "Brock Purdy threw three touchdowns to reach a career-high 32 this season as the NFC-leading San Francisco 49ers dominated the Los Angeles Chargers, 31-21.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/NFL-game-Christian-McCaffrey-Niners-1.jpg?ve=1&tl=1",
+    "imageCaption": "49ers roll past Chargers, strengthen grip on NFC's top playo... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T05:20:35+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ed5e76ee8d",
+    "slug": "microns-beat-and-raise-wasnt-enough-whats-hitting-the-stock-and-how-we-feel-about-it",
+    "guid": "108574053",
+    "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+    "content": [
+      "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Micron's beat-and-raise wasn't enough. What's hitting the st... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T01:48:52+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-5c9e8886ef",
+    "slug": "how-managers-can-coach-their-teams-as-ai-changes-the-job",
+    "guid": "108571642",
+    "title": "How managers can coach their teams as AI changes the job",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+    "content": [
+      "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "How managers can coach their teams as AI changes the job... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T05:01:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-78bf849d53",
     "slug": "ive-tested-many-switch-2-controllers-and-these-are-the-best",
     "guid": "https://www.theverge.com/?p=791574",
