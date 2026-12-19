@@ -1,5 +1,560 @@
 [
   {
+    "id": "scraped-eb59f2a631",
+    "slug": "vance-faces-his-biggest-stage-yet-as-he-weighs-2028-white-house-run",
+    "guid": "000001a2-8bbe-db83-a9f7-cbfe3e110001",
+    "title": "Vance faces his biggest stage yet as he weighs 2028 White House run",
+    "kicker": "POLITICO POLITICS EXCLUSIVE",
+    "summary": "He’ll speak to roughly 20,000 of the MAGA grassroots on Saturday as he fine tunes his message.",
+    "content": [
+      "He’ll speak to roughly 20,000 of the MAGA grassroots on Saturday as he fine tunes his message.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Politico Politics newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://static.politico.com/fb/1a/2976fb0744d1b15f26a4d66058b8/vance-192-9.jpg",
+    "imageCaption": "Vance faces his biggest stage yet as he weighs 2028 White Ho... Reported by Politico Politics.",
+    "author": {
+      "name": "Politico Politics Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T12:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "PoliticoPolitics",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-2b9cceba6b",
+    "slug": "mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-long",
+    "guid": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+    "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
+    "content": [
+      "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://images.unsplash.com/photo-1508344928928-7165b67de128?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "MLB Commissioner Rob Manfred sends memo to clubs that specia... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T07:29:05+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-253b41d9bf",
+    "slug": "former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
+    "guid": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+    "content": [
+      "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Former employees say OpenAI and Anthropic prioritized winnin... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-cca40f3725",
+    "slug": "high-fuel-costs-are-eating-into-city-budgets-which-has-a-domino-effect",
+    "guid": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+    "title": "High fuel costs are eating into city budgets, which has a domino effect",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
+    "content": [
+      "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "High fuel costs are eating into city budgets, which has a do... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T11:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-4aa948e0d9",
+    "slug": "these-widows-lost-nearly-everything-they-want-to-ensure-that-never-happens-to-others",
+    "guid": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+    "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+    "content": [
+      "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "These widows lost nearly everything. They want to ensure tha... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T11:58:09+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1c71d640b5",
+    "slug": "nyc-hospital-allegedly-prescribed-drugs-to-46-pregnant-women-without-informed-consent-stat",
+    "guid": "https://www.foxnews.com/us/nyc-hospital-allegedly-prescribed-drugs-46-pregnant-women-without-informed-consent-state-finds",
+    "title": "NYC hospital allegedly prescribed drugs to 46 pregnant women without informed consent, state finds",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "New York City&apos;s St. John&apos;s Episcopal Hospital allegedly gave 46 pregnant patients medications without informed consent. Hochul vows accountability.",
+    "content": [
+      "New York City&apos;s St. John&apos;s Episcopal Hospital allegedly gave 46 pregnant patients medications without informed consent. Hochul vows accountability.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/1200/675/woman-taking-vitamins.jpg?ve=1&tl=1",
+    "imageCaption": "NYC hospital allegedly prescribed drugs to 46 pregnant women... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T11:00:05+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-84186c31e5",
+    "slug": "desperate-cubans-look-to-trump-to-topple-communist-regime-as-us-military-pressure-grows",
+    "guid": "https://www.foxnews.com/world/desperate-cubans-look-trump-topple-communist-regime-us-military-pressure-grows",
+    "title": "Desperate Cubans look to Trump to topple communist regime as US military pressure grows",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Cuban opposition leader José Daniel Ferrer says Cubans facing blackouts and hunger increasingly welcome possible U.S. military action against the regime.",
+    "content": [
+      "Cuban opposition leader José Daniel Ferrer says Cubans facing blackouts and hunger increasingly welcome possible U.S. military action against the regime.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/931/523/free-cuba-rally.jpg?ve=1&tl=1",
+    "imageCaption": "Desperate Cubans look to Trump to topple communist regime as... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T11:30:21+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1d44227350",
+    "slug": "left-turns-on-itself-slamming-progressive-bloc-over-jeffries-reversal-and-branding-mamdani",
+    "guid": "https://www.foxnews.com/politics/left-turns-itself-slamming-progressive-bloc-over-jeffries-reversal-branding-mamdani-zionist-tool",
+    "title": "Left turns on itself, slamming progressive ‘Bloc’ over Jeffries reversal and branding Mamdani ‘Zionist tool’",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Columbia University Apartheid Divest slammed Rep.-elect Darializa Avila Chevalier for backing Hakeem Jeffries for speaker of the House of Representatives.",
+    "content": [
+      "Columbia University Apartheid Divest slammed Rep.-elect Darializa Avila Chevalier for backing Hakeem Jeffries for speaker of the House of Representatives.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/MAMDANI-CANDIDATES-NY.jpg?ve=1&tl=1",
+    "imageCaption": "Left turns on itself, slamming progressive ‘Bloc’ over Jeffr... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T11:30:43+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-274ef719ca",
+    "slug": "miami-hurricanes-welcome-key-reinforcements-as-texas-tech-gets-their-starting-quarterback-",
+    "guid": "https://www.foxnews.com/outkick-betting/miami-hurricanes-welcome-key-reinforcements-texas-tech-gets-starting-quarterback-back",
+    "title": "Miami Hurricanes welcome key reinforcements as Texas Tech get's their starting quarterback back",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Miami and Texas Tech will both be at full strength in their college football playoff game despite dueling court actions against Tommy Castellano",
+    "content": [
+      "Miami and Texas Tech will both be at full strength in their college football playoff game despite dueling court actions against Tommy Castellano",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/31c260ef-thomas-castellanos-passes-texas-tech-tcu-fox-news_.jpg?ve=1&tl=1",
+    "imageCaption": "Miami Hurricanes welcome key reinforcements as Texas Tech ge... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T12:00:15+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-0f1d6dfe84",
+    "slug": "jfk-collision-revives-decades-old-fight-over-air-traffic-control-that-canada-settled-30-ye",
+    "guid": "https://www.foxnews.com/politics/jfk-collision-revives-decades-old-fight-over-air-traffic-control-canada-settled-30-years-ago",
+    "title": "JFK collision revives decades-old fight over air traffic control that Canada settled 30 years ago",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Jiwon Ma says air traffic control privatization won&apos;t erase aging infrastructure, workforce shortages and cybersecurity risks that follow the system.",
+    "content": [
+      "Jiwon Ma says air traffic control privatization won&apos;t erase aging infrastructure, workforce shortages and cybersecurity risks that follow the system.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/FAA-GROUND-STOP-FOX-NEWS-2.png?ve=1&tl=1",
+    "imageCaption": "JFK collision revives decades-old fight over air traffic con... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T12:00:20+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-db69f87900",
+    "slug": "missing-hackers-plane-found-in-canada-as-he-reportedly-escapes-to-russia-after-judges-mist",
+    "guid": "https://www.foxnews.com/us/missing-hackers-plane-found-canada-escapes-russia-judges-mistake",
+    "title": "Missing hacker’s plane found in Canada as he reportedly escapes to Russia after judge’s mistake",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Andrew Mahn&apos;s plane was found abandoned in Canada as the New Hampshire fugitive&apos;s reported flight ends, with John Mark Dougan claiming he&apos;s in Moscow.",
+    "content": [
+      "Andrew Mahn&apos;s plane was found abandoned in Canada as the New Hampshire fugitive&apos;s reported flight ends, with John Mark Dougan claiming he&apos;s in Moscow.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Missing-Hacker-Thumb.jpg?ve=1&tl=1",
+    "imageCaption": "Missing hacker’s plane found in Canada as he reportedly esca... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T12:00:48+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9623b974ad",
+    "slug": "star-wars-inspired-luke-arm-with-nerve-interface-lets-amputee-feel-his-wifes-hand",
+    "guid": "https://www.foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand",
+    "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Avi Davidson can feel his wife&apos;s hand through a Star Wars-inspired bionic arm in a University of Utah trial, sensing pressure while holding a strawberry.",
+    "content": [
+      "Avi Davidson can feel his wife&apos;s hand through a Star Wars-inspired bionic arm in a University of Utah trial, sensing pressure while holding a strawberry.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg?ve=1&tl=1",
+    "imageCaption": "Star Wars-inspired 'LUKE Arm' with nerve interface lets ampu... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T12:05:24+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7c3f723ac2",
+    "slug": "morgan-wallen-ashton-kutcher-and-peyton-manning-turn-ugly-tennessee-iowa-feud-into-450000-",
+    "guid": "https://www.foxnews.com/outkick-sports/morgan-wallen-ashton-kutcher-peyton-manning-turn-ugly-tennessee-iowa-feud-450000-sick-children",
+    "title": "Morgan Wallen, Ashton Kutcher and Peyton Manning turn ugly Tennessee-Iowa feud into $450,000 for sick children",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Morgan Wallen and Ashton Kutcher each pledge $150,000 to children&apos;s hospitals, with the Iowa-Tennessee college football playoff loser adding $50,000 more.",
+    "content": [
+      "Morgan Wallen and Ashton Kutcher each pledge $150,000 to children&apos;s hospitals, with the Iowa-Tennessee college football playoff loser adding $50,000 more.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/morgan-wallen-one-night-at-a-time-tour.jpg?ve=1&tl=1",
+    "imageCaption": "Morgan Wallen, Ashton Kutcher and Peyton Manning turn ugly T... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T12:40:10+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-602c64b0e8",
+    "slug": "avengers-doomsday-puts-ceo-josh-damaros-one-disney-strategy-in-focus",
+    "guid": "108574090",
+    "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+    "content": [
+      "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' st... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T12:00:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-80394bf459",
+    "slug": "how-a-bootleg-console-only-version-of-gta-vi-got-running-on-pcs-thanks-in-part-to-ai",
+    "guid": "108574110",
+    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+    "content": [
+      "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "How a bootleg console-only version of GTA VI got running on ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T09:46:52+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-94feb90af7",
     "slug": "alabama-holds-off-cincinnati-to-cap-college-football-playoff-less-season-with-gasparilla-b",
     "guid": "https://www.foxnews.com/outkick-sports/alabama-holds-off-cincinnati-cap-college-football-playoff-less-season-gasparilla-bowl-win",
