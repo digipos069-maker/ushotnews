@@ -1,5 +1,523 @@
 [
   {
+    "id": "scraped-1165316b1e",
+    "slug": "ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-antitrust-review",
+    "guid": "https://www.theverge.com/?p=1059671",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
+    "content": [
+      "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "FTC and DOJ say that reverse acquihires need to go through a... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T22:37:33+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a5ce80b957",
+    "slug": "chatgpts-skydive-voice-control-is-now-on-windows",
+    "guid": "https://www.theverge.com/?p=1059712",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
+    "content": [
+      "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "ChatGPT’s Skydive voice control is now on Windows... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T23:04:08+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-2330dbcefb",
+    "slug": "linux-app-support-fixes-one-of-the-googlebooks-biggest-problems",
+    "guid": "https://www.theverge.com/?p=1059753",
+    "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]",
+    "content": [
+      "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Linux app support fixes one of the Googlebooks’ biggest prob... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T23:47:42+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-295e9b35dd",
+    "slug": "rep-cory-mills-referred-to-doj-over-cash-payments-alleged-misconduct",
+    "guid": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+    "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+    "content": [
+      "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Rep. Cory Mills referred to DOJ over cash payments, alleged ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T23:47:40+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c4a096050c",
+    "slug": "cliniques-universally-flattering-lipstick-is-down-to-17-today",
+    "guid": "https://www.foxnews.com/deals/clinique-almost-lipstick",
+    "title": "Clinique's universally flattering lipstick is down to $17 today",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Don&apos;t sleep on this universally flattering shade that’s super moisturizing, for 30% off",
+    "content": [
+      "Don&apos;t sleep on this universally flattering shade that’s super moisturizing, for 30% off",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/blackhoney3-1.jpg?ve=1&tl=1",
+    "imageCaption": "Clinique's universally flattering lipstick is down to $17 to... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T22:41:50+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c38729cb18",
+    "slug": "exclusive-melania-trump-earns-rare-new-york-times-praise-as-top-advisor-details-how-shes-r",
+    "guid": "https://www.foxnews.com/media/exclusive-melania-trump-earns-rare-new-york-times-praise-top-advisor-details-how-shes-redefining-her-role",
+    "title": "EXCLUSIVE: Melania Trump earns rare New York Times praise as top advisor details how she’s redefining her role",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "First lady Melania Trump earns rare praise from The New York Times for brokering a Ukraine ceasefire, with Marc Beckman saying legacy media must tell the truth.",
+    "content": [
+      "First lady Melania Trump earns rare praise from The New York Times for brokering a Ukraine ceasefire, with Marc Beckman saying legacy media must tell the truth.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/melania-trump-loo-tze-lui-g20-miami-1.jpg?ve=1&tl=1",
+    "imageCaption": "EXCLUSIVE: Melania Trump earns rare New York Times praise as... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T22:54:43+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-5baf874e23",
+    "slug": "an-audience-of-one-how-lutnicks-senate-testimony-played-with-president-trump",
+    "guid": "https://www.foxnews.com/politics/audience-one-how-lutnicks-senate-testimony-played-president-trump",
+    "title": "An audience of one: How Lutnick's Senate testimony played with President Trump",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Commerce Secretary Howard Lutnick said fake news eight times as senators grilled him on Nvidia chips reaching China&apos;s military and possible indictments.",
+    "content": [
+      "Commerce Secretary Howard Lutnick said fake news eight times as senators grilled him on Nvidia chips reaching China&apos;s military and possible indictments.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/commerce-secretary-howard-lutnick.png?ve=1&tl=1",
+    "imageCaption": "An audience of one: How Lutnick's Senate testimony played wi... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T23:07:46+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c6766f9604",
+    "slug": "alabama-mom-indicted-for-murder-amid-allegations-she-sought-attention-through-toddlers-ill",
+    "guid": "https://www.foxnews.com/us/alabama-mom-indicted-murder-allegations-sought-attention-toddler-illness",
+    "title": "Alabama mom indicted for murder amid allegations she sought attention through toddler's illness",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Kaitlynn Dominick faces a murder charge after a Baldwin County grand jury indicted her in the death of her 17-month-old son, the sheriff&apos;s office said.",
+    "content": [
+      "Kaitlynn Dominick faces a murder charge after a Baldwin County grand jury indicted her in the death of her 17-month-old son, the sheriff&apos;s office said.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Kaitlynn-Dominick-AL-display.jpg?ve=1&tl=1",
+    "imageCaption": "Alabama mom indicted for murder amid allegations she sought ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T23:10:18+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-27f09d97bd",
+    "slug": "bucky-irving-wont-play-in-week-15-buccaneers-cite-running-backs-safety-and-well-being-as-t",
+    "guid": "https://www.foxnews.com/outkick-sports/bucky-irving-wont-play-week-15-buccaneers-cite-running-back-safety-well-being-top-priority",
+    "title": "Bucky Irving won't play in Week 15, Buccaneers cite running back's 'safety and well-being' as top priority",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Bucky Irving will not play as the Tampa Bay Buccaneers face the New Orleans Saints, with the team citing his safety and well-being as the top priority.",
+    "content": [
+      "Bucky Irving will not play as the Tampa Bay Buccaneers face the New Orleans Saints, with the team citing his safety and well-being as the top priority.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bucs-bucky-irving-blowing-kiss.jpg?ve=1&tl=1",
+    "imageCaption": "Bucky Irving won't play in Week 15, Buccaneers cite running ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T23:17:02+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-071b50c0f7",
+    "slug": "thousands-of-somalis-accused-of-failing-to-integrate-into-american-society-face-removal-un",
+    "guid": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
+    "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Thousands of Somali refugees in the United States face potential deportation after Marco Rubio invoked federal immigration law, citing terrorism concerns.",
+    "content": [
+      "Thousands of Somali refugees in the United States face potential deportation after Marco Rubio invoked federal immigration law, citing terrorism concerns.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/marco-rubio-state-department-press-conference.jpg?ve=1&tl=1",
+    "imageCaption": "Thousands of Somalis accused of failing to ‘integrate into A... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T23:31:11+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-3a743507d1",
+    "slug": "los-angeles-rams-head-coach-sean-mcvay-shuts-down-retirement-rumors-amid-disappointing-sea",
+    "guid": "https://www.foxnews.com/outkick-sports/los-angeles-rams-head-coach-sean-mcvay-shuts-down-retirement-rumors-amid-disappointing-season",
+    "title": "Los Angeles Rams head coach Sean McVay shuts down retirement rumors amid disappointing season",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Los Angeles Rams coach Sean McVay says I love coaching as retirement rumors swirl with the team third in the NFC West and just one game over .500.",
+    "content": [
+      "Los Angeles Rams coach Sean McVay says I love coaching as retirement rumors swirl with the team third in the NFC West and just one game over .500.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/sean-mcvay-reacts-cardinals-rams-fox-news_.jpg?ve=1&tl=1",
+    "imageCaption": "Los Angeles Rams head coach Sean McVay shuts down retirement... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T23:50:22+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c8e3bad016",
+    "slug": "minnesota-legislature-drops-easter-from-official-calendar-while-keeping-eid-passover-break",
+    "guid": "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks",
+    "title": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Catholic Bishop Robert Barron questioned why the Minnesota legislature dropped Easter from its 2027 calendar while keeping Eid and Passover breaks.",
+    "content": [
+      "Catholic Bishop Robert Barron questioned why the Minnesota legislature dropped Easter from its 2027 calendar while keeping Eid and Passover breaks.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Minnesota-Legislature-replaces-Easter_-chooses-Eid.jpg?ve=1&tl=1",
+    "imageCaption": "Minnesota Legislature drops Easter from official calendar wh... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-19T00:15:34+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-21c05d9fc5",
+    "slug": "us-soldier-convicted-of-wire-fraud-in-polymarket-bets-case-over-maduro-raid",
+    "guid": "108575072",
+    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+    "content": [
+      "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "U.S. soldier convicted of wire fraud in Polymarket bets case... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T23:35:23+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-4e6d47cfdf",
+    "slug": "anthropic-soars-12-to-close-above-2-trillion-market-cap-for-the-first-time",
+    "guid": "108575009",
+    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+    "content": [
+      "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Anthropic soars 12% to close above $2 trillion market cap fo... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-18T22:13:40+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-60f4566a98",
     "slug": "vampire-survivors-new-time-waster-party-spinoff-is-free-until-sunday",
     "guid": "https://www.theverge.com/?p=1059335",
