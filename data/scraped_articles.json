@@ -1,5 +1,745 @@
 [
   {
+    "id": "scraped-45ed00d9bb",
+    "slug": "openai-claims-to-have-solved-another-prestigious-millennium-prize-problem-in-mathematics",
+    "guid": "https://www.theverge.com/?p=1059950",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
+    "content": [
+      "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "OpenAI claims to have solved another prestigious Millennium ... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T11:59:15+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-0b0322a869",
+    "slug": "the-us-is-supercharging-car-dependency",
+    "guid": "https://www.theverge.com/?p=1057494",
+    "title": "The US is supercharging car dependency",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the [&#8230;]",
+    "content": [
+      "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The US is supercharging car dependency... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T13:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-39e309d22c",
+    "slug": "sonos-original-ace-headphones-are-a-great-buy-at-120-off",
+    "guid": "https://www.theverge.com/?p=1059387",
+    "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source [&#8230;]",
+    "content": [
+      "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Sonos’ original Ace headphones are a great buy at $120 off... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T14:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d85a6aa008",
+    "slug": "4-million-americans-have-no-vote-in-congress-who-represents-them",
+    "guid": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+    "content": [
+      "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "4 million Americans have no vote in Congress. Who represents... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-aee787ded8",
+    "slug": "what-to-know-about-trump-accounts-and-its-1000-gift",
+    "guid": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "title": "What to know about Trump Accounts — and its $1,000 gift",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+    "content": [
+      "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "What to know about Trump Accounts — and its $1,000 gift... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-5f3f65568c",
+    "slug": "hezbollah-supporters-stream-into-beirut-for-anti-government-protest",
+    "guid": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+    "content": [
+      "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Hezbollah supporters stream into Beirut for anti-government ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T13:41:34+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ad23eb3ef2",
+    "slug": "pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "guid": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+    "content": [
+      "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "World",
+    "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Pope welcomes Christmas initiatives of Cuba prisoner release... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T14:12:40+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "World",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-90c4aa55f0",
+    "slug": "new-age-moses-pastor-accused-of-blowing-2-million-in-church-funds-on-cars-trips-and-beachf",
+    "guid": "https://www.foxnews.com/us/new-age-moses-pastor-accused-blowing-2-million-church-funds-cars-trips-beachfront-luxury",
+    "title": "'New Age Moses' pastor accused of blowing $2 million in church funds on cars, trips and beachfront luxury",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "California pastor Matthew Louis Wirgler, the self-styled New Age Moses, allegedly spent nearly $2 million in church donations on homes and Teslas.",
+    "content": [
+      "California pastor Matthew Louis Wirgler, the self-styled New Age Moses, allegedly spent nearly $2 million in church donations on homes and Teslas.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/california-pator-accused-of-church-wire-fraud.jpg?ve=1&tl=1",
+    "imageCaption": "'New Age Moses' pastor accused of blowing $2 million in chur... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T14:00:04+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ba6c6cdd13",
+    "slug": "hoa-grinches-squelch-florida-familys-christmas-lights-display-and-holiday-traditions-homeo",
+    "guid": "https://www.foxnews.com/us/hoa-grinches-squelch-florida-family-christmas-lights-display-holiday-traditions-homeowners-say",
+    "title": "HOA ‘grinches’ squelch Florida family’s Christmas lights display and holiday traditions, homeowners say",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "The Garcia family says their free Millbrook Manor light display drew HOA legal threats in Viera, Florida, after charity tables and Facebook posts.",
+    "content": [
+      "The Garcia family says their free Millbrook Manor light display drew HOA legal threats in Viera, Florida, after charity tables and Facebook posts.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Garcias-Christmas-lights-at-Millbrook-Manor.jpg?ve=1&tl=1",
+    "imageCaption": "HOA ‘grinches’ squelch Florida family’s Christmas lights dis... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T14:00:18+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ab09d9c56c",
+    "slug": "trumps-own-party-delivers-a-danger-sign-before-democrats-even-get-their-hands-on-congress",
+    "guid": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress",
+    "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Lawmakers voted 415–5 in the House and 98–1 in the Senate to override President Donald Trump&apos;s veto of the Epstein Files Transparency Act II.",
+    "content": [
+      "Lawmakers voted 415–5 in the House and 98–1 in the Senate to override President Donald Trump&apos;s veto of the Epstein Files Transparency Act II.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/president-donald-trump-filibuster.jpg?ve=1&tl=1",
+    "imageCaption": "Trump’s own party delivers a ‘danger sign’ before Democrats ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T14:00:31+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-6022449ccd",
+    "slug": "young-americans-are-right-to-be-frustrated-but-socialism-isnt-the-answer",
+    "guid": "https://www.foxnews.com/opinion/young-americans-right-frustrated-socialism-isnt-answer",
+    "title": "Young Americans are right to be frustrated, but socialism isn't the answer",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Former Wisconsin Gov. Scott Walker says young voters frustrated by high costs shouldn&apos;t turn to socialism, arguing free markets and less government are the path to affordability.",
+    "content": [
+      "Former Wisconsin Gov. Scott Walker says young voters frustrated by high costs shouldn&apos;t turn to socialism, arguing free markets and less government are the path to affordability.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/scott-walker-cpac-national-harbor-scaled.jpg?ve=1&tl=1",
+    "imageCaption": "Young Americans are right to be frustrated, but socialism is... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T14:00:48+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e22ea799a3",
+    "slug": "miamis-mario-cristobal-asked-about-playoff-marco-nickname-in-wildly-awkward-moment-on-tnt-",
+    "guid": "https://www.foxnews.com/outkick-sports/miamis-mario-cristobal-asked-about-playoff-marco-nickname-wildly-awkward-moment-tnt-postgame",
+    "title": "Miami's Mario Cristobal asked about 'Playoff Marco' nickname in wildly awkward moment on TNT postgame",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Mario Cristobal led the Hurricanes past Texas Tech 35-33 in double overtime, but his awkward TNT postgame exchange with Adam Lefkoe stole the show.",
+    "content": [
+      "Mario Cristobal led the Hurricanes past Texas Tech 35-33 in double overtime, but his awkward TNT postgame exchange with Adam Lefkoe stole the show.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/mario-cristobal-miami-hurricanes-cfp-fox-news_-1.jpg?ve=1&tl=1",
+    "imageCaption": "Miami's Mario Cristobal asked about 'Playoff Marco' nickname... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T14:15:50+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-cb95d4deec",
+    "slug": "cruise-passengers-risk-losing-entire-fare-under-strict-new-cancellation-deadlines-from-maj",
+    "guid": "https://www.foxnews.com/travel/cruise-passengers-risk-losing-fare-under-strict-cancellation-deadlines-from-major-line",
+    "title": "Cruise passengers risk losing entire fare under strict new cancellation deadlines from major line",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "New fare tiers from Norwegian Cruise Line make most deposits nonrefundable, and a travel expert says passengers should consider cancel for any reason insurance.",
+    "content": [
+      "New fare tiers from Norwegian Cruise Line make most deposits nonrefundable, and a travel expert says passengers should consider cancel for any reason insurance.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/passengers-disembarking-norwegian-joy-costa-maya.jpg?ve=1&tl=1",
+    "imageCaption": "Cruise passengers risk losing entire fare under strict new c... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T15:00:14+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-889d4e1a05",
+    "slug": "paige-spiranac-teases-holiday-content-and-big-plans-for-new-year-alix-earles-at-the-beach-",
+    "guid": "https://www.foxnews.com/outkick-sports/paige-spiranac-teases-holiday-content-big-plans-new-year-alix-earle-beach-rocky-drop",
+    "title": "Paige Spiranac teases holiday content and big plans for new year, Alix Earle's at the beach & the 'Rocky Drop'",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Paige Spiranac juggled golf cart teasers, Instagram Q As and holiday content before addressing a viral headline and teasing big plans for 2027.",
+    "content": [
+      "Paige Spiranac juggled golf cart teasers, Instagram Q As and holiday content before addressing a viral headline and teasing big plans for 2027.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/paige-spiranac-happy-gilmore-2-premiere.jpg?ve=1&tl=1",
+    "imageCaption": "Paige Spiranac teases holiday content and big plans for new ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T15:00:33+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-6c245e887d",
+    "slug": "former-playboy-model-karissa-shannon-leaves-hollywood-spotlight-for-sobriety-motherhood-in",
+    "guid": "https://www.foxnews.com/entertainment/former-playboy-model-karissa-shannon-leaves-hollywood-spotlight-sobriety-motherhood-michigan",
+    "title": "Former Playboy model Karissa Shannon leaves Hollywood spotlight for sobriety, motherhood in Michigan",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Karissa Shannon left the Playboy Mansion for a quiet life in Michigan, where the former Girls Next Door star is sober, engaged and expecting a baby boy.",
+    "content": [
+      "Karissa Shannon left the Playboy Mansion for a quiet life in Michigan, where the former Girls Next Door star is sober, engaged and expecting a baby boy.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Karissa-Shannon-Shannon-Twins-Playboy.jpg?ve=1&tl=1",
+    "imageCaption": "Former Playboy model Karissa Shannon leaves Hollywood spotli... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T15:00:35+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-5e412e3866",
+    "slug": "dec-31-is-the-deadline-to-sign-up-for-a-bigger-federal-student-loan-autopay-discount-heres",
+    "guid": "108566458",
+    "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
+    "content": [
+      "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Dec. 31 is the deadline to sign up for a bigger federal stud... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T14:30:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f183c778b8",
+    "slug": "new-berkshire-buys-push-its-delta-stake-above-10",
+    "guid": "108575182",
+    "title": "New Berkshire buys push its Delta stake above 10%",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+    "content": [
+      "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "New Berkshire buys push its Delta stake above 10%... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T12:30:21+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-762abd1c69",
+    "slug": "dividend-investing-trounced-the-sp-500-this-year-heres-your-income-shopping-list-for-2027",
+    "guid": "108575079",
+    "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+    "content": [
+      "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Dividend investing trounced the S&P 500 this year. Here's yo... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T12:45:45+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e3348cea57",
+    "slug": "running-shoes-are-booming-wall-street-isnt-sold",
+    "guid": "108570323",
+    "title": "Running shoes are booming. Wall Street isn't sold",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+    "content": [
+      "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Running shoes are booming. Wall Street isn't sold... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T13:00:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-25b32ddb12",
+    "slug": "iran-backed-houthis-strike-jeddah-gas-company-saudi-led-coalition-says",
+    "guid": "108575188",
+    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+    "content": [
+      "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coa... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-20T13:26:34+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-2eb68a8c8a",
     "slug": "thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
     "guid": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
