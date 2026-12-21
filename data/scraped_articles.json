@@ -1,5 +1,560 @@
 [
   {
+    "id": "scraped-126ab62739",
+    "slug": "openai-says-an-experimental-ai-model-unexpectedly-trained-a-daughter-and-wrote-poetry",
+    "guid": "https://www.theverge.com/?p=1060034",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
+    "content": [
+      "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "OpenAI says an experimental AI model unexpectedly trained a ... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T02:03:04+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a6068588bc",
+    "slug": "frankie-valli-frontman-of-four-seasons-and-inspiration-behind-jersey-boys-musical-dies-at-",
+    "guid": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary",
+    "title": "Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Newark native Frankie Valli has died at the age of 92. The frontman for the group The Four Seasons, he recorded dozens of hits in the 1960s and inspired the Broadway musical Jersey Boys.",
+    "content": [
+      "Newark native Frankie Valli has died at the age of 92. The frontman for the group The Four Seasons, he recorded dozens of hits in the 1960s and inspired the Broadway musical Jersey Boys.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Frankie Valli, frontman of Four Seasons and inspiration behi... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T05:25:31+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-cceba19f5d",
+    "slug": "jerry-jones-should-make-mike-tomlin-an-offer-he-cant-refuse-after-another-wasted-cowboys-s",
+    "guid": "https://www.foxnews.com/outkick-sports/jerry-jones-make-mike-tomlin-offer-cant-refuse-wasted-cowboys-season",
+    "title": "Jerry Jones should make Mike Tomlin an offer he can’t refuse after another wasted Cowboys season",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Jerry Jones could make Mike Tomlin the NFL’s highest-paid coach, but what happens the first time the two disagree about who should play for the Cowboys?",
+    "content": [
+      "Jerry Jones could make Mike Tomlin the NFL’s highest-paid coach, but what happens the first time the two disagree about who should play for the Cowboys?",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jerry-jones-mike-tomlin-dallas-cowboys-head-coach.jpg?ve=1&tl=1",
+    "imageCaption": "Jerry Jones should make Mike Tomlin an offer he can’t refuse... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T02:11:02+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-44efdf5569",
+    "slug": "senate-unanimously-approves-rule-banning-senator-staffer-relationships",
+    "guid": "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships",
+    "title": "Senate unanimously approves rule banning senator-staffer relationships",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Sens. Katie Britt and Adam Schiff won unanimous Senate approval for new rules banning senators from sexual relationships with staffers, interns and fellows.",
+    "content": [
+      "Sens. Katie Britt and Adam Schiff won unanimous Senate approval for new rules banning senators from sexual relationships with staffers, interns and fellows.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/capitol-hill-shutdown.jpg?ve=1&tl=1",
+    "imageCaption": "Senate unanimously approves rule banning senator-staffer rel... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T02:30:57+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-6fff1b9cb9",
+    "slug": "california-mayoral-hopeful-who-touted-election-safeguards-jailed-after-lying-about-where-s",
+    "guid": "https://www.foxnews.com/us/california-mayoral-hopeful-who-touted-election-safeguards-jailed-after-lying-about-where-she-lived",
+    "title": "California mayoral hopeful who touted election safeguards jailed after lying about where she lived",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Gaea Edde Powell claimed a false Arroyo Grande address to run for mayor, then told her trial she would do it again the exact same way, prosecutors said.",
+    "content": [
+      "Gaea Edde Powell claimed a false Arroyo Grande address to run for mayor, then told her trial she would do it again the exact same way, prosecutors said.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/gaea-powell-california-election-fraud-pismo-beach-arroyo-grande.png?ve=1&tl=1",
+    "imageCaption": "California mayoral hopeful who touted election safeguards ja... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T03:07:32+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-8718b3efea",
+    "slug": "deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-be-expelled-plague-on-lebanon",
+    "guid": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
+    "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "One man was killed and others wounded in a Beirut shooting as Hezbollah supporters dispersed from a mass anti-government protest in Lebanon.",
+    "content": [
+      "One man was killed and others wounded in a Beirut shooting as Hezbollah supporters dispersed from a mass anti-government protest in Lebanon.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/hezbollah-beirut-protest.jpg?ve=1&tl=1",
+    "imageCaption": "Deadly gunfire erupts after Hezbollah chief demands US envoy... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T03:08:48+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-99c7319730",
+    "slug": "micah-parsons-asked-if-caleb-williams-is-best-qb-hes-faced-gives-blunt-answer-thatll-fuel-",
+    "guid": "https://www.foxnews.com/outkick-sports/micah-parsons-asked-if-caleb-williams-best-qb-hes-faced-gives-blunt-answer-fuel-bears-vs-packers",
+    "title": "Micah Parsons asked if Caleb Williams is best QB he's faced, gives blunt answer that'll fuel Bears vs Packers",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Micah Parsons refused to call Caleb Williams the best QB he&apos;s faced this year, pointing instead to Josh Allen and the Packers&apos; recent loss to the Bills.",
+    "content": [
+      "Micah Parsons refused to call Caleb Williams the best QB he&apos;s faced this year, pointing instead to Josh Allen and the Packers&apos; recent loss to the Bills.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/Micah-Parsons-Packers-Lambeau-Field.jpg?ve=1&tl=1",
+    "imageCaption": "Micah Parsons asked if Caleb Williams is best QB he's faced,... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T03:40:50+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-23bfe9f607",
+    "slug": "dan-quinn-belongs-on-the-hot-seat-after-commanders-blow-another-game-they-had-no-business-",
+    "guid": "https://www.foxnews.com/outkick-sports/dan-quinn-belongs-hot-seat-commanders-blow-another-game-no-business-losing",
+    "title": "Dan Quinn belongs on the hot seat after Commanders blow another game they had no business losing",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Is it asking too much of a defensive-minded head coach to protect a seven-point lead at home against Andy Dalton with just over two minutes left?",
+    "content": [
+      "Is it asking too much of a defensive-minded head coach to protect a seven-point lead at home against Andy Dalton with just over two minutes left?",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/dan-quinn-washington-commanders-fox-news_-1.jpg?ve=1&tl=1",
+    "imageCaption": "Dan Quinn belongs on the hot seat after Commanders blow anot... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T03:43:57+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-3a771e9b30",
+    "slug": "detroit-lions-outlast-minnesota-vikings-in-battle-to-stay-alive-atop-competitive-nfc-north",
+    "guid": "https://www.foxnews.com/outkick-sports/detroit-lions-outlast-minnesota-vikings-battle-stay-alive-atop-competitive-nfc-north",
+    "title": "Detroit Lions outlast Minnesota Vikings in battle to stay alive atop competitive NFC North",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Jahmyr Gibbs ran for 134 yards and a 53-yard touchdown as the Detroit Lions cracked Brian Flores&apos; defense, with seven sacks harassing Kirk Cousins.",
+    "content": [
+      "Jahmyr Gibbs ran for 134 yards and a 53-yard touchdown as the Detroit Lions cracked Brian Flores&apos; defense, with seven sacks harassing Kirk Cousins.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kirk-cousins-dj-wonnum-vikings-lions-fox-news_-1.jpg?ve=1&tl=1",
+    "imageCaption": "Detroit Lions outlast Minnesota Vikings in battle to stay al... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T04:33:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-36b5f735f2",
+    "slug": "frankie-valli-four-seasons-singer-who-inspired-jersey-boys-dies-at-92",
+    "guid": "https://www.foxnews.com/entertainment/frankie-valli-four-seasons-singer-who-inspired-jersey-boys-dies-92",
+    "title": "Frankie Valli, Four Seasons singer who inspired Jersey Boys, dies at 92",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Frankie Valli battled otosclerosis that left him nearly deaf by the late 1970s, singing live from muscle memory until 1980 surgeries restored his hearing.",
+    "content": [
+      "Frankie Valli battled otosclerosis that left him nearly deaf by the late 1970s, singing live from muscle memory until 1980 surgeries restored his hearing.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/frankie-valli.jpg?ve=1&tl=1",
+    "imageCaption": "Frankie Valli, Four Seasons singer who inspired Jersey Boys,... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T04:40:43+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9e98716b69",
+    "slug": "nvidia-customer-megaspeed-could-face-further-action-in-singapore",
+    "guid": "108575257",
+    "title": "Nvidia customer Megaspeed could face further action in Singapore",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+    "content": [
+      "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Nvidia customer Megaspeed could face further action in Singa... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T03:38:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ed492db739",
+    "slug": "rubio-confirms-us-is-not-close-to-resolving-iran-war-as-attacks-in-hormuz-continue",
+    "guid": "108575280",
+    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+    "content": [
+      "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Rubio confirms U.S. is not close to resolving Iran war as at... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T05:04:04+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9de1e75f1f",
+    "slug": "treasury-yields-hold-steady-as-holiday-shortened-week-begins",
+    "guid": "108575313",
+    "title": "Treasury yields hold steady as holiday-shortened week begins",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
+    "content": [
+      "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Treasury yields hold steady as holiday-shortened week begins... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T07:40:59+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-3672f11c77",
+    "slug": "investors-are-betting-on-a-bond-bounce-in-2027-heres-why",
+    "guid": "108569799",
+    "title": "Investors are betting on a bond bounce in 2027. Here's why",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+    "content": [
+      "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Investors are betting on a bond bounce in 2027. Here's why... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T06:00:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-b6fe1773b6",
+    "slug": "war-upsets-and-upheaval-defining-geopolitical-moments-of-2026",
+    "guid": "108570708",
+    "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.",
+    "content": [
+      "From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "War, upsets and upheaval: Defining geopolitical moments of 2... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T07:22:50+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-64dacf264e",
     "slug": "many-americans-balk-at-ai-in-a-new-poll-timothée-chalamet-is-right-there-with-them",
     "guid": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
