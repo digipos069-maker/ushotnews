@@ -1,5 +1,967 @@
 [
   {
+    "id": "scraped-38718f5259",
+    "slug": "democrats-rode-a-wave-of-frustration-to-power-in-2026-voters-are-still-angry",
+    "guid": "000001a2-9a14-d913-afb3-dbbf74930000",
+    "title": "Democrats rode a wave of frustration to power in 2026. Voters are still angry.",
+    "kicker": "POLITICO POLITICS EXCLUSIVE",
+    "summary": "A majority of Democratic voters say they’re frustrated by the state of politics, new data from The POLITICO Poll shows. More than half say they feel angry.",
+    "content": [
+      "A majority of Democratic voters say they’re frustrated by the state of politics, new data from The POLITICO Poll shows. More than half say they feel angry.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Politico Politics newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://static.politico.com/11/86/a8ca237d4c2dabf5830b94237f48/https-delivery-gettyimages.com/downloads/2302963239",
+    "imageCaption": "Democrats rode a wave of frustration to power in 2026. Voter... Reported by Politico Politics.",
+    "author": {
+      "name": "Politico Politics Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T20:07:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "PoliticoPolitics",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ba78cd8fd5",
+    "slug": "vance-held-closed-door-meeting-with-young-gopers-after-being-jeered-onstage",
+    "guid": "000001a2-9a69-db83-a9f7-daff192c0001",
+    "title": "Vance held closed-door meeting with young GOPers after being jeered onstage",
+    "kicker": "POLITICO POLITICS EXCLUSIVE",
+    "summary": "It’s part of the vice president’s effort to rebuild the GOP coalition as he weighs a presidential run.",
+    "content": [
+      "It’s part of the vice president’s effort to rebuild the GOP coalition as he weighs a presidential run.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Politico Politics newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://static.politico.com/b5/0d/b0ee17b0411f9f29a5cabd337ed1/vance-82631.jpg",
+    "imageCaption": "Vance held closed-door meeting with young GOPers after being... Reported by Politico Politics.",
+    "author": {
+      "name": "Politico Politics Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T21:07:07+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "PoliticoPolitics",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e7cb5c3093",
+    "slug": "anthropic-debuts-new-models-with-controversial-restrictions-on-ai-research",
+    "guid": "https://www.theverge.com/?p=1060317",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+    "content": [
+      "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Anthropic debuts new models with controversial restrictions ... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T19:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f71b7e83d5",
+    "slug": "the-final-images-from-nasas-mars-odyssey-orbiter-include-the-crater-curiosity-explored",
+    "guid": "https://www.theverge.com/?p=1060449",
+    "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including [&#8230;]",
+    "content": [
+      "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Science",
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The final images from NASA’s Mars Odyssey orbiter include th... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T20:50:41+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Science",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-11e97601ae",
+    "slug": "linux-74-launches-with-hdmi-21-support-for-amd-graphics-cards",
+    "guid": "https://www.theverge.com/?p=1060564",
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]",
+    "content": [
+      "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics ca... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T21:42:20+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d946cf0f15",
+    "slug": "congress-approves-warrantless-surveillance-but-swears-change-is-coming",
+    "guid": "https://www.theverge.com/?p=1060653",
+    "title": "Congress approves warrantless surveillance — but swears change is coming",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [&#8230;]",
+    "content": [
+      "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Congress approves warrantless surveillance — but swears chan... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T22:37:01+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-6845b852c5",
+    "slug": "nvidia-scandal-propels-congress-to-crack-down-on-chip-exports",
+    "guid": "https://www.theverge.com/?p=1060680",
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+    "content": [
+      "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Nvidia scandal propels Congress to crack down on chip export... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T23:05:26+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-369b45e632",
+    "slug": "the-lawsuits-are-starting-when-could-we-see-more-epstein-files",
+    "guid": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+    "title": "The lawsuits are starting. When could we see more Epstein files?",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+    "content": [
+      "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The lawsuits are starting. When could we see more Epstein fi... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T20:23:58+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-3b6519f53b",
+    "slug": "2026-the-images-that-stayed-with-us",
+    "guid": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+    "title": "2026: The images that stayed with us",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
+    "content": [
+      "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "2026: The images that stayed with us... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T20:36:21+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-77a19bd765",
+    "slug": "congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres-whats-in-the-bill",
+    "guid": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+    "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+    "content": [
+      "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Congress just made it harder to sell Nvidia chips to China. ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T22:29:58+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a255c33652",
+    "slug": "michigans-bryce-underwood-disaster-proves-even-the-fattest-nil-checks-cant-buy-a-franchise",
+    "guid": "https://www.foxnews.com/outkick-sports/michigans-bryce-underwood-disaster-proves-even-fattest-nil-checks-cant-buy-franchise-quarterback",
+    "title": "Michigan’s Bryce Underwood disaster proves even the fattest NIL checks can’t buy a franchise quarterback",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Bryce Underwood&apos;s costly NIL gamble in Ann Arbor fizzled after 17 TDs and 16 picks over two seasons, and Michigan now has money for the portal.",
+    "content": [
+      "Bryce Underwood&apos;s costly NIL gamble in Ann Arbor fizzled after 17 TDs and 16 picks over two seasons, and Michigan now has money for the portal.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/bryce-underwood-michigan-oklahoma-football.jpg?ve=1&tl=1",
+    "imageCaption": "Michigan’s Bryce Underwood disaster proves even the fattest ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T23:33:24+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1e8e899db2",
+    "slug": "caitlin-clarks-brother-mocks-trysta-krick-by-pitching-a-podcast-where-hed-make-up-lies",
+    "guid": "https://www.foxnews.com/outkick-sports/caitlin-clark-brother-mocks-trysta-krick-pitching-podcast-make-up-lies",
+    "title": "Caitlin Clark's brother mocks Trysta Krick by pitching a podcast where he'd 'make up lies'",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Trysta Krick set out to explain why Becky Hammon should coach the Indiana Fever and wound up getting a podcast pitch from Caitlin Clark&apos;s little brother.",
+    "content": [
+      "Trysta Krick set out to explain why Becky Hammon should coach the Indiana Fever and wound up getting a podcast pitch from Caitlin Clark&apos;s little brother.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/caitlin-clark-indiana-fever-seattle-storm-001.jpg?ve=1&tl=1",
+    "imageCaption": "Caitlin Clark's brother mocks Trysta Krick by pitching a pod... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T23:45:58+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-efc479f860",
+    "slug": "lsu-star-milaysia-fulwiley-caught-on-video-in-mid-boarding-airplane-dispute-over-her-smell",
+    "guid": "https://www.foxnews.com/outkick-sports/lsu-star-milaisia-fulwiley-caught-video-mid-boarding-airplane-dispute-smelly-food-choice",
+    "title": "LSU star MiLaysia Fulwiley caught on video in mid-boarding airplane dispute over her smelly food choice",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Viral video captures MiLaysia Fulwiley clashing with passengers over wing smells on American Airlines flight, as JaMeesia Ford fired back in her defense.",
+    "content": [
+      "Viral video captures MiLaysia Fulwiley clashing with passengers over wing smells on American Airlines flight, as JaMeesia Ford fired back in her defense.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/lsu-milaysia-fulwiley-1.jpg?ve=1&tl=1",
+    "imageCaption": "LSU star MiLaysia Fulwiley caught on video in mid-boarding a... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T23:56:18+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7a22fe64e2",
+    "slug": "ravens-rashod-bateman-indicted-on-domestic-violence-charges-involving-ex-girlfriend-and-th",
+    "guid": "https://www.foxnews.com/outkick-sports/ravens-rashod-bateman-indicted-domestic-violence-charges-ex-girlfriend-baby",
+    "title": "Ravens' Rashod Bateman indicted on domestic violence charges involving ex-girlfriend and their baby",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Rashod Bateman was indicted by a Georgia grand jury on battery and family violence charges after a June 3 incident in Monroe, Georgia, per court records.",
+    "content": [
+      "Rashod Bateman was indicted by a Georgia grand jury on battery and family violence charges after a June 3 incident in Monroe, Georgia, per court records.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/rashod-bateman-touchdown-charlotte-fox-news_-1-scaled.jpg?ve=1&tl=1",
+    "imageCaption": "Ravens' Rashod Bateman indicted on domestic violence charges... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T00:15:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c3adbd1a2e",
+    "slug": "iran-claims-missile-drone-barrage-targeted-us-air-base-patriot-defenses-in-kuwait",
+    "guid": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+    "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Kuwait&apos;s military says its air defenses shot down enemy missiles and drones as Iran&apos;s Revolutionary Guard Corps claimed it targeted a U.S. base in Kuwait.",
+    "content": [
+      "Kuwait&apos;s military says its air defenses shot down enemy missiles and drones as Iran&apos;s Revolutionary Guard Corps claimed it targeted a U.S. base in Kuwait.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/kuwait-iran-us-air-force-jets.jpg?ve=1&tl=1",
+    "imageCaption": "Iran claims missile, drone barrage targeted US air base, Pat... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T00:18:08+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c11cedc8b1",
+    "slug": "iran-orders-third-nationwide-shutdown-as-energy-shortages-gas-crisis-spark-blackouts",
+    "guid": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
+    "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Tehran ordered a third nationwide shutdown as gas shortages and rolling blackouts darken Iran, with Scott Bessent blasting the regime&apos;s priorities.",
+    "content": [
+      "Tehran ordered a third nationwide shutdown as gas shortages and rolling blackouts darken Iran, with Scott Bessent blasting the regime&apos;s priorities.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Science",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/tehran-skyline.jpg?ve=1&tl=1",
+    "imageCaption": "Iran orders third nationwide shutdown as energy shortages, g... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T00:27:07+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Science",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-dcb2cb99ae",
+    "slug": "some-democratic-governors-opting-into-trump-education-tax-program-after-others-reject-it",
+    "guid": "https://www.foxnews.com/media/democratic-governors-opting-trump-education-tax-program-after-others-reject",
+    "title": "Some Democratic governors opting into Trump education tax program after others reject it",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Gov. Mikie Sherrill opts New Jersey into President Donald Trump&apos;s federal scholarship tax credit, citing expanded resources for students ahead of Jan. 1.",
+    "content": [
+      "Gov. Mikie Sherrill opts New Jersey into President Donald Trump&apos;s federal scholarship tax credit, citing expanded resources for students ahead of Jan. 1.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/mikie-sherrill-1.png?ve=1&tl=1",
+    "imageCaption": "Some Democratic governors opting into Trump education tax pr... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T00:32:13+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-3095cd1abe",
+    "slug": "suspected-illegal-aliens-storm-wealthy-beach-town-amid-wave-of-smuggling-busts-off-coast",
+    "guid": "https://www.foxnews.com/us/suspected-illegal-aliens-storm-wealthy-beach-town-amid-wave-smuggling-busts-coast",
+    "title": "Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Eyewitness video shows a suspected smuggling panga speeding through surfers before slamming sideways onto the sand at Cardiff-by-the-Sea, California.",
+    "content": [
+      "Eyewitness video shows a suspected smuggling panga speeding through surfers before slamming sideways onto the sand at Cardiff-by-the-Sea, California.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cbp-ca-smuggling-boat-bust.jpg?ve=1&tl=1",
+    "imageCaption": "Suspected illegal aliens storm wealthy beach town amid wave ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T13:00:15+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-dc1bd44e02",
+    "slug": "anthropic-and-openai-announce-new-models-as-safety-debate-intensifies",
+    "guid": "108575520",
+    "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
+    "content": [
+      "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Anthropic and OpenAI announce new models as safety debate in... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T22:51:35+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-868af80779",
+    "slug": "nvidia-ceo-jensen-huang-vows-to-work-tirelessly-to-regain-trust-heres-his-holiday-letter-t",
+    "guid": "108575673",
+    "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+    "content": [
+      "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain ... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T20:09:14+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-dfb2d294ca",
+    "slug": "jim-cramer-breaks-down-the-catalysts-behind-wall-streets-remarkable-turnaround",
+    "guid": "108575684",
+    "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+    "content": [
+      "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Jim Cramer breaks down the catalysts behind Wall Street’s re... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T23:25:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-06dc1859eb",
+    "slug": "two-birds-one-stone-cramer-says-these-2-networking-stocks-double-as-cyber-plays",
+    "guid": "108575657",
+    "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "CNBC’s Jim Cramer said Cisco Systems and Arista Networks are compelling cybersecurity plays.",
+    "content": [
+      "CNBC’s Jim Cramer said Cisco Systems and Arista Networks are compelling cybersecurity plays.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "‘Two birds, one stone’ — Cramer says these 2 networking stoc... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T00:12:34+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-373cd320b9",
+    "slug": "congress-passes-bill-to-ban-prediction-market-event-contracts-on-terrorism-death-war-and-m",
+    "guid": "108575726",
+    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+    "content": [
+      "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Congress passes bill to ban prediction market event contract... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T23:37:11+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ec21caf299",
+    "slug": "timothée-chalamet-draws-praise-from-democrats-after-his-snl-call-for-ai-guardrails",
+    "guid": "108575545",
+    "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+    "content": [
+      "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Timothée Chalamet draws praise from Democrats after his 'SNL... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T18:45:08+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-877cdcfdd9",
+    "slug": "nike-ends-lifetime-deal-with-kevin-durant",
+    "guid": "108575799",
+    "title": "Nike ends lifetime deal with Kevin Durant",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+    "content": [
+      "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Nike ends lifetime deal with Kevin Durant... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T00:41:06+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-fa6fd8ad19",
+    "slug": "house-passes-ai-export-control-bills-sending-them-to-trump-amid-nvidia-scandal-fallout",
+    "guid": "108575558",
+    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+    "content": [
+      "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "House passes AI export control bills, sending them to Trump ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T22:08:11+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-26ece5761f",
     "slug": "trumps-trumpiest-era",
     "guid": "000001a2-9673-d657-abae-f67f934e0000",
