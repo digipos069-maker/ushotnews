@@ -1,5 +1,1189 @@
 [
   {
+    "id": "scraped-05173e5e08",
+    "slug": "john-mcentee-enters-the-chat",
+    "guid": "000001a2-9be4-d112-a7b2-dfe7e06a0000",
+    "title": "John McEntee enters the chat",
+    "kicker": "POLITICO POLITICS EXCLUSIVE",
+    "summary": "John McEntee enters the chat",
+    "content": [
+      "WASHINGTON — In a developing report from the Politics desk, officials and industry leaders addressed the latest developments.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Politico Politics newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "John McEntee enters the chat... Reported by Politico Politics.",
+    "author": {
+      "name": "Politico Politics Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T10:45:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "PoliticoPolitics",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9d90f109f4",
+    "slug": "far-right-allies-push-mcentee-toward-a-2028-presidential-bid",
+    "guid": "000001a2-9d3b-d913-afb3-ddbfcd9f0000",
+    "title": "Far-right allies push McEntee toward a 2028 presidential bid",
+    "kicker": "POLITICO POLITICS EXCLUSIVE",
+    "summary": "James Fishback and Nick Fuentes are recruiting John McEntee to launch a 2028 presidential bid after his speech at Turning Point USA's AmericaFest.",
+    "content": [
+      "James Fishback and Nick Fuentes are recruiting John McEntee to launch a 2028 presidential bid after his speech at Turning Point USA's AmericaFest.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Politico Politics newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://static.politico.com/d3/85/d5593bd14e13a001723b64761128/200225-mcentee-2-getty-773.jpg",
+    "imageCaption": "Far-right allies push McEntee toward a 2028 presidential bid... Reported by Politico Politics.",
+    "author": {
+      "name": "Politico Politics Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T11:10:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "PoliticoPolitics",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c22bb8f062",
+    "slug": "meta-muses-can-now-talk-to-each-other",
+    "guid": "https://www.theverge.com/?p=1060822",
+    "title": "Meta Muses can now talk to each other",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
+    "content": [
+      "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Meta Muses can now talk to each other... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T10:41:22+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-0de1c5e7e8",
+    "slug": "the-smart-home-in-2026-was-all-talk",
+    "guid": "https://www.theverge.com/?p=1059427",
+    "title": "The smart home in 2026 was all talk",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the [&#8230;]",
+    "content": [
+      "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The smart home in 2026 was all talk... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T12:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-0de40b81bf",
+    "slug": "the-danger-in-surprise",
+    "guid": "https://www.theverge.com/?p=1060194",
+    "title": "The danger in Surprise",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning [&#8230;]",
+    "content": [
+      "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The danger in Surprise... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T12:30:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1a9479a191",
+    "slug": "the-arc-browser-is-dead-its-also-everywhere",
+    "guid": "https://www.theverge.com/?p=1060746",
+    "title": "The Arc browser is dead. It’s also everywhere",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made [&#8230;]",
+    "content": [
+      "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The Arc browser is dead. It’s also everywhere... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T13:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-464bee4805",
+    "slug": "xbox-is-down-stopping-users-from-signing-in-and-playing-games",
+    "guid": "https://www.theverge.com/?p=1060896",
+    "title": "Xbox is down, stopping users from signing in and playing games",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. \"We're aware some players may be having trouble with [&#8230;]",
+    "content": [
+      "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. \"We're aware some players may be having trouble with [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Xbox is down, stopping users from signing in and playing gam... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T13:07:33+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1f109f3e0f",
+    "slug": "google-admits-ai-search-is-making-far-fewer-people-visit-websites",
+    "guid": "https://www.theverge.com/?p=1060907",
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
+    "content": [
+      "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Google admits AI search is making ‘far fewer people’ visit w... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T13:27:18+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-849e0650bf",
+    "slug": "hyrule-comes-to-life-in-the-first-legend-of-zelda-movie-trailer",
+    "guid": "https://www.theverge.com/?p=1060930",
+    "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the [&#8230;]",
+    "content": [
+      "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Hyrule comes to life in the first Legend of Zelda movie trai... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T14:09:36+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-237267e261",
+    "slug": "cheap-stuff-that-doesnt-suck-take-4",
+    "guid": "https://www.theverge.com/?p=1059105",
+    "title": "Cheap stuff that doesn’t suck, take 4",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time [&#8230;]",
+    "content": [
+      "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Cheap stuff that doesn’t suck, take 4... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T14:44:11+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a9947b3e3a",
+    "slug": "how-compute-went-from-a-verb-to-the-tech-industrys-favorite-noun",
+    "guid": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
+    "title": "How 'compute' went from a verb to the tech industry's favorite noun",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The demand for \"compute\" — shorthand for \"computing power\" — is driving a linguistic shift from corporate boardrooms to Hollywood movies.",
+    "content": [
+      "The demand for \"compute\" — shorthand for \"computing power\" — is driving a linguistic shift from corporate boardrooms to Hollywood movies.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "How 'compute' went from a verb to the tech industry's favori... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T11:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-756c0662f5",
+    "slug": "119th-congress-comes-to-a-close-and-trump-aims-to-expand-federal-childcare-program",
+    "guid": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+    "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+    "content": [
+      "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "119th Congress comes to a close. And, Trump aims to expand f... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T12:16:06+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-43576dac05",
+    "slug": "add-bacteria-to-mosquito-eggs-to-stop-viruses-release-the-bugs-then-what-happens",
+    "guid": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+    "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
+    "content": [
+      "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Add bacteria to mosquito eggs to stop viruses. Release the b... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T12:20:54+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-8b2a69983e",
+    "slug": "australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+    "guid": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+    "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
+    "content": [
+      "Officials believe the hackers seek financial gain, not widespread disruption.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Australia says criminal groups, not state actors, are behind... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T13:10:33+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1fc1d65324",
+    "slug": "north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+    "guid": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
+    "content": [
+      "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "North Korean leader Kim calls for further expansion of nucle... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T13:13:23+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-3ecf045421",
+    "slug": "china-warns-of-countermeasures-if-us-enacts-congress-ai-export-controls",
+    "guid": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+    "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+    "content": [
+      "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "China warns of countermeasures if U.S. enacts Congress' AI e... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T13:19:50+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c9f12348e1",
+    "slug": "stalled-rule-at-secretive-export-control-office-highlights-us-ai-chips-dysfunction",
+    "guid": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+    "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
+    "content": [
+      "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Stalled rule at secretive export control office highlights U... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T13:30:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-2b9cb3fbf8",
+    "slug": "as-famine-looms-the-people-of-the-worlds-youngest-nation-are-losing-hope",
+    "guid": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+    "title": "As famine looms, the people of the world's youngest nation are losing hope",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+    "content": [
+      "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "As famine looms, the people of the world's youngest nation a... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T14:43:21+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-84622e281d",
+    "slug": "pablo-torre-faces-antisemitism-accusations-for-discussion-on-jewish-sports-team-owners",
+    "guid": "https://www.foxnews.com/outkick-sports/pablo-torre-faces-antisemitism-accusations-discussion-jewish-sports-team-owners",
+    "title": "Pablo Torre faces antisemitism accusations for discussion on Jewish sports team owners",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Pablo Torre is accused of invoking antisemitic tropes on Mehdi Hasan&apos;s podcast while naming Jewish billionaire owners Miriam Adelson and Bob Kraft.",
+    "content": [
+      "Pablo Torre is accused of invoking antisemitic tropes on Mehdi Hasan&apos;s podcast while naming Jewish billionaire owners Miriam Adelson and Bob Kraft.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/pablo-torre-peabody-awards-1.jpg?ve=1&tl=1",
+    "imageCaption": "Pablo Torre faces antisemitism accusations for discussion on... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T14:01:28+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-8fda693f92",
+    "slug": "laura-rutledge-sausage-segment-on-monday-night-football-leaves-football-fans-stunned",
+    "guid": "https://www.foxnews.com/outkick-sports/laura-rutledge-sausage-segment-monday-night-football-leaves-football-fans-stunned",
+    "title": "Laura Rutledge sausage segment on 'Monday Night Football' leaves football fans stunned",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Laura Rutledge&apos;s Kansas City sausage bit has men watching pregame shows again, but critics claim her viral stunts set female broadcasters back.",
+    "content": [
+      "Laura Rutledge&apos;s Kansas City sausage bit has men watching pregame shows again, but critics claim her viral stunts set female broadcasters back.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Laura-Rutledge-December-2026-1.jpg?ve=1&tl=1",
+    "imageCaption": "Laura Rutledge sausage segment on 'Monday Night Football' le... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T14:14:33+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-34251932a4",
+    "slug": "truffle-oil-extra-cheese-and-bottled-water-top-the-list-of-restaurant-ripoffs-reddit-users",
+    "guid": "https://www.foxnews.com/outkick-culture/truffle-oil-extra-cheese-bottled-water-top-list-restaurant-ripoffs-reddit-users-say",
+    "title": "Truffle oil, extra cheese and bottled water top the list of restaurant ripoffs, Reddit users say",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Restaurant workers say truffle fries are just frozen fries sprayed with truffle oil, while lobster tails can carry a $30+ markup over store prices.",
+    "content": [
+      "Restaurant workers say truffle fries are just frozen fries sprayed with truffle oil, while lobster tails can carry a $30+ markup over store prices.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/cheeseburger_dripping_cheese.jpg?ve=1&tl=1",
+    "imageCaption": "Truffle oil, extra cheese and bottled water top the list of ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T14:17:15+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-6548f7947b",
+    "slug": "justin-thomas-promises-team-chemistry-has-nothing-to-do-with-winning-ryder-cup-claims-euro",
+    "guid": "https://www.foxnews.com/outkick-sports/justin-thomas-promises-team-chemistry-nothing-winning-ryder-cup-claims-euros-drama-too",
+    "title": "Justin Thomas promises team chemistry has 'nothing to do' with winning Ryder Cup, claims Euros have drama too",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Justin Thomas pushes back on the team chemistry narrative plaguing the U.S. Ryder Cup team, telling No Laying Up every American squad has felt close.",
+    "content": [
+      "Justin Thomas pushes back on the team chemistry narrative plaguing the U.S. Ryder Cup team, telling No Laying Up every American squad has felt close.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/justin-thomas-usa-hat-ryder-cup.jpg?ve=1&tl=1",
+    "imageCaption": "Justin Thomas promises team chemistry has 'nothing to do' wi... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T14:43:29+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9670a6b9b1",
+    "slug": "i-refuse-to-believe-black-america-cant-change-not-after-what-ive-seen",
+    "guid": "https://www.foxnews.com/opinion/refuse-believe-black-america-cant-change-after-what-ive-seen",
+    "title": "I refuse to believe Black America can't change, not after what I've seen",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Black America can change, a South Side preacher argues, citing former Black Disciple gang members who chose jobs over the street, proof change is possible.",
+    "content": [
+      "Black America can change, a South Side preacher argues, citing former Black Disciple gang members who chose jobs over the street, proof change is possible.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/pastor-corey-brooks-walk-across-usa.jpg?ve=1&tl=1",
+    "imageCaption": "I refuse to believe Black America can't change, not after wh... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T14:50:13+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-02f75b41cb",
+    "slug": "jfk-secretly-tried-to-stop-press-from-exposing-marilyn-monroe-affair-after-birthday-perfor",
+    "guid": "https://www.foxnews.com/entertainment/jfk-secretly-tried-stop-press-exposing-marilyn-monroe-affair-after-birthday-performance-book",
+    "title": "JFK secretly tried to stop press from exposing Marilyn Monroe affair after birthday performance: book",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Laurence Leamer&apos;s new book claims John F. Kennedy sent a confidant to lie to reporters after Marilyn Monroe&apos;s sultry 1962 Happy Birthday performance.",
+    "content": [
+      "Laurence Leamer&apos;s new book claims John F. Kennedy sent a confidant to lie to reporters after Marilyn Monroe&apos;s sultry 1962 Happy Birthday performance.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Bobby-Kennedy-Marilyn-Monroe-John-F-Kennedy.jpg?ve=1&tl=1",
+    "imageCaption": "JFK secretly tried to stop press from exposing Marilyn Monro... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T15:00:44+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-44f58b6c8b",
+    "slug": "el-sayed-says-accusing-israel-of-genocide-can-honor-and-dignify-history-of-holocaust",
+    "guid": "https://www.foxnews.com/media/el-sayed-says-accusing-israel-genocide-can-honor-dignify-history-holocaust",
+    "title": "El-Sayed says accusing Israel of 'genocide' can 'honor' and 'dignify' history of Holocaust",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Michigan Democratic Sen.-elect Abdul El-Sayed told Ana Navarro that he dignifies Holocaust history by calling Israel&apos;s actions in Gaza a form of genocide.",
+    "content": [
+      "Michigan Democratic Sen.-elect Abdul El-Sayed told Ana Navarro that he dignifies Holocaust history by calling Israel&apos;s actions in Gaza a form of genocide.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/abdul-el-sayed-michigan-senator.jpg?ve=1&tl=1",
+    "imageCaption": "El-Sayed says accusing Israel of 'genocide' can 'honor' and ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T15:04:22+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-86f07ef8c6",
+    "slug": "colorado-female-volleyball-players-fight-to-defend-ban-on-biological-males-in-girls-sports",
+    "guid": "https://www.foxnews.com/outkick-sports/colorado-female-volleyball-players-fight-defend-ban-biological-males-girls-sports",
+    "title": "Colorado female volleyball players fight to defend ban on biological males in girls' sports",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Fallynn Everton says a biological male took her playing time as Alliance Defending Freedom fights to defend Proposition 134 in Boulder County Court.",
+    "content": [
+      "Fallynn Everton says a biological male took her playing time as Alliance Defending Freedom fights to defend Proposition 134 in Boulder County Court.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/dakota-ridge-high-school-colorado-oct-29-2026-1.jpg?ve=1&tl=1",
+    "imageCaption": "Colorado female volleyball players fight to defend ban on bi... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T15:05:38+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-729c0dae7e",
+    "slug": "sap-looks-to-catch-up-in-ai-with-pigment-deal-source-puts-price-at-3-billion",
+    "guid": "108575571",
+    "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+    "content": [
+      "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "SAP looks to catch up in AI with Pigment deal. Source puts p... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T08:03:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-620ee49b68",
+    "slug": "capital-one-to-buy-carscom-for-about-993-million",
+    "guid": "108575427",
+    "title": "Capital One to buy Cars.com for about $993 million",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+    "content": [
+      "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Capital One to buy Cars.com for about $993 million... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-21T21:05:55+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-2ed892c2ed",
+    "slug": "10-year-yield-remains-above-5-as-investors-look-ahead-to-a-key-inflation-gauge",
+    "guid": "108575945",
+    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+    "content": [
+      "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "10-year yield remains above 5% as investors look ahead to a ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T14:08:55+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d926ca45b2",
+    "slug": "openai-and-anthropic-end-year-with-dizzying-number-of-model-rollouts-setting-stage-for-cha",
+    "guid": "108575668",
+    "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+    "content": [
+      "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "OpenAI and Anthropic end year with dizzying number of model ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T12:54:40+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7cf19f591d",
+    "slug": "chip-stocks-fall-after-house-passes-bill-tightening-ai-export-controls",
+    "guid": "108575934",
+    "title": "Chip stocks fall after House passes bill tightening AI export controls",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+    "content": [
+      "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Chip stocks fall after House passes bill tightening AI expor... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T15:04:08+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-803fcf1d0c",
+    "slug": "what-20-years-of-cnbc-polling-reveal-about-how-americans-see-the-economy-and-themselves",
+    "guid": "108575898",
+    "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
+    "content": [
+      "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "What 20 years of CNBC polling reveal about how Americans see... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-22T13:12:44+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-d7f08816a8",
     "slug": "asra-nomani-new-anthropic-constitution-wants-claude-ai-to-realize-dignity-love-and-fun",
     "guid": "https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun",
