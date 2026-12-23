@@ -1,5 +1,745 @@
 [
   {
+    "id": "scraped-02cc0d077a",
+    "slug": "anthropics-ai-models-could-get-better-at-evading-oversight-safety-researchers-warn",
+    "guid": "https://www.theverge.com/?p=1062107",
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
+    "content": [
+      "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Anthropic’s AI models could get better at evading oversight,... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T16:07:21+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-8b6ea4c3c1",
+    "slug": "samsungs-new-stove-will-watch-your-pot-so-it-doesnt-boil-over",
+    "guid": "https://www.theverge.com/?p=1062091",
+    "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil over [&#8230;]",
+    "content": [
+      "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil over [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Samsung’s new stove will watch your pot so it doesn’t boil o... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T16:46:55+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-6c1ec1c154",
+    "slug": "the-kobo-libra-colour-is-a-great-kindle-alternative-thats-30-off-today",
+    "guid": "https://www.theverge.com/?p=1062176",
+    "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), [&#8230;]",
+    "content": [
+      "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The Kobo Libra Colour is a great Kindle alternative that’s $... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T18:47:35+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-bd9bec7c3f",
+    "slug": "why-the-aca-marketplace-seems-to-have-fewer-sign-ups-during-open-enrollment",
+    "guid": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+    "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
+    "content": [
+      "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Why the ACA marketplace seems to have fewer sign-ups during ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T11:41:34+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a0a0989e42",
+    "slug": "rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+    "guid": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+    "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.",
+    "content": [
+      "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Rep. Rick Larsen on whether Democrats can stop Trump's plan ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T11:41:43+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-47dc0987b3",
+    "slug": "snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+    "guid": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+    "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast.",
+    "content": [
+      "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Snow and heavy rains are making a mess of Christmas holiday ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T17:19:49+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-905b058290",
+    "slug": "the-nfls-lackluster-schedule-during-christmas-week-is-a-disservice-to-all-football-fans",
+    "guid": "https://www.foxnews.com/outkick-sports/nfl-lackluster-schedule-christmas-week-disservice-football-fans",
+    "title": "The NFL's lackluster schedule during Christmas week is a disservice to all football fans",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "The NFL&apos;s five-day Christmas stretch features Packers-Bears and Bills-Broncos, but Bengals-Colts and Commanders-Vikings highlight a weak weekend slate.",
+    "content": [
+      "The NFL&apos;s five-day Christmas stretch features Packers-Bears and Bills-Broncos, but Bengals-Colts and Commanders-Vikings highlight a weak weekend slate.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/1200/675/bo-nix-josh-allen.jpg?ve=1&tl=1",
+    "imageCaption": "The NFL's lackluster schedule during Christmas week is a dis... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T19:58:08+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e78fee0d5d",
+    "slug": "joe-rogan-questions-socialist-la-mayors-mostly-female-hires-compares-girl-power-to-white-p",
+    "guid": "https://www.foxnews.com/media/joe-rogan-questions-socialist-la-mayors-mostly-female-hires-compares-girl-power-white-power",
+    "title": "Joe Rogan questions socialist LA mayor’s mostly-female hires, compares ‘girl power’ to ‘White power’",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Joe Rogan questioned whether gender shaped Los Angeles Mayor Nithya Raman&apos;s first seven senior appointments, saying he suspects it played a role.",
+    "content": [
+      "Joe Rogan questioned whether gender shaped Los Angeles Mayor Nithya Raman&apos;s first seven senior appointments, saying he suspects it played a role.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Joe-Rogan-and-Nithya-Raman.png?ve=1&tl=1",
+    "imageCaption": "Joe Rogan questions socialist LA mayor’s mostly-female hires... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T19:58:37+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1d8747ed55",
+    "slug": "one-common-snack-may-slash-diabetes-risk-while-another-popular-favorite-falls-short",
+    "guid": "https://www.foxnews.com/health/common-snack-may-slash-diabetes-risk-popular-favorite-falls-short",
+    "title": "One common snack may slash diabetes risk, while another popular favorite falls short",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Eating walnuts may boost gut bacteria tied to healthier cholesterol and blood markers, with one microbe linked to a 39% lower risk of Type 2 diabetes.",
+    "content": [
+      "Eating walnuts may boost gut bacteria tied to healthier cholesterol and blood markers, with one microbe linked to a 39% lower risk of Type 2 diabetes.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/woman-reaching-kitchen-cupboard-canned-food.jpg?ve=1&tl=1",
+    "imageCaption": "One common snack may slash diabetes risk, while another popu... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T20:06:14+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-fc224cad1e",
+    "slug": "mlb-responds-to-congress-with-detailed-letter-about-its-reasoning-for-a-labor-stoppage",
+    "guid": "https://www.foxnews.com/outkick-sports/mlb-responds-congress-detailed-letter-reasoning-labor-stoppage",
+    "title": "MLB responds to Congress with detailed letter about it's reasoning for a labor stoppage",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Major League Baseball Commissioner Rob Manfred told Congress in a detailed letter the league&apos;s motives for imposing a lockout on the MLBPA.",
+    "content": [
+      "Major League Baseball Commissioner Rob Manfred told Congress in a detailed letter the league&apos;s motives for imposing a lockout on the MLBPA.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/rob-manfred-speaks-media-scottsdale-1.jpg?ve=1&tl=1",
+    "imageCaption": "MLB responds to Congress with detailed letter about it's rea... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T20:19:57+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-2fc65ddd1e",
+    "slug": "trump-admin-sidelines-36000-truckers-who-failed-english-proficiency-requirements-amid-safe",
+    "guid": "https://www.foxnews.com/politics/trump-admin-sidelines-36000-truckers-failed-english-proficiency-requirements-safety-crackdown",
+    "title": "Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "The Trump administration says 36,000 truck drivers were sidelined over failed English proficiency requirements, part of a crackdown on foreign truckers.",
+    "content": [
+      "The Trump administration says 36,000 truck drivers were sidelined over failed English proficiency requirements, part of a crackdown on foreign truckers.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/1200/675/sean-duffy-listening-trucker-presser.jpg?ve=1&tl=1",
+    "imageCaption": "Trump admin sidelines 36,000 truckers who failed English pro... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T20:21:32+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f84bb0c7a6",
+    "slug": "hide-your-kids-hide-your-wife-festive-moose-crashes-interview-to-get-closer-look-at-christ",
+    "guid": "https://www.foxnews.com/outkick-sports/hide-your-kids-hide-your-wife-festive-moose-crashes-interview-closer-look-christmas-decorations",
+    "title": "Hide your kids, hide your wife: festive moose crashes interview to get closer look at Christmas decorations",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "A KTUU crew&apos;s interview about an Anchorage family&apos;s massive Christmas display ended abruptly when a giant moose wandered in for a closer look.",
+    "content": [
+      "A KTUU crew&apos;s interview about an Anchorage family&apos;s massive Christmas display ended abruptly when a giant moose wandered in for a closer look.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bull-moose-rutting-season-grand-teton.jpg?ve=1&tl=1",
+    "imageCaption": "Hide your kids, hide your wife: festive moose crashes interv... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T20:29:42+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7e6ef74fce",
+    "slug": "pennsylvania-schools-launch-nations-first-class-to-fight-surging-teen-gambling-addiction",
+    "guid": "https://www.foxnews.com/media/pennsylvania-schools-launch-nations-first-class-fight-surging-teen-gambling-addiction",
+    "title": "Pennsylvania schools launch nation’s first class to fight surging teen gambling addiction",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "The Scranton School District is teaching fifth and ninth graders how video games and apps mimic casino designs, aiming to curb youth gambling addiction.",
+    "content": [
+      "The Scranton School District is teaching fifth and ninth graders how video games and apps mimic casino designs, aiming to curb youth gambling addiction.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kids-social-media-phone-technology-gambling.jpg?ve=1&tl=1",
+    "imageCaption": "Pennsylvania schools launch nation’s first class to fight su... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T20:44:03+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ff94a452dc",
+    "slug": "nfl-influencer-annie-agar-goes-christmas-caroling-jj-watts-1500-jacket-causes-a-stir-holid",
+    "guid": "https://www.foxnews.com/outkick-sports/nfl-influencer-annie-agar-christmas-caroling-jj-watt-1500-jacket-holiday-dogs",
+    "title": "NFL influencer Annie Agar goes Christmas caroling, J.J. Watt's $1,500 jacket causes a stir & holiday dogs!",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Nightcaps digs into Annie Agar&apos;s family Christmas caroling, J.J. Watt&apos;s $1,495 sheepskin jacket backlash, and White Elephant plans before Christmas Eve.",
+    "content": [
+      "Nightcaps digs into Annie Agar&apos;s family Christmas caroling, J.J. Watt&apos;s $1,495 sheepskin jacket backlash, and White Elephant plans before Christmas Eve.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/annie-agar-cma-awards-red-carpet-fox-news_.jpg?ve=1&tl=1",
+    "imageCaption": "NFL influencer Annie Agar goes Christmas caroling, J.J. Watt... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T20:54:18+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-0cda1c2d25",
+    "slug": "asml-plans-lobbying-push-against-us-ai-chip-bill-that-targeted-nvidia",
+    "guid": "108576411",
+    "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+    "content": [
+      "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "ASML plans lobbying push against U.S. AI chip bill that targ... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T17:10:38+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-b62fc91c8b",
+    "slug": "spacex-says-it-found-extensive-unauthorized-drone-use-by-ukraine-after-starlink-speed-limi",
+    "guid": "108576872",
+    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+    "content": [
+      "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "World",
+    "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "SpaceX says it found ‘extensive’ unauthorized drone use by U... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T20:22:45+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "World",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-66e89c81aa",
+    "slug": "trump-set-to-sign-farm-bill-into-law-shoring-up-ag-safety-net-and-delaying-snap-cuts",
+    "guid": "108576855",
+    "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+    "content": [
+      "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Trump set to sign farm bill into law, shoring up ag safety n... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T17:54:37+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e514a7f00c",
+    "slug": "stake-in-golden-state-warriors-parent-company-being-sold-at-roughly-11-billion-valuation",
+    "guid": "108576959",
+    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+    "content": [
+      "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://images.unsplash.com/photo-1508344928928-7165b67de128?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Stake in Golden State Warriors parent company being sold at ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T20:36:29+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9abfc85516",
+    "slug": "altimeters-gerstner-got-back-into-buying-nvidia-and-coreweave-after-stocks-got-too-cheap-t",
+    "guid": "108576915",
+    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+    "content": [
+      "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Altimeter’s Gerstner got back into buying Nvidia and CoreWea... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T18:50:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ba119635b9",
+    "slug": "bitcoins-four-year-cycle-faces-a-major-test-in-2027-as-rate-hikes-quantum-concerns-challen",
+    "guid": "108576326",
+    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+    "content": [
+      "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Bitcoin's four-year cycle faces a major test in 2027 as rate... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-23T21:02:02+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-d487c78631",
     "slug": "lawfare-is-coming",
     "guid": "000001a2-a0de-de13-adfa-acfe6f0f0000",
