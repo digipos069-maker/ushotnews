@@ -1,5 +1,1189 @@
 [
   {
+    "id": "scraped-6f46cf13d7",
+    "slug": "whats-next-after-the-cuba-strikes",
+    "guid": "000001a2-bf1c-d7c7-a3b6-bffe08c40000",
+    "title": "What’s next after the Cuba strikes",
+    "kicker": "POLITICO POLITICS EXCLUSIVE",
+    "summary": "What’s next after the Cuba strikes",
+    "content": [
+      "WASHINGTON — In a developing report from the Politics desk, officials and industry leaders addressed the latest developments.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Politico Politics newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "What’s next after the Cuba strikes... Reported by Politico Politics.",
+    "author": {
+      "name": "Politico Politics Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T10:45:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "PoliticoPolitics",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-269e65792c",
+    "slug": "the-movies-we-couldnt-stop-talking-about-in-2026",
+    "guid": "https://www.theverge.com/?p=1055966",
+    "title": "The movies we couldn’t stop talking about in 2026",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging [&#8230;]",
+    "content": [
+      "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The movies we couldn’t stop talking about in 2026... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T12:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-5ddf6ef49e",
+    "slug": "a-guide-to-congress-big-plans-for-big-tech",
+    "guid": "https://www.theverge.com/?p=1062287",
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
+    "content": [
+      "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "A guide to Congress’ big plans for Big Tech... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T13:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-fd85dff6ca",
+    "slug": "claudes-office-suite-is-a-logical-step-toward-workplace-slopification",
+    "guid": "https://www.theverge.com/?p=1058674",
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
+    "content": [
+      "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Claude’s office suite is a logical step toward workplace slo... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T13:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-330aaf0e67",
+    "slug": "playstation-has-been-training-ai-on-your-personal-data-for-months",
+    "guid": "https://www.theverge.com/?p=1063188",
+    "title": "PlayStation has been training AI on your personal data for months",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#8230;]",
+    "content": [
+      "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "PlayStation has been training AI on your personal data for m... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T13:57:14+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-fd3da870d4",
+    "slug": "a-new-app-tries-to-redefine-your-relationship-with-phone-calls",
+    "guid": "https://www.theverge.com/?p=1062735",
+    "title": "A new app tries to redefine your relationship with phone calls",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously [&#8230;]",
+    "content": [
+      "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "A new app tries to redefine your relationship with phone cal... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T14:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-16cf207928",
+    "slug": "the-aeon-pro-is-an-elite-controller-for-the-gamer-who-has-everything-else",
+    "guid": "https://www.theverge.com/?p=1059344",
+    "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons, joysticks, and triggers are excellent, and there [&#8230;]",
+    "content": [
+      "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons, joysticks, and triggers are excellent, and there [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The Aeon Pro is an elite controller for the gamer who has ev... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T14:00:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c50cb20d71",
+    "slug": "wootings-100he-is-its-next-full-size-keyboard-coming-in-2027",
+    "guid": "https://www.theverge.com/?p=1063259",
+    "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light [&#8230;]",
+    "content": [
+      "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Wooting’s 100HE is its next full-size keyboard, coming in 20... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T16:04:50+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-0d3cefb989",
+    "slug": "the-beats-powerbeats-pro-2-are-80-off-marking-a-new-low-price",
+    "guid": "https://www.theverge.com/?p=1063007",
+    "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors are also on sale for $10 [&#8230;]",
+    "content": [
+      "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors are also on sale for $10 [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The Beats Powerbeats Pro 2 are $80 off, marking a new low pr... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T16:30:00+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-72005d6785",
+    "slug": "why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+    "guid": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+    "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
+    "content": [
+      "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Why well-timed Polymarket trades on Cuban strikes raise susp... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-795fff7f56",
+    "slug": "china-may-prioritize-relationship-despite-rhetoric-on-us-export-control-bills",
+    "guid": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+    "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+    "content": [
+      "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "World",
+    "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "China may prioritize relationship despite rhetoric on U.S. e... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "World",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-557dd9215b",
+    "slug": "red-cross-deal-renews-scrutiny-over-trumps-presidential-library-foundation-donations",
+    "guid": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+    "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
+    "content": [
+      "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Red Cross deal renews scrutiny over Trump's presidential lib... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-541d05c8aa",
+    "slug": "in-memoriam-2026-the-musicians-we-lost",
+    "guid": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+    "title": "In Memoriam 2026: The Musicians We Lost",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
+    "content": [
+      "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "In Memoriam 2026: The Musicians We Lost... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T10:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-120529cbd4",
+    "slug": "un-security-council-to-hold-emergency-meeting-on-trumps-cuba-attack",
+    "guid": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+    "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+    "content": [
+      "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "U.N. Security Council to hold emergency meeting on Trump's C... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T11:20:54+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a43d503a13",
+    "slug": "us-strikes-on-cuba-send-ripples-abroad-and-the-science-of-keeping-crime-down",
+    "guid": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+    "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+    "content": [
+      "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "U.S. strikes on Cuba send ripples abroad. And, the science o... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T12:28:58+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c5809a188c",
+    "slug": "mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+    "guid": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+    "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+    "content": [
+      "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "World",
+    "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Mongolia enthrones 11-year-old boy as new spiritual leader, ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T17:36:55+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "World",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d318685fce",
+    "slug": "michael-ruiz-lead-detective-finally-describes-bryan-kohbergers-motive",
+    "guid": "https://www.foxnews.com/us/michael-ruiz-lead-detective-describes-bryan-kohberger-motive",
+    "title": "MICHAEL RUIZ: Lead detective finally describes Bryan Kohberger’s motive",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Idaho State Police Sgt. Darren Gilbertson reveals Bryan Kohberger&apos;s motive in the University of Idaho murders in the new One Night in Idaho docuseries.",
+    "content": [
+      "Idaho State Police Sgt. Darren Gilbertson reveals Bryan Kohberger&apos;s motive in the University of Idaho murders in the new One Night in Idaho docuseries.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/gilbertson-payne-and-thompson.png?ve=1&tl=1",
+    "imageCaption": "MICHAEL RUIZ: Lead detective finally describes Bryan Kohberg... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T17:02:20+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f1c7f1f95b",
+    "slug": "cowgirl-sophie-cunningham-hops-back-on-a-horse-and-plans-to-ride-it-into-the-new-year",
+    "guid": "https://www.foxnews.com/outkick-sports/cowgirl-sophie-cunningham-hops-back-horse-plans-ride-new-year",
+    "title": "Cowgirl Sophie Cunningham hops back on a horse and plans to ride it into the new year",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Sophie Cunningham posed on a horse in cowgirl boots and hat for her latest Instagram post, writing she&apos;s riding into the new year living her happiest life.",
+    "content": [
+      "Sophie Cunningham posed on a horse in cowgirl boots and hat for her latest Instagram post, writing she&apos;s riding into the new year living her happiest life.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/sophie-cunningham-nascar-drivers-meeting.jpg?ve=1&tl=1",
+    "imageCaption": "Cowgirl Sophie Cunningham hops back on a horse and plans to ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T17:11:52+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-324dbc59a4",
+    "slug": "undersized-minor-league-hockey-player-takes-shocking-win-in-wild-fight-against-67-opponent",
+    "guid": "https://www.foxnews.com/outkick-sports/undersized-minor-league-hockey-player-takes-shocking-win-wild-fight-against-67-opponent",
+    "title": "Undersized minor league hockey player takes shocking win in wild fight against 6'7\" opponent",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Milwaukee Admirals&apos; Oasiz Wiesblatt toppled 6&apos;7 Taige Harding in an American Hockey League fight during a 7-1 rout of the Rockford IceHogs.",
+    "content": [
+      "Milwaukee Admirals&apos; Oasiz Wiesblatt toppled 6&apos;7 Taige Harding in an American Hockey League fight during a 7-1 rout of the Rockford IceHogs.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/oasiz-wiesblatt.png?ve=1&tl=1",
+    "imageCaption": "Undersized minor league hockey player takes shocking win in ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T17:12:24+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-524c4d6b71",
+    "slug": "i-miss-the-old-hersheys-kisses-bakers-say-holiday-staple-wont-melt-anymore",
+    "guid": "https://www.foxnews.com/food-drink/i-miss-old-hersheys-kisses-bakers-say-holiday-staple-wont-melt-anymore",
+    "title": "'I miss the old Hershey's Kisses': Bakers say holiday staple won't melt anymore",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "A viral TikTok video claims Hershey&apos;s Kisses won&apos;t melt properly for holiday baking, as home bakers say the chocolate cracks instead of turning soft.",
+    "content": [
+      "A viral TikTok video claims Hershey&apos;s Kisses won&apos;t melt properly for holiday baking, as home bakers say the chocolate cracks instead of turning soft.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/hershey-kiss-cookies.jpg?ve=1&tl=1",
+    "imageCaption": "'I miss the old Hershey's Kisses': Bakers say holiday staple... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T17:15:36+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-049d7dac53",
+    "slug": "un-chief-condemns-us-strikes-against-cuba-waltz-responds-with-sharp-defense",
+    "guid": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense",
+    "title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "During Tuesday&apos;s United Nations Security Council meeting, António Guterres condemned the U.S. strikes on Cuba as a violation of international law.",
+    "content": [
+      "During Tuesday&apos;s United Nations Security Council meeting, António Guterres condemned the U.S. strikes on Cuba as a violation of international law.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "World",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/waltz-guterres-split-photo-1.jpg?ve=1&tl=1",
+    "imageCaption": "UN chief condemns US strikes against Cuba, Waltz responds wi... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T17:24:38+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "World",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7c3dfadf12",
+    "slug": "giants-cam-skattebo-reacts-to-viral-confrontation-with-john-harbaugh-lack-of-usage-in-loss",
+    "guid": "https://www.foxnews.com/outkick-sports/giants-cam-skattebo-reacts-viral-confrontation-john-harbaugh-lack-usage-loss-lions",
+    "title": "Giants' Cam Skattebo reacts to viral confrontation with John Harbaugh, lack of usage in loss to Lions",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Cam Skattebo voiced frustration at John Harbaugh after just five carries as the New York Giants fell to the Lions, promising to settle things privately.",
+    "content": [
+      "Cam Skattebo voiced frustration at John Harbaugh after just five carries as the New York Giants fell to the Lions, promising to settle things privately.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cam-skattebo-john-harbaugh-giants-browns.jpg?ve=1&tl=1",
+    "imageCaption": "Giants' Cam Skattebo reacts to viral confrontation with John... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T17:24:38+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-019a3f7c30",
+    "slug": "sec-must-prove-itself-this-postseason-to-avoid-overrated-label-in-12-team-college-football",
+    "guid": "https://www.foxnews.com/outkick-sports/sec-must-prove-itself-postseason-avoid-overrated-label-12-team-college-football-playoff-era",
+    "title": "SEC must prove itself this postseason to avoid ‘overrated’ label in 12-team College Football Playoff era",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "The SEC is just 2-7 against Power 4 opponents in the 12-team College Football Playoff era, with the Georgia Bulldogs and Texas left to save the conference.",
+    "content": [
+      "The SEC is just 2-7 against Power 4 opponents in the 12-team College Football Playoff era, with the Georgia Bulldogs and Texas left to save the conference.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/georgia-gunner-stockton-12626-1.jpg?ve=1&tl=1",
+    "imageCaption": "SEC must prove itself this postseason to avoid ‘overrated’ l... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T17:31:37+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-809a4de637",
+    "slug": "clock-strikes-midnight-on-jj-mccarthys-cinderella-giants-run-as-qbs-season-likely-over-due",
+    "guid": "https://www.foxnews.com/outkick-sports/clock-strikes-midnight-jj-mccarthy-cinderella-giants-run-qb-season-likely-over-injury",
+    "title": "Clock strikes midnight on JJ McCarthy's Cinderella Giants run as QB's season likely over due to injury",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "All Cinderella runs end as J.J. McCarthy&apos;s fractured thumb, per ESPN, could cost him Week 17, leaving Jameis Winston to start for the New York Giants.",
+    "content": [
+      "All Cinderella runs end as J.J. McCarthy&apos;s fractured thumb, per ESPN, could cost him Week 17, leaving Jameis Winston to start for the New York Giants.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jj-mccarthy-giants-warmup-detroit.jpg?ve=1&tl=1",
+    "imageCaption": "Clock strikes midnight on JJ McCarthy's Cinderella Giants ru... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T17:40:02+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-dae90fbd5a",
+    "slug": "anthropic-ends-claude-data-collection-test-from-desktops-after-privacy-backlash",
+    "guid": "108578368",
+    "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+    "content": [
+      "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Anthropic ends Claude data collection test from desktops aft... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T15:55:32+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-df1f904d6b",
+    "slug": "cyber-stocks-are-up-on-alphabets-ai-breach-plus-our-next-moves-on-anthropic-spacex",
+    "guid": "108578749",
+    "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+    "kicker": "CNBC TECH EXCLUSIVE",
+    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+    "content": [
+      "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Tech newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Cyber stocks are up on Alphabet's AI breach — plus, our next... Reported by CNBC Tech.",
+    "author": {
+      "name": "CNBC Tech Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T16:16:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTech",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-10ce48d1cd",
+    "slug": "2026-was-a-pivotal-year-for-prediction-markets-what-awaits-them-in-2027",
+    "guid": "108577977",
+    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+    "content": [
+      "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "2026 was a pivotal year for prediction markets. What awaits ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T14:51:07+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-60d4b5ac28",
+    "slug": "corporate-insiders-used-trusts-to-avoid-gift-tax-and-pass-at-least-178-billion-to-heirs-st",
+    "guid": "108576452",
+    "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
+    "content": [
+      "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Corporate insiders used trusts to avoid gift tax and pass at... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T14:12:06+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-986e5d49e0",
+    "slug": "amazon-shares-are-doing-something-unusual",
+    "guid": "108578740",
+    "title": "Amazon shares are doing something unusual",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+    "content": [
+      "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Amazon shares are doing something unusual... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T16:55:33+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-16a02e5399",
+    "slug": "starbucks-to-test-new-food-items-in-2027-as-turnaround-gains-steam",
+    "guid": "108577871",
+    "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+    "content": [
+      "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Starbucks to test new food items in 2027 as turnaround gains... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T14:03:05+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1900a6580f",
+    "slug": "google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach",
+    "guid": "108578730",
+    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+    "content": [
+      "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Google says attacker stole code of Gemini AI models in cyber... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T16:11:44+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-2bbba10e60",
+    "slug": "house-democrats-call-musk-amodei-altman-zuckerberg-to-testify-in-february",
+    "guid": "108578744",
+    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+    "content": [
+      "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "House Democrats call Musk, Amodei, Altman, Zuckerberg to tes... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T16:12:58+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-54e845ffac",
     "slug": "several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow",
     "guid": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
