@@ -1,5 +1,560 @@
 [
   {
+    "id": "scraped-5c58b75d2c",
+    "slug": "metas-ai-chief-called-humans-stupid-and-predicted-a-post-ai-society-where-humans-dont-work",
+    "guid": "https://www.theverge.com/?p=1063402",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
+    "content": [
+      "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Meta’s AI chief called humans ‘stupid’ and predicted a post-... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T22:44:41+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-b245688b7c",
+    "slug": "8000-year-old-cave-art-under-threat-from-mining-boom-in-turkey",
+    "guid": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+    "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+    "content": [
+      "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "8,000-year-old cave art under threat from mining boom in Tur... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T20:01:21+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ec3895d342",
+    "slug": "spacewalk-to-replace-faulty-pump-on-iss-successful",
+    "guid": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+    "title": "Spacewalk to replace faulty pump on ISS successful",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
+    "content": [
+      "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Science",
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Spacewalk to replace faulty pump on ISS successful... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T20:40:14+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Science",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-3dad7d0529",
+    "slug": "life-goes-on-in-havana-the-day-after",
+    "guid": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+    "title": "Life goes on in Havana the day after",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+    "content": [
+      "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Life goes on in Havana the day after... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T21:41:24+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-c76ddf536b",
+    "slug": "report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+    "guid": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+    "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+    "content": [
+      "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Report says New Jersey organ transplant organization's pract... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T22:08:49+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d08114e128",
+    "slug": "nicaraguas-pro-marxist-run-baseball-league-expels-cuban-player-over-instagram-post-urging-",
+    "guid": "https://www.foxnews.com/outkick-sports/nicaraguas-pro-marxist-run-baseball-league-expels-cuban-player-instagram-post-urging-freedom-cuba",
+    "title": "Nicaragua's pro-Marxist-run baseball league expels Cuban player over Instagram post urging freedom for Cuba",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Cuban player Lazaro Alonso was expelled from Nicaragua&apos;s Rivas team after posting Viva Cuba Libre in favor of Cuban freedom on his Instagram account.",
+    "content": [
+      "Cuban player Lazaro Alonso was expelled from Nicaragua&apos;s Rivas team after posting Viva Cuba Libre in favor of Cuban freedom on his Instagram account.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ortega-diaz-canel-maduro-alba-tcp-summit.jpg?ve=1&tl=1",
+    "imageCaption": "Nicaragua's pro-Marxist-run baseball league expels Cuban pla... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T22:05:41+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a1cff33d40",
+    "slug": "bruins-star-had-a-cardiac-scare-after-a-morning-skate-says-it-freaked-him-out",
+    "guid": "https://www.foxnews.com/outkick-sports/bruins-star-cardiac-scare-morning-skate-freaked-him-out",
+    "title": "Bruins star had a cardiac scare after a morning skate, says it 'freaked' him out",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Jeremy Swayman said he was freaked out after a cardiac scare at a Boston Bruins morning skate, praising the team&apos;s cardiology staff for acting fast.",
+    "content": [
+      "Jeremy Swayman said he was freaked out after a cardiac scare at a Boston Bruins morning skate, praising the team&apos;s cardiology staff for acting fast.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jeremy-swayman-bruins-goaltender-ubs-arena.jpg?ve=1&tl=1",
+    "imageCaption": "Bruins star had a cardiac scare after a morning skate, says ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T22:09:04+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-2140353d7d",
+    "slug": "dan-dakich-lays-into-warriors-coach-steve-kerr-others-for-criticizing-president-trumps-cub",
+    "guid": "https://www.foxnews.com/outkick-sports/dan-dakich-lays-warriors-coach-steve-kerr-others-criticizing-president-trumps-cuba-strikes",
+    "title": "Dan Dakich lays into Warriors coach Steve Kerr, others for criticizing President Trump's Cuba strikes",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Dan Dakich says Democrats condemned the United States strikes on Cuba despite years of demanding action, while Cubans celebrate and Steve Kerr objects.",
+    "content": [
+      "Dan Dakich says Democrats condemned the United States strikes on Cuba despite years of demanding action, while Cubans celebrate and Steve Kerr objects.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/steve-kerr-shirt.jpg?ve=1&tl=1",
+    "imageCaption": "Dan Dakich lays into Warriors coach Steve Kerr, others for c... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T22:14:57+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f8b5db3830",
+    "slug": "tuesday-nba-best-bets-the-public-is-laying-points-and-the-big-money-is-on-four-underdogs",
+    "guid": "https://www.foxnews.com/outkick-betting/tuesday-nba-best-bets-public-laying-points-big-money-four-underdogs",
+    "title": "Tuesday NBA best bets: The public is laying points, and the big money is on four underdogs",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "NBA picks for Tuesday, Dec. 29: Bulls +5.5, Mavericks +1.5, Bucks +12.5 and Nets +8.5, backed by betting splits, stats and trends.",
+    "content": [
+      "NBA picks for Tuesday, Dec. 29: Bulls +5.5, Mavericks +1.5, Bucks +12.5 and Nets +8.5, backed by betting splits, stats and trends.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/cooper-flagg-in-action-mavericks-bucks.jpg?ve=1&tl=1",
+    "imageCaption": "Tuesday NBA best bets: The public is laying points, and the ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T22:25:14+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d8eb6f92b8",
+    "slug": "dan-le-batard-wants-his-far-left-audience-to-know-he-still-hates-trump-despite-his-cuba-co",
+    "guid": "https://www.foxnews.com/outkick-sports/dan-le-batard-wants-far-left-audience-know-he-still-hates-trump-despite-cuba-comments",
+    "title": "Dan Le Batard wants his far-left audience to know he still hates Trump, despite his Cuba comments",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Dan Le Batard&apos;s show deleted and reposted its Cuba strike segment three times as the host rushed to reaffirm his anti-Trump stance to his liberal audience.",
+    "content": [
+      "Dan Le Batard&apos;s show deleted and reposted its Cuba strike segment three times as the host rushed to reaffirm his anti-Trump stance to his liberal audience.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/lebatard090126.jpg?ve=1&tl=1",
+    "imageCaption": "Dan Le Batard wants his far-left audience to know he still h... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T22:32:36+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e1013ed43e",
+    "slug": "folarin-baloguns-red-card-reversal-had-negative-impact-on-usas-world-cup-run-teams-ex-coac",
+    "guid": "https://www.foxnews.com/outkick-sports/folarin-balogun-red-card-reversal-negative-impact-usa-world-cup-run-team-ex-coach-says",
+    "title": "Folarin Balogun's red card reversal had 'negative impact' on USA's World Cup run, team's ex-coach says",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Mauricio Pochettino says Folarin Balogun&apos;s red card suspension became a bad thing for the United States men&apos;s national team in its 4-1 loss to Belgium.",
+    "content": [
+      "Mauricio Pochettino says Folarin Balogun&apos;s red card suspension became a bad thing for the United States men&apos;s national team in its 4-1 loss to Belgium.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/World-Cup-Folarin-Balogun-070626-2.jpg?ve=1&tl=1",
+    "imageCaption": "Folarin Balogun's red card reversal had 'negative impact' on... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T22:51:10+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9a978773d3",
+    "slug": "team-canada-hockey-player-gets-cheered-on-by-his-third-grade-teacher-and-she-has-the-inter",
+    "guid": "https://www.foxnews.com/outkick-sports/team-canada-hockey-player-cheered-third-grade-teacher-internets-attention",
+    "title": "Team Canada hockey player gets cheered on by his third-grade teacher, and she has the Internet's attention",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Beckett Hamilton&apos;s third-grade teacher Mrs. Germs cheered him on at the World Junior Championship after his two-goal, four-assist night vs Latvia.",
+    "content": [
+      "Beckett Hamilton&apos;s third-grade teacher Mrs. Germs cheered him on at the World Junior Championship after his two-goal, four-assist night vs Latvia.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Sports",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/beckett-hamilton.png?ve=1&tl=1",
+    "imageCaption": "Team Canada hockey player gets cheered on by his third-grade... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T22:52:58+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Sports",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d3e4fd4bf2",
+    "slug": "ms-rachel-sued-by-ex-business-partners-say-they-developed-songs-for-littles-together-befor",
+    "guid": "https://www.foxnews.com/media/ms-rachel-sued-ex-business-partners-developed-songs-littles-before-viral-fame",
+    "title": "Ms Rachel sued by ex-business partners, say they developed 'Songs for Littles' together before her viral fame",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Rachel Ms. Rachel Accurso faces a lawsuit over the Songs for Littles trademark by her former business partners, who they say developed with her.",
+    "content": [
+      "Rachel Ms. Rachel Accurso faces a lawsuit over the Songs for Littles trademark by her former business partners, who they say developed with her.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/ms-rachel-speaking.jpg?ve=1&tl=1",
+    "imageCaption": "Ms Rachel sued by ex-business partners, say they developed '... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T23:00:41+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-b005d18f44",
+    "slug": "heres-when-it-may-make-sense-to-reduce-your-401k-contributions",
+    "guid": "108572314",
+    "title": "Here's when it may make sense to reduce your 401(k) contributions",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
+    "content": [
+      "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Here's when it may make sense to reduce your 401(k) contribu... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-28T15:15:10+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d7dda298e6",
+    "slug": "what-trumps-cuba-strike-could-mean-for-chinas-taiwan-plans",
+    "guid": "108578747",
+    "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+    "content": [
+      "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "What Trump’s Cuba strike could mean for China’s Taiwan plans... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-29T21:31:47+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-6f46cf13d7",
     "slug": "whats-next-after-the-cuba-strikes",
     "guid": "000001a2-bf1c-d7c7-a3b6-bffe08c40000",
