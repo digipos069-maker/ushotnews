@@ -1,5 +1,375 @@
 [
   {
+    "id": "scraped-6e7051a071",
+    "slug": "the-year-ahead-what-the-world-can-expect-in-2027",
+    "guid": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+    "title": "The year ahead: What the world can expect in 2027",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+    "content": [
+      "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The year ahead: What the world can expect in 2027... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T05:00:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-20ac62a5e7",
+    "slug": "california-high-court-rejects-governors-request-to-commute-hundreds-of-death-row-sentences",
+    "guid": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+    "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
+    "content": [
+      "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "California high court rejects governor's request to commute ... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T05:22:10+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-455a9ea884",
+    "slug": "world-rings-in-2027-as-celebrations-span-the-globe-from-the-pacific-to-times-square",
+    "guid": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
+    "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women&apos;s World Cup and the 50th anniversary of Star Wars.",
+    "content": [
+      "Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women&apos;s World Cup and the 50th anniversary of Star Wars.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/new-years-sydney-3.png?ve=1&tl=1",
+    "imageCaption": "World rings in 2027 as celebrations span the globe from the ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T03:21:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-872e35172f",
+    "slug": "california-supreme-court-blocks-newsoms-death-row-clemency-push",
+    "guid": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
+    "title": "California Supreme Court blocks Newsom's death row clemency push",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "The California Supreme Court declined to recommend commutations for roughly 380 death row inmates, blocking Gov. Gavin Newsom from clearing out the state&apos;s death row.",
+    "content": [
+      "The California Supreme Court declined to recommend commutations for roughly 380 death row inmates, blocking Gov. Gavin Newsom from clearing out the state&apos;s death row.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2022/11/931/523/Newsom-3.jpg?ve=1&tl=1",
+    "imageCaption": "California Supreme Court blocks Newsom's death row clemency ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T03:54:38+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-e01857c41c",
+    "slug": "bengals-clinch-afc-north-title-with-dramatic-overtime-win-over-ravens-on-new-years-eve",
+    "guid": "https://www.foxnews.com/outkick-sports/bengals-clinch-afc-north-title-dramatic-overtime-win-ravens-new-years-eve",
+    "title": "Bengals clinch AFC North title with dramatic overtime win over Ravens on New Year's Eve",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Ja&apos;Marr Chase caught two touchdowns from Joe Burrow on New Year&apos;s Eve as the Bengals and Ravens battled with the AFC North title on the line.",
+    "content": [
+      "Ja&apos;Marr Chase caught two touchdowns from Joe Burrow on New Year&apos;s Eve as the Bengals and Ravens battled with the AFC North title on the line.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Cincinnati-Bengals-defense.jpg?ve=1&tl=1",
+    "imageCaption": "Bengals clinch AFC North title with dramatic overtime win ov... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T04:55:14+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1939d9e467",
+    "slug": "new-years-twice-37-flights-cross-the-clock-from-2027-back-to-2026",
+    "guid": "https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026",
+    "title": "New Year’s twice: 37 flights cross the clock from 2027 back to 2026",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Eighteen passenger planes and 19 cargo jets cross time zones to arrive a day earlier, allowing travelers and crews to ring in the New Year twice.",
+    "content": [
+      "Eighteen passenger planes and 19 cargo jets cross time zones to arrive a day earlier, allowing travelers and crews to ring in the New Year twice.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/931/523/planes-sunset-sky.png?ve=1&tl=1",
+    "imageCaption": "New Year’s twice: 37 flights cross the clock from 2027 back ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T06:11:47+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1c4ca9e18f",
+    "slug": "gun-rights-group-asks-court-to-overturn-nys-unconstitutional-subway-gun-ban",
+    "guid": "https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban",
+    "title": "Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "The Second Amendment Foundation seeks summary judgment against New York&apos;s public transit gun ban, arguing the law leaves law-abiding riders defenseless.",
+    "content": [
+      "The Second Amendment Foundation seeks summary judgment against New York&apos;s public transit gun ban, arguing the law leaves law-abiding riders defenseless.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kathy-hochul-12-15.jpg?ve=1&tl=1",
+    "imageCaption": "Gun rights group asks court to overturn NY's 'unconstitution... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T07:00:15+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-9178d5eb2e",
+    "slug": "how-woke-hollywood-intends-to-butcher-the-shows-and-movies-you-love",
+    "guid": "https://www.foxnews.com/opinion/how-woke-hollywood-intends-butcher-shows-movies-you-love",
+    "title": "How woke Hollywood intends to butcher the shows and movies you love",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Henry Cavill headlines a Highlander remake in 2028 with Russell Crowe and Dave Bautista, as Miami Vice and How to Train Your Dragon 2 loom.",
+    "content": [
+      "Henry Cavill headlines a Highlander remake in 2028 with Russell Crowe and Dave Bautista, as Miami Vice and How to Train Your Dragon 2 loom.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Culture",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/james-garner-rockford-files.jpg?ve=1&tl=1",
+    "imageCaption": "How woke Hollywood intends to butcher the shows and movies y... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T09:50:14+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Culture",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-3867d55063",
+    "slug": "will-the-iran-war-end-in-2027-why-experts-see-a-prolonged-standoff",
+    "guid": "108574609",
+    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+    "content": [
+      "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "World",
+    "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Will the Iran war end in 2027? Why experts see a prolonged s... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T08:05:30+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "World",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-b0766a3cbb",
+    "slug": "the-strongest-el-niño-in-decades-is-set-to-push-up-shipping-and-food-prices-in-2027",
+    "guid": "108575341",
+    "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+    "content": [
+      "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Economy",
+    "imageUrl": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The strongest El Niño in decades is set to push up shipping ... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T05:01:01+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Economy",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-196e0b52d0",
     "slug": "the-us-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35",
     "guid": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
