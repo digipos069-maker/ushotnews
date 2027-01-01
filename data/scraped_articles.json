@@ -1,5 +1,523 @@
 [
   {
+    "id": "scraped-196e0b52d0",
+    "slug": "the-us-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35",
+    "guid": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+    "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+    "content": [
+      "What the latest tariffs on Canadian imports will mean for the American car industry.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The U.S. raises tariffs on vehicles and auto parts from Cana... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-31T22:50:49+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7ff3774310",
+    "slug": "a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-dc-projects",
+    "guid": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+    "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+    "content": [
+      "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "A federal planning panel holds a New Year's Eve vote on Trum... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-31T22:52:55+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-4307adb32a",
+    "slug": "federal-planning-panel-approves-trumps-dc-golf-course-plans-but-legal-hurdles-remain",
+    "guid": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+    "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+    "content": [
+      "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Federal planning panel approves Trump's D.C. golf course pla... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-31T23:16:36+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-3de6af6693",
+    "slug": "iran-says-revenge-for-khamenei-killing-is-certain-as-trump-weighs-tehran-dust-off",
+    "guid": "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
+    "title": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Iran&apos;s military leaders say revenge for former Supreme Leader Ali Khamenei&apos;s killing is certain, warning U.S. strikes would trigger unlimited war.",
+    "content": [
+      "Iran&apos;s military leaders say revenge for former Supreme Leader Ali Khamenei&apos;s killing is certain, warning U.S. strikes would trigger unlimited war.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/931/523/donald-trump-ali-khamenei-1.jpg?ve=1&tl=1",
+    "imageCaption": "Iran says revenge for Khamenei killing is 'certain' as Trump... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T00:13:50+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-400f58f1a0",
+    "slug": "white-house-axes-state-department-aide-after-americafest-stint-with-iran-critic-mcentee",
+    "guid": "https://www.foxnews.com/politics/state-department-fires-aide-ali-motamedi-turning-point-appearance-john-mcentee",
+    "title": "White House axes State Department aide after AmericaFest stint with Iran critic McEntee",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Ali Motamedi was fired by the State Department after appearing with John McEntee at events where McEntee slammed the Iran war and mocked Marco Rubio.",
+    "content": [
+      "Ali Motamedi was fired by the State Department after appearing with John McEntee at events where McEntee slammed the Iran war and mocked Marco Rubio.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/931/523/donald-trump-mar-a-lago-news-conference-2026-fox-news.jpg?ve=1&tl=1",
+    "imageCaption": "White House axes State Department aide after AmericaFest sti... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T00:22:20+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-5da578feb5",
+    "slug": "trump-turns-sights-on-cubas-communist-allies-in-america-invoking-decades-old-cold-war-law",
+    "guid": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
+    "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954.",
+    "content": [
+      "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-cuba-presser.jpg?ve=1&tl=1",
+    "imageCaption": "Trump turns sights on Cuba's communist allies in America, in... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T00:28:50+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-2c476d2fbe",
+    "slug": "no-21-ole-miss-rallies-from-early-double-digit-deficit-to-defeat-no-12-usc-in-the-las-vega",
+    "guid": "https://www.foxnews.com/outkick-sports/no-21-ole-miss-rallies-early-double-digit-deficit-defeat-no-12-usc-las-vegas-bowl",
+    "title": "No 21 Ole Miss rallies from early double-digit deficit to defeat No 12 USC in the Las Vegas Bowl",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Trinidad Chambliss closed his college career in dramatic fashion as No. 21 Ole Miss erased a 10-0 deficit against No. 12 USC in the Las Vegas Bowl for the win.",
+    "content": [
+      "Trinidad Chambliss closed his college career in dramatic fashion as No. 21 Ole Miss erased a 10-0 deficit against No. 12 USC in the Las Vegas Bowl for the win.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/joshua-dye-ole-miss-touchdown-celebration.jpg?ve=1&tl=1",
+    "imageCaption": "No 21 Ole Miss rallies from early double-digit deficit to de... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T00:43:56+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-ba8d66e5e1",
+    "slug": "nirvana-co-founder-mocks-socialism-as-hipster-thing-among-us-activists-politicians",
+    "guid": "https://www.foxnews.com/media/nirvana-co-founder-mocks-socialism-hipster-thing-us-activists-politicians",
+    "title": "Nirvana co-founder mocks socialism as 'hipster thing' among US activists, politicians",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Nirvana bassist Krist Novoselic said young Americans don&apos;t recall the fall of East Germany or the Soviet Union, blasting socialism as a hipster idea.",
+    "content": [
+      "Nirvana bassist Krist Novoselic said young Americans don&apos;t recall the fall of East Germany or the Soviet Union, blasting socialism as a hipster idea.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/krist-novoselic.jpg?ve=1&tl=1",
+    "imageCaption": "Nirvana co-founder mocks socialism as 'hipster thing' among ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T01:08:42+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-6e4a4ff155",
+    "slug": "ucla-qb-ty-dieffenbach-exits-sun-bowl-with-injury-after-bruins-once-promising-season-ends-",
+    "guid": "https://www.foxnews.com/outkick-sports/ucla-qb-ty-dieffenbach-exits-sun-bowl-injury-bruins-season-ends-cfp-heartbreak",
+    "title": "UCLA QB Ty Dieffenbach exits Sun Bowl with injury after Bruins' once promising season ends in CFP heartbreak",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Ty Dieffenbach ran for a touchdown before exiting with an apparent injury, and Madden Iamaleava stepped in to lead UCLA against SMU in the Sun Bowl.",
+    "content": [
+      "Ty Dieffenbach ran for a touchdown before exiting with an apparent injury, and Madden Iamaleava stepped in to lead UCLA against SMU in the Sun Bowl.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Ty-Dieffenbach-UCLA-Sun-Bowl.jpg?ve=1&tl=1",
+    "imageCaption": "UCLA QB Ty Dieffenbach exits Sun Bowl with injury after Brui... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T01:48:43+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-dcb3e400bb",
+    "slug": "california-gov-gavin-newsom-opts-state-into-trumps-federal-scholarship-tax-credit-program",
+    "guid": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
+    "title": "California Gov Gavin Newsom opts state into Trump's federal scholarship tax credit program",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "California Democratic Gov. Gavin Newsom opted into Trump&apos;s federal tax credit scholarship program for 2027, insisting the move is not a voucher.",
+    "content": [
+      "California Democratic Gov. Gavin Newsom opted into Trump&apos;s federal tax credit scholarship program for 2027, insisting the move is not a voucher.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/newsom-tired.png?ve=1&tl=1",
+    "imageCaption": "California Gov Gavin Newsom opts state into Trump's federal ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T01:50:40+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-d3a0f20a7f",
+    "slug": "watch-three-women-stroll-into-wrong-texas-home-then-apologize-to-doorbell-camera-in-viral-",
+    "guid": "https://www.foxnews.com/us/watch-three-women-stroll-wrong-texas-home-apologize-doorbell-camera-viral-video",
+    "title": "WATCH: Three women stroll into wrong Texas home, then apologize to doorbell camera in viral video",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "A Texas homeowner&apos;s doorbell camera caught three women walking into her Beaumont home by mistake before politely apologizing on their way out.",
+    "content": [
+      "A Texas homeowner&apos;s doorbell camera caught three women walking into her Beaumont home by mistake before politely apologizing on their way out.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Grannies-4.png?ve=1&tl=1",
+    "imageCaption": "WATCH: Three women stroll into wrong Texas home, then apolog... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T02:11:45+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-399d87f22a",
+    "slug": "energy-investing-outlook-for-2027-four-themes-to-watch",
+    "guid": "108579628",
+    "title": "Energy investing outlook for 2027: Four themes to watch",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+    "content": [
+      "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Science",
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Energy investing outlook for 2027: Four themes to watch... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-31T17:02:05+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Science",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-abd2f01e9e",
+    "slug": "faa-strikes-deal-for-potential-stake-in-ai-firm-air-space-intelligence",
+    "guid": "108579731",
+    "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+    "content": [
+      "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "FAA strikes deal for potential stake in AI firm Air Space In... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-31T21:18:13+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-f7e0b4a65f",
+    "slug": "trump-hikes-canada-auto-tariffs-to-35",
+    "guid": "108579775",
+    "title": "Trump hikes Canada auto tariffs to 35%",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+    "content": [
+      "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Trump hikes Canada auto tariffs to 35%... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2026-12-31T23:22:08+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-18600cc724",
     "slug": "what-made-california-storms-bad-enough-to-postpone-the-rose-parade",
     "guid": "https://www.theverge.com/?p=1063877",
