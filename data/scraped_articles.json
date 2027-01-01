@@ -1,5 +1,412 @@
 [
   {
+    "id": "scraped-1f144ba81a",
+    "slug": "plaud-says-a-hacker-may-have-accessed-your-private-recordings-and-conversations",
+    "guid": "https://www.theverge.com/?p=1064085",
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "kicker": "THE VERGE TECHNOLOGY EXCLUSIVE",
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+    "content": [
+      "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the The Verge Technology newsroom."
+    ],
+    "category": "Technology",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Plaud says a hacker may have accessed your private recording... Reported by The Verge Technology.",
+    "author": {
+      "name": "The Verge Technology Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T21:08:31+00:00",
+    "readTimeMinutes": 4,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Technology",
+      "TheVergeTechnology",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-50e7aee254",
+    "slug": "the-us-and-israel-have-launched-new-strikes-against-iran",
+    "guid": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "title": "The U.S. and Israel have launched new strikes against Iran",
+    "kicker": "NPR NATIONAL NEWS EXCLUSIVE",
+    "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+    "content": [
+      "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the NPR National News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "The U.S. and Israel have launched new strikes against Iran... Reported by NPR National News.",
+    "author": {
+      "name": "NPR National News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T23:48:46+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "NPRNationalNews",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-11d66b0f01",
+    "slug": "us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-on-teh",
+    "guid": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
+    "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Donald Trump ordered new strikes on Iran days after hosting Israeli Prime Minister Gadi Eisenkot, who warned chemical weapons use would exact a price.",
+    "content": [
+      "Donald Trump ordered new strikes on Iran days after hosting Israeli Prime Minister Gadi Eisenkot, who warned chemical weapons use would exact a price.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/us-strait-of-hormuz.jpg?ve=1&tl=1",
+    "imageCaption": "US launches new strikes against Iran after Trump-Eisenkot ta... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T22:59:50+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-8595147a24",
+    "slug": "tom-brady-pledges-to-make-ultra-rare-fernando-mendoza-card-the-most-valuable-of-all-time",
+    "guid": "https://www.foxnews.com/outkick-sports/tom-brady-pledges-make-ultra-rare-fernando-mendoza-card-most-valuable-all-time",
+    "title": "Tom Brady pledges to make ultra rare Fernando Mendoza card the most valuable of all-time",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "GOAT Tom Brady shared a rare 1/1 Topps NOW autographed Fernando Mendoza card, the first the rookie signed after going first overall in the 2026 Draft.",
+    "content": [
+      "GOAT Tom Brady shared a rare 1/1 Topps NOW autographed Fernando Mendoza card, the first the rookie signed after going first overall in the 2026 Draft.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/brady-mendoza.png?ve=1&tl=1",
+    "imageCaption": "Tom Brady pledges to make ultra rare Fernando Mendoza card t... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T23:00:04+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-4164fa69e5",
+    "slug": "giants-claim-carson-wentz-off-waivers-adding-another-ex-vikings-qb-after-jj-mccarthys-thum",
+    "guid": "https://www.foxnews.com/outkick-sports/giants-claim-carson-wentz-waivers-adding-another-ex-vikings-qb-jj-mccarthy-thumb-injury",
+    "title": "Giants claim Carson Wentz off waivers, adding another ex-Vikings QB after JJ McCarthy's thumb injury",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Carson Wentz joined the New York Giants off waivers after J.J. McCarthy&apos;s fractured thumb, as Jameis Winston gets another shot to chase the NFC East title.",
+    "content": [
+      "Carson Wentz joined the New York Giants off waivers after J.J. McCarthy&apos;s fractured thumb, as Jameis Winston gets another shot to chase the NFC East title.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/carson-wentz-throws-vikings-chargers.jpg?ve=1&tl=1",
+    "imageCaption": "Giants claim Carson Wentz off waivers, adding another ex-Vik... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T23:02:28+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-a34d7212d5",
+    "slug": "landman-star-michelle-randolph-welcomes-the-new-year-with-a-new-bikini-photo",
+    "guid": "https://www.foxnews.com/entertainment/landman-star-michelle-randolph-welcomes-new-year-new-bikini-photo",
+    "title": "'Landman' star Michelle Randolph welcomes the new year with a new bikini photo",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Michelle Randolph rang in the New Year with an Instagram bikini photo, showing toned abs ahead of Landman season three premiere on Paramount +.",
+    "content": [
+      "Michelle Randolph rang in the New Year with an Instagram bikini photo, showing toned abs ahead of Landman season three premiere on Paramount +.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/michelle-randolph-window.jpg?ve=1&tl=1",
+    "imageCaption": "'Landman' star Michelle Randolph welcomes the new year with ... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T23:03:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-70276da664",
+    "slug": "lions-linebacker-jack-campbell-delivers-positive-update-on-neck-injury-that-left-teammates",
+    "guid": "https://www.foxnews.com/outkick-sports/lions-linebacker-jack-campbell-delivers-positive-update-neck-injury-left-teammates-tears",
+    "title": "Lions linebacker Jack Campbell delivers positive update on neck injury that left teammates in tears",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Detroit Lions linebacker Jack Campbell says he has full movement and mobility in all extremities two months after a neck injury left him on a stretcher.",
+    "content": [
+      "Detroit Lions linebacker Jack Campbell says he has full movement and mobility in all extremities two months after a neck injury left him on a stretcher.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/jack-campbell-chuck-clark-lions-cardinals.jpg?ve=1&tl=1",
+    "imageCaption": "Lions linebacker Jack Campbell delivers positive update on n... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T23:16:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-7f4f560ae0",
+    "slug": "frankie-vallis-brother-says-he-knew-legend-was-failing-in-one-of-their-final-conversations",
+    "guid": "https://www.foxnews.com/entertainment/frankie-vallis-brother-says-he-knew-legend-failing-one-final-conversations-together",
+    "title": "Frankie Valli's brother says he knew legend was 'failing' in one of their final conversations together",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Bobby Valli reveals his heartbreaking final conversation with brother Frankie Valli, telling the Four Seasons legend he loved him before his death at 92.",
+    "content": [
+      "Bobby Valli reveals his heartbreaking final conversation with brother Frankie Valli, telling the Four Seasons legend he loved him before his death at 92.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/frankie-valli_001.jpg?ve=1&tl=1",
+    "imageCaption": "Frankie Valli's brother says he knew legend was 'failing' in... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T23:17:51+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-92cb8854b9",
+    "slug": "decayed-relic-washes-up-on-beach-sparking-bomb-squad-rush-and-fresh-warnings",
+    "guid": "https://www.foxnews.com/travel/decayed-relic-washes-up-beach-sparking-bomb-squad-rush-fresh-warnings",
+    "title": "Decayed relic washes up on beach, sparking bomb-squad rush and fresh warnings",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Prompting an HM Coastguard call to explosive ordnance disposal specialists, a suspected historic shell washed up on an unusual spot, Southend Beach in Essex.",
+    "content": [
+      "Prompting an HM Coastguard call to explosive ordnance disposal specialists, a suspected historic shell washed up on an unusual spot, Southend Beach in Essex.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/UK-SOUTHEND-EXPLOSIVE-WASHES-UP-ON-BEACH-4.jpg?ve=1&tl=1",
+    "imageCaption": "Decayed relic washes up on beach, sparking bomb-squad rush a... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T23:20:28+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": false,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-2fd9af54fa",
+    "slug": "kristaps-porzingis-fires-back-after-mike-dunleavy-jr-criticizes-his-absence-from-warriors-",
+    "guid": "https://www.foxnews.com/outkick-sports/kristaps-porzingis-fires-back-mike-dunleavy-jr-criticizes-absence-warriors-season",
+    "title": "Kristaps Porzingis fires back after Mike Dunleavy Jr criticizes his absence from Warriors this season",
+    "kicker": "FOX NEWS LATEST EXCLUSIVE",
+    "summary": "Warriors GM Mike Dunleavy Jr. ripped Kristaps Porzingis for never playing, calling it a low-brow move as Porzingis cites health and retirement.",
+    "content": [
+      "Warriors GM Mike Dunleavy Jr. ripped Kristaps Porzingis for never playing, calling it a low-brow move as Porzingis cites health and retirement.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the Fox News Latest newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/kristaps-porzingis-featured.jpg?ve=1&tl=1",
+    "imageCaption": "Kristaps Porzingis fires back after Mike Dunleavy Jr critici... Reported by Fox News Latest.",
+    "author": {
+      "name": "Fox News Latest Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T23:29:24+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "FoxNewsLatest",
+      "USNews"
+    ]
+  },
+  {
+    "id": "scraped-1554026a65",
+    "slug": "trump-says-the-us-has-launched-airstrikes-against-iran",
+    "guid": "108579871",
+    "title": "Trump says the U.S. has launched airstrikes against Iran",
+    "kicker": "CNBC TOP NEWS EXCLUSIVE",
+    "summary": "Trump says the U.S. has launched airstrikes against Iran",
+    "content": [
+      "WASHINGTON — In a developing report from the Politics desk, officials and industry leaders addressed the latest developments.",
+      "Market analysts and regional observers note that the announcement carries significant implications for domestic policy, consumer sentiment, and ongoing economic projections.",
+      "Additional reporting and official statements will be incorporated as further briefings are scheduled from the CNBC Top News newsroom."
+    ],
+    "category": "Politics",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Trump says the U.S. has launched airstrikes against Iran... Reported by CNBC Top News.",
+    "author": {
+      "name": "CNBC Top News Wire",
+      "role": "National Correspondent",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80"
+    },
+    "publishedAt": "2027-01-01T23:54:00+00:00",
+    "readTimeMinutes": 3,
+    "isBreaking": true,
+    "isLeadStory": false,
+    "isHot": true,
+    "viewCount": 850,
+    "reactions": {
+      "likes": 18,
+      "insightful": 9,
+      "shocked": 2
+    },
+    "tags": [
+      "Politics",
+      "CNBCTopNews",
+      "USNews"
+    ]
+  },
+  {
     "id": "scraped-946a2df031",
     "slug": "what-to-expect-at-ces-2027",
     "guid": "https://www.theverge.com/1063871/what-to-expect-at-ces-2026",
